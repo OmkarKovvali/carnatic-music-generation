@@ -1,0 +1,66 @@
+name: Saraga regression
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/regression.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  evaluate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      PYTHONPATH: src
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+      RAGA_WORKERS: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install audio dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          python -m pip install -r classifier/requirements.txt
+      - name: Compare frozen listener and development trackers
+        run: |
+          for attempt in 1 2 3; do
+            python -m ragalab.replay && exit 0
+            sleep 15
+          done
+          exit 1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: report
+          path: classifier/saraga-replay.json
+          if-no-files-found: error
+          retention-days: 1
+
+  record:
+    needs: evaluate
+    if: github.ref == 'refs/heads/main' && github.repository == 'OmkarKovvali/carnatic-music-generation'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: report
+          path: classifier
+      - name: Record results on an isolated branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add classifier/saraga-replay.json
+          git commit -m 'record saraga validation and regression results'
+          git push origin "HEAD:refs/heads/codex/regression-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+
