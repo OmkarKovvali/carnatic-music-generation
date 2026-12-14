@@ -1,0 +1,34 @@
+[
+  {
+    "file": "voleti-rukmini-dorai-concert.mp3",
+    "url": "https://archive.org/download/voleti-rukmini-dorai-concert/09%20RTP%20in%20Begada.mp3",
+    "source": "https://archive.org/details/voleti-rukmini-dorai-concert",
+    "sha256": "6fc0f026cb59cfacebce9c291f974c21c0aa665e938e87d9f6be5fa2e0c400c0",
+    "credit": "Voleti Venkateswarulu and V. V. Subramaniam, track 09, Begada RTP",
+    "archive_license_label": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  {
+    "file": "HariNarayanaBegada.mp3",
+    "url": "https://archive.org/download/HariNarayanaBegada/04HariNarayanaBegada.mp3",
+    "source": "https://archive.org/details/HariNarayanaBegada",
+    "sha256": "afeeef4fb3e447d8b93fac77af3c66655bdaa68de19c7fb8600fc289ea27a93c",
+    "credit": "Ganesh and Kumaresh, Hari Narayana, Begada",
+    "archive_license_label": "http://creativecommons.org/licenses/by-nc-nd/3.0/"
+  },
+  {
+    "file": "alathur-brothers-calcutta.mp3",
+    "url": "https://archive.org/download/alathur-brothers-calcutta/Alathur%20Brothers%20Calcutta%20LRC%20K084/06%20RTP%20in%20Begada.mp3",
+    "source": "https://archive.org/details/alathur-brothers-calcutta",
+    "sha256": "d5c9da7c3c2beeb59bcf2546aa660f273f3997ff368d61361f0c5a6f07deaafd",
+    "credit": "Alathur Brothers, Calcutta, track 06, Begada RTP. Violinist unidentified in archive.",
+    "archive_license_label": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  {
+    "file": "ssi.mp3",
+    "credit": "Semmangudi Srinivasa Iyer and Lalgudi Jayaraman, 1964, opening excerpt of Vallabha Nayakasya",
+    "source": "https://archive.org/details/318SSI1964",
+    "url": "https://archive.org/download/318SSI1964/318-SSI-1964.mp3",
+    "http_range": "bytes=0-950000",
+    "sha256": "a6c873fcb18185f009bf8cb7c82d3b9b7b55c112bad243d2674d986e9ac178b3"
+  }
+]
