@@ -41,10 +41,12 @@ def main():
     p.add_argument("split", choices=["test", "validation"])
     p = sub.add_parser("quiz")
     p.add_argument("out", type=Path)
+    p.add_argument("--lesson", action="store_true")
     p.add_argument("--seed", type=int, default=20261213)
     p.add_argument("--split", choices=["test", "validation"], default="test")
     p = sub.add_parser("score")
     p.add_argument("key", type=Path)
+    p.add_argument("--lesson", action="store_true")
     p.add_argument("answers", type=Path)
     p.add_argument("--limit", type=int)
     args = parser.parse_args()
@@ -78,10 +80,12 @@ def main():
     if args.cmd == "evaluate":
         result = evaluate(args.split)
     if args.cmd == "quiz":
-        make_quiz(args.out, args.seed, args.split)
+        make_quiz(args.out, args.seed, args.split, args.lesson)
         return
     if args.cmd == "score":
-        result = score(load_answers(args.key), load_answers(args.answers), args.limit)
+        result = score(
+            load_answers(args.key), load_answers(args.answers), args.limit, args.lesson
+        )
     print(json.dumps(result, indent=2, ensure_ascii=False))
 
 

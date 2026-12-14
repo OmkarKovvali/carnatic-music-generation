@@ -1,0 +1,32 @@
+{
+  "cmd_full": {
+    "n": 82,
+    "classes": 40,
+    "top1": 79,
+    "top3": 80,
+    "macro_recall": 0.9625
+  },
+  "cmd_30s": {
+    "n": 82,
+    "classes": 40,
+    "top1": 59,
+    "top3": 73,
+    "macro_recall": 0.7375
+  },
+  "saraga_given_sa": {
+    "n": 37,
+    "classes": 24,
+    "top1": 24,
+    "top3": 29,
+    "macro_recall": 0.6632
+  },
+  "saraga_auto": {
+    "n": 37,
+    "classes": 24,
+    "top1": 24,
+    "top3": 29,
+    "macro_recall": 0.6528
+  },
+  "sa_within_50c": 30,
+  "initial_sa_within_50c": 28
+}

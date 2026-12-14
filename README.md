@@ -1,4 +1,8 @@
-# Bēgaḍā · three violin ālāpanas
+# Carnatic music generation and recognition
+
+**[Raga classifier and listening benchmark](classifier/README.md)** · [Agent protocol](classifier/PROTOCOL.md) · [Manodharma guide](classifier/MANODHARMA.md) · [40 raga cards](classifier/CARDS.md)
+
+## Bēgaḍā · three violin ālāpanas
 
 Each performance lasts 30 seconds. A single synthesized violin plays over a quiet four-string drone, without percussion or a fixed beat. Sa is E4 (329.63 Hz).
 

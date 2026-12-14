@@ -1,0 +1,11 @@
+{
+  "n": 37,
+  "classes": 24,
+  "top1": 31,
+  "top3": 33,
+  "macro_recall": 0.875,
+  "shorter_seconds": [
+    69.21,
+    30.47
+  ]
+}

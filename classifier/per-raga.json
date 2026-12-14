@@ -1,0 +1,938 @@
+[
+  {
+    "track": "full",
+    "raga": "Aṭāna",
+    "n": 2,
+    "classes": 1,
+    "top1": 1,
+    "top3": 2,
+    "macro_recall": 0.5
+  },
+  {
+    "track": "full",
+    "raga": "Behāg",
+    "n": 1,
+    "classes": 1,
+    "top1": 1,
+    "top3": 1,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Bhairavi",
+    "n": 3,
+    "classes": 1,
+    "top1": 3,
+    "top3": 3,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Bilahari",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Bēgaḍa",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Dhanyāsi",
+    "n": 3,
+    "classes": 1,
+    "top1": 3,
+    "top3": 3,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Dēvagāndhāri",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Gauḷa",
+    "n": 1,
+    "classes": 1,
+    "top1": 1,
+    "top3": 1,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Harikāmbhōji",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Hussēnī",
+    "n": 2,
+    "classes": 1,
+    "top1": 1,
+    "top3": 1,
+    "macro_recall": 0.5
+  },
+  {
+    "track": "full",
+    "raga": "Kalyāṇi",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Kamās",
+    "n": 1,
+    "classes": 1,
+    "top1": 1,
+    "top3": 1,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Karaharapriya",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Kāmavardani",
+    "n": 3,
+    "classes": 1,
+    "top1": 3,
+    "top3": 3,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Kānaḍa",
+    "n": 2,
+    "classes": 1,
+    "top1": 1,
+    "top3": 1,
+    "macro_recall": 0.5
+  },
+  {
+    "track": "full",
+    "raga": "Kāpi",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Kāṁbhōji",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Kēdāragauḷa",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Madhyamāvati",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Mukhāri",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Māyāmāḷavagauḷa",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Mōhanaṁ",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Nāṭa",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Nāṭakurinji",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Pūrvīkaḷyāṇi",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Rītigauḷa",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Sahānā",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Sencuruṭṭi",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Sindhubhairavi",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Suraṭi",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Sāma",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Sāvēri",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Tōḍi",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Varāḷi",
+    "n": 3,
+    "classes": 1,
+    "top1": 3,
+    "top3": 3,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Yadukula kāṁbōji",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Ānandabhairavi",
+    "n": 1,
+    "classes": 1,
+    "top1": 1,
+    "top3": 1,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Śankarābharaṇaṁ",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Śrī",
+    "n": 3,
+    "classes": 1,
+    "top1": 3,
+    "top3": 3,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Śrīranjani",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "full",
+    "raga": "Ṣanmukhapriya",
+    "n": 3,
+    "classes": 1,
+    "top1": 3,
+    "top3": 3,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "30s",
+    "raga": "Aṭāna",
+    "n": 2,
+    "classes": 1,
+    "top1": 1,
+    "top3": 2,
+    "macro_recall": 0.5
+  },
+  {
+    "track": "30s",
+    "raga": "Behāg",
+    "n": 1,
+    "classes": 1,
+    "top1": 1,
+    "top3": 1,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "30s",
+    "raga": "Bhairavi",
+    "n": 3,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 0.6667
+  },
+  {
+    "track": "30s",
+    "raga": "Bilahari",
+    "n": 2,
+    "classes": 1,
+    "top1": 1,
+    "top3": 2,
+    "macro_recall": 0.5
+  },
+  {
+    "track": "30s",
+    "raga": "Bēgaḍa",
+    "n": 2,
+    "classes": 1,
+    "top1": 1,
+    "top3": 1,
+    "macro_recall": 0.5
+  },
+  {
+    "track": "30s",
+    "raga": "Dhanyāsi",
+    "n": 3,
+    "classes": 1,
+    "top1": 2,
+    "top3": 3,
+    "macro_recall": 0.6667
+  },
+  {
+    "track": "30s",
+    "raga": "Dēvagāndhāri",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "30s",
+    "raga": "Gauḷa",
+    "n": 1,
+    "classes": 1,
+    "top1": 1,
+    "top3": 1,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "30s",
+    "raga": "Harikāmbhōji",
+    "n": 2,
+    "classes": 1,
+    "top1": 1,
+    "top3": 2,
+    "macro_recall": 0.5
+  },
+  {
+    "track": "30s",
+    "raga": "Hussēnī",
+    "n": 2,
+    "classes": 1,
+    "top1": 1,
+    "top3": 1,
+    "macro_recall": 0.5
+  },
+  {
+    "track": "30s",
+    "raga": "Kalyāṇi",
+    "n": 2,
+    "classes": 1,
+    "top1": 1,
+    "top3": 1,
+    "macro_recall": 0.5
+  },
+  {
+    "track": "30s",
+    "raga": "Kamās",
+    "n": 1,
+    "classes": 1,
+    "top1": 1,
+    "top3": 1,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "30s",
+    "raga": "Karaharapriya",
+    "n": 2,
+    "classes": 1,
+    "top1": 1,
+    "top3": 2,
+    "macro_recall": 0.5
+  },
+  {
+    "track": "30s",
+    "raga": "Kāmavardani",
+    "n": 3,
+    "classes": 1,
+    "top1": 2,
+    "top3": 3,
+    "macro_recall": 0.6667
+  },
+  {
+    "track": "30s",
+    "raga": "Kānaḍa",
+    "n": 2,
+    "classes": 1,
+    "top1": 1,
+    "top3": 1,
+    "macro_recall": 0.5
+  },
+  {
+    "track": "30s",
+    "raga": "Kāpi",
+    "n": 2,
+    "classes": 1,
+    "top1": 1,
+    "top3": 1,
+    "macro_recall": 0.5
+  },
+  {
+    "track": "30s",
+    "raga": "Kāṁbhōji",
+    "n": 2,
+    "classes": 1,
+    "top1": 0,
+    "top3": 2,
+    "macro_recall": 0.0
+  },
+  {
+    "track": "30s",
+    "raga": "Kēdāragauḷa",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "30s",
+    "raga": "Madhyamāvati",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "30s",
+    "raga": "Mukhāri",
+    "n": 2,
+    "classes": 1,
+    "top1": 0,
+    "top3": 2,
+    "macro_recall": 0.0
+  },
+  {
+    "track": "30s",
+    "raga": "Māyāmāḷavagauḷa",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "30s",
+    "raga": "Mōhanaṁ",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "30s",
+    "raga": "Nāṭa",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "30s",
+    "raga": "Nāṭakurinji",
+    "n": 2,
+    "classes": 1,
+    "top1": 1,
+    "top3": 2,
+    "macro_recall": 0.5
+  },
+  {
+    "track": "30s",
+    "raga": "Pūrvīkaḷyāṇi",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "30s",
+    "raga": "Rītigauḷa",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "30s",
+    "raga": "Sahānā",
+    "n": 2,
+    "classes": 1,
+    "top1": 1,
+    "top3": 1,
+    "macro_recall": 0.5
+  },
+  {
+    "track": "30s",
+    "raga": "Sencuruṭṭi",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "30s",
+    "raga": "Sindhubhairavi",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "30s",
+    "raga": "Suraṭi",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "30s",
+    "raga": "Sāma",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "30s",
+    "raga": "Sāvēri",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "30s",
+    "raga": "Tōḍi",
+    "n": 2,
+    "classes": 1,
+    "top1": 1,
+    "top3": 1,
+    "macro_recall": 0.5
+  },
+  {
+    "track": "30s",
+    "raga": "Varāḷi",
+    "n": 3,
+    "classes": 1,
+    "top1": 3,
+    "top3": 3,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "30s",
+    "raga": "Yadukula kāṁbōji",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "30s",
+    "raga": "Ānandabhairavi",
+    "n": 1,
+    "classes": 1,
+    "top1": 1,
+    "top3": 1,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "30s",
+    "raga": "Śankarābharaṇaṁ",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "30s",
+    "raga": "Śrī",
+    "n": 3,
+    "classes": 1,
+    "top1": 1,
+    "top3": 3,
+    "macro_recall": 0.3333
+  },
+  {
+    "track": "30s",
+    "raga": "Śrīranjani",
+    "n": 2,
+    "classes": 1,
+    "top1": 1,
+    "top3": 2,
+    "macro_recall": 0.5
+  },
+  {
+    "track": "30s",
+    "raga": "Ṣanmukhapriya",
+    "n": 3,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 0.6667
+  },
+  {
+    "track": "audio",
+    "raga": "Behāg",
+    "n": 3,
+    "classes": 1,
+    "top1": 3,
+    "top3": 3,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "audio",
+    "raga": "Bhairavi",
+    "n": 1,
+    "classes": 1,
+    "top1": 0,
+    "top3": 1,
+    "macro_recall": 0.0
+  },
+  {
+    "track": "audio",
+    "raga": "Bēgaḍa",
+    "n": 2,
+    "classes": 1,
+    "top1": 1,
+    "top3": 1,
+    "macro_recall": 0.5
+  },
+  {
+    "track": "audio",
+    "raga": "Dhanyāsi",
+    "n": 1,
+    "classes": 1,
+    "top1": 1,
+    "top3": 1,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "audio",
+    "raga": "Dēvagāndhāri",
+    "n": 1,
+    "classes": 1,
+    "top1": 1,
+    "top3": 1,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "audio",
+    "raga": "Gauḷa",
+    "n": 1,
+    "classes": 1,
+    "top1": 1,
+    "top3": 1,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "audio",
+    "raga": "Harikāmbhōji",
+    "n": 2,
+    "classes": 1,
+    "top1": 0,
+    "top3": 0,
+    "macro_recall": 0.0
+  },
+  {
+    "track": "audio",
+    "raga": "Hussēnī",
+    "n": 1,
+    "classes": 1,
+    "top1": 0,
+    "top3": 1,
+    "macro_recall": 0.0
+  },
+  {
+    "track": "audio",
+    "raga": "Kalyāṇi",
+    "n": 2,
+    "classes": 1,
+    "top1": 2,
+    "top3": 2,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "audio",
+    "raga": "Kamās",
+    "n": 1,
+    "classes": 1,
+    "top1": 1,
+    "top3": 1,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "audio",
+    "raga": "Karaharapriya",
+    "n": 1,
+    "classes": 1,
+    "top1": 0,
+    "top3": 0,
+    "macro_recall": 0.0
+  },
+  {
+    "track": "audio",
+    "raga": "Kānaḍa",
+    "n": 1,
+    "classes": 1,
+    "top1": 1,
+    "top3": 1,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "audio",
+    "raga": "Kēdāragauḷa",
+    "n": 1,
+    "classes": 1,
+    "top1": 1,
+    "top3": 1,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "audio",
+    "raga": "Madhyamāvati",
+    "n": 2,
+    "classes": 1,
+    "top1": 1,
+    "top3": 1,
+    "macro_recall": 0.5
+  },
+  {
+    "track": "audio",
+    "raga": "Mōhanaṁ",
+    "n": 3,
+    "classes": 1,
+    "top1": 1,
+    "top3": 2,
+    "macro_recall": 0.3333
+  },
+  {
+    "track": "audio",
+    "raga": "Nāṭa",
+    "n": 1,
+    "classes": 1,
+    "top1": 1,
+    "top3": 1,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "audio",
+    "raga": "Rītigauḷa",
+    "n": 1,
+    "classes": 1,
+    "top1": 0,
+    "top3": 0,
+    "macro_recall": 0.0
+  },
+  {
+    "track": "audio",
+    "raga": "Sindhubhairavi",
+    "n": 1,
+    "classes": 1,
+    "top1": 1,
+    "top3": 1,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "audio",
+    "raga": "Suraṭi",
+    "n": 4,
+    "classes": 1,
+    "top1": 4,
+    "top3": 4,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "audio",
+    "raga": "Tōḍi",
+    "n": 3,
+    "classes": 1,
+    "top1": 1,
+    "top3": 3,
+    "macro_recall": 0.3333
+  },
+  {
+    "track": "audio",
+    "raga": "Varāḷi",
+    "n": 1,
+    "classes": 1,
+    "top1": 1,
+    "top3": 1,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "audio",
+    "raga": "Śankarābharaṇaṁ",
+    "n": 1,
+    "classes": 1,
+    "top1": 0,
+    "top3": 0,
+    "macro_recall": 0.0
+  },
+  {
+    "track": "audio",
+    "raga": "Śrīranjani",
+    "n": 1,
+    "classes": 1,
+    "top1": 1,
+    "top3": 1,
+    "macro_recall": 1.0
+  },
+  {
+    "track": "audio",
+    "raga": "Ṣanmukhapriya",
+    "n": 1,
+    "classes": 1,
+    "top1": 1,
+    "top3": 1,
+    "macro_recall": 1.0
+  }
+]
