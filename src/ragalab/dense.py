@@ -13,6 +13,8 @@ def fit(family, power, width, seed, data):
     x, y, v, w, a, b = data
     torch.manual_seed(seed)
     device = "mps" if torch.backends.mps.is_available() else "cpu"
+    if torch.cuda.is_available():
+        device = "cuda"
     u = transform(x, power, family)
     p = transform(v, power, family)
     center = u.mean(0)

@@ -128,6 +128,8 @@ def main():
     torch.manual_seed(646)
     rng = np.random.default_rng(646)
     device = "mps" if torch.backends.mps.is_available() else "cpu"
+    if torch.cuda.is_available():
+        device = "cuda"
     net = network(joint).to(device)
     state = corpus()
     validation = dev()
