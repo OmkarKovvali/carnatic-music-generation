@@ -1,7 +1,10 @@
 import argparse
 import hashlib
 import json
-from concurrent.futures import ThreadPoolExecutor
+import os
+import subprocess
+from functools import lru_cache
+from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 
 import numpy as np
 
@@ -48,6 +51,8 @@ def fetch(row):
 
 
 def summarize(y, p, artists, base):
+    if not np.isfinite(p).all() or (p<0).any() or not np.all(np.isclose(p.sum(1),1) | (p.sum(1)==0)):
+        raise ValueError("Malformed probability vector")
     result = metric(y, p)
     good = (p.argmax(1) == y) & (p.max(1) > 0)
     failed = p.max(1) == 0
@@ -79,51 +84,64 @@ def summarize(y, p, artists, base):
     return result
 
 
-def evaluate(rows):
+@lru_cache(maxsize=1)
+def checkpoints():
     model = load()
     old = dict(np.load(MODEL,allow_pickle=False))
     names = model["config"]["labels"].tolist()
     if names != old["labels"].tolist():
         raise ValueError("Class order changed")
-    results = []
-    for r in rows:
-        path = CACHE / "av" / (r["id"]+".wav")
-        digest = fetch(r)
-        item = {"id":r["id"],"sha256":digest}
-        for sec in DURATIONS:
-            key = str(sec)
+    return model,old,names
+
+
+def predict_mix(r):
+    model,old,_ = checkpoints()
+    path = CACHE / "av" / (r["id"]+".wav")
+    digest = fetch(r)
+    item = {"id":r["id"],"sha256":digest}
+    for sec in DURATIONS:
+        key = str(sec)
+        item["seconds"+key] = 0.0
+        try:
             x = read_audio(path,sec)
             item["seconds"+key] = round(len(x)/RATE,3)
+            hz, t = track(x)
+        except (RuntimeError, ValueError, subprocess.CalledProcessError) as exc:
+            item["error"+key] = str(exc)
+            item[key] = [0.]*40
+            if sec==90:
+                item["old"] = -1
+            continue
+        if sec == 90:
             try:
-                hz, t = track(x)
-            except (RuntimeError, ValueError) as exc:
-                item["error"+key] = str(exc)
-                item[key] = [0.]*40
-                if sec==90:
-                    item["old"] = -1
-                continue
-            if sec == 90:
-                try:
-                    item["old"] = int(rank(old,hz,t,x)[0].argmax())
-                except (ValueError,RuntimeError):
-                    item["old"] = -1
-            try:
-                scores = infer(model,hz,t,evidence(x,t))
-                p, sa = choose(model["config"],*scores)
-                item["sa"+key] = round(sa,3)
-                item[key] = p.tolist()
-            except (ValueError,RuntimeError) as exc:
-                item["error"+key] = str(exc)
-                item[key] = [0.]*40
-        item["listen"] = next((k for k in ("30","90") if max(item[k])>=.90),"180")
-        results.append(item)
-        print(len(results),flush=True)
+                item["old"] = int(rank(old,hz,t,x)[0].argmax())
+            except (ValueError,RuntimeError):
+                item["old"] = -1
+        try:
+            scores = infer(model,hz,t,evidence(x,t))
+            p, sa = choose(model["config"],*scores)
+            item["sa"+key] = round(sa,3)
+            item[key] = p.tolist()
+        except (ValueError,RuntimeError) as exc:
+            item["error"+key] = str(exc)
+            item[key] = [0.]*40
+    item["listen"] = next((k for k in ("30","90") if max(item[k])>=.90 or 0 < item["seconds"+k] < int(k)),"180")
+    return item
+
+
+def evaluate(rows):
+    _,_,names = checkpoints()
+    results = []
+    with ProcessPoolExecutor(int(os.environ.get("RAGA_WORKERS","2"))) as pool:
+        for item in pool.map(predict_mix,rows):
+            results.append(item)
+            print(len(results),flush=True)
     if len({r["sha256"] for r in results}) != len(rows):
         raise ValueError("Duplicate audio prefixes")
     y = np.array([names.index(r["raga"]) for r in rows])
     artists = np.array([r["artist"] for r in rows])
     base = np.array([r["old"] for r in results]) == y
-    report = {"old90":int(base.sum()),"model_sha256":hashlib.sha256(WEIGHTS.read_bytes()).hexdigest()}
+    report = {"manifest_sha256":hashlib.sha256((CONFIG/"av.csv").read_bytes()).hexdigest(),"old90":int(base.sum()),"model_sha256":hashlib.sha256(WEIGHTS.read_bytes()).hexdigest()}
     for k in ["30","90","180","adaptive"]:
         p = np.array([r[r["listen"] if k=="adaptive" else k] for r in results])
         report[k] = summarize(y,p,artists,base)
