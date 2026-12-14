@@ -1,0 +1,5573 @@
+{
+  "summary": {
+    "raw30": {
+      "n": 53,
+      "leads": 8,
+      "classes": 27,
+      "methods": {
+        "base": {
+          "correct": 40,
+          "accuracy": 0.7547169811320755,
+          "interval": [
+            0.66667,
+            0.88889
+          ],
+          "paired_delta": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "f1": 0.7627384960718294,
+          "ece": 0.10569307612648023,
+          "confusions": [
+            [
+              "Bhairavi",
+              "Mukhāri",
+              2
+            ],
+            [
+              "Śrīranjani",
+              "Harikāmbhōji",
+              1
+            ],
+            [
+              "Karaharapriya",
+              "Nāṭakurinji",
+              1
+            ],
+            [
+              "Mōhanaṁ",
+              "Bēgaḍa",
+              1
+            ],
+            [
+              "Tōḍi",
+              "Nāṭakurinji",
+              1
+            ],
+            [
+              "Behāg",
+              "Kamās",
+              1
+            ],
+            [
+              "Tōḍi",
+              "Dhanyāsi",
+              1
+            ],
+            [
+              "Kamās",
+              "Māyāmāḷavagauḷa",
+              1
+            ],
+            [
+              "Ṣanmukhapriya",
+              "Varāḷi",
+              1
+            ],
+            [
+              "Kamās",
+              "Behāg",
+              1
+            ],
+            [
+              "Kānaḍa",
+              "Behāg",
+              1
+            ],
+            [
+              "Śankarābharaṇaṁ",
+              "Sencuruṭṭi",
+              1
+            ]
+          ]
+        },
+        "vote": {
+          "correct": 40,
+          "accuracy": 0.7547169811320755,
+          "interval": [
+            0.66667,
+            0.88889
+          ],
+          "paired_delta": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "f1": 0.7627384960718294,
+          "ece": 0.12461544527385333,
+          "confusions": [
+            [
+              "Bhairavi",
+              "Mukhāri",
+              2
+            ],
+            [
+              "Śrīranjani",
+              "Harikāmbhōji",
+              1
+            ],
+            [
+              "Karaharapriya",
+              "Nāṭakurinji",
+              1
+            ],
+            [
+              "Mōhanaṁ",
+              "Bēgaḍa",
+              1
+            ],
+            [
+              "Tōḍi",
+              "Nāṭakurinji",
+              1
+            ],
+            [
+              "Behāg",
+              "Kamās",
+              1
+            ],
+            [
+              "Tōḍi",
+              "Dhanyāsi",
+              1
+            ],
+            [
+              "Kamās",
+              "Māyāmāḷavagauḷa",
+              1
+            ],
+            [
+              "Ṣanmukhapriya",
+              "Varāḷi",
+              1
+            ],
+            [
+              "Kamās",
+              "Behāg",
+              1
+            ],
+            [
+              "Kānaḍa",
+              "Behāg",
+              1
+            ],
+            [
+              "Śankarābharaṇaṁ",
+              "Sencuruṭṭi",
+              1
+            ]
+          ]
+        },
+        "both": {
+          "correct": 40,
+          "accuracy": 0.7547169811320755,
+          "interval": [
+            0.66667,
+            0.88889
+          ],
+          "paired_delta": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "f1": 0.7627384960718294,
+          "ece": 0.0961759125937625,
+          "confusions": [
+            [
+              "Bhairavi",
+              "Mukhāri",
+              2
+            ],
+            [
+              "Śrīranjani",
+              "Harikāmbhōji",
+              1
+            ],
+            [
+              "Karaharapriya",
+              "Nāṭakurinji",
+              1
+            ],
+            [
+              "Mōhanaṁ",
+              "Bēgaḍa",
+              1
+            ],
+            [
+              "Tōḍi",
+              "Nāṭakurinji",
+              1
+            ],
+            [
+              "Behāg",
+              "Kamās",
+              1
+            ],
+            [
+              "Tōḍi",
+              "Dhanyāsi",
+              1
+            ],
+            [
+              "Kamās",
+              "Māyāmāḷavagauḷa",
+              1
+            ],
+            [
+              "Ṣanmukhapriya",
+              "Varāḷi",
+              1
+            ],
+            [
+              "Kamās",
+              "Behāg",
+              1
+            ],
+            [
+              "Kānaḍa",
+              "Behāg",
+              1
+            ],
+            [
+              "Śankarābharaṇaṁ",
+              "Sencuruṭṭi",
+              1
+            ]
+          ]
+        },
+        "marginal": {
+          "correct": 40,
+          "accuracy": 0.7547169811320755,
+          "interval": [
+            0.66667,
+            0.88889
+          ],
+          "paired_delta": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "f1": 0.7627384960718294,
+          "ece": 0.10420631294899116,
+          "confusions": [
+            [
+              "Bhairavi",
+              "Mukhāri",
+              2
+            ],
+            [
+              "Śrīranjani",
+              "Harikāmbhōji",
+              1
+            ],
+            [
+              "Karaharapriya",
+              "Nāṭakurinji",
+              1
+            ],
+            [
+              "Mōhanaṁ",
+              "Bēgaḍa",
+              1
+            ],
+            [
+              "Tōḍi",
+              "Nāṭakurinji",
+              1
+            ],
+            [
+              "Behāg",
+              "Kamās",
+              1
+            ],
+            [
+              "Tōḍi",
+              "Dhanyāsi",
+              1
+            ],
+            [
+              "Kamās",
+              "Māyāmāḷavagauḷa",
+              1
+            ],
+            [
+              "Ṣanmukhapriya",
+              "Varāḷi",
+              1
+            ],
+            [
+              "Kamās",
+              "Behāg",
+              1
+            ],
+            [
+              "Kānaḍa",
+              "Behāg",
+              1
+            ],
+            [
+              "Śankarābharaṇaṁ",
+              "Sencuruṭṭi",
+              1
+            ]
+          ]
+        },
+        "pooled": {
+          "correct": 39,
+          "accuracy": 0.7358490566037735,
+          "interval": [
+            0.64615,
+            0.88889
+          ],
+          "paired_delta": [
+            -0.03191,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 1,
+          "f1": 0.7528619528619529,
+          "ece": 0.15956389906707602,
+          "confusions": [
+            [
+              "Bhairavi",
+              "Mukhāri",
+              2
+            ],
+            [
+              "Śrīranjani",
+              "Aṭāna",
+              1
+            ],
+            [
+              "Karaharapriya",
+              "Nāṭakurinji",
+              1
+            ],
+            [
+              "Mōhanaṁ",
+              "Bēgaḍa",
+              1
+            ],
+            [
+              "Tōḍi",
+              "Nāṭakurinji",
+              1
+            ],
+            [
+              "Behāg",
+              "Kamās",
+              1
+            ],
+            [
+              "Tōḍi",
+              "Dhanyāsi",
+              1
+            ],
+            [
+              "Kamās",
+              "Māyāmāḷavagauḷa",
+              1
+            ],
+            [
+              "Ṣanmukhapriya",
+              "Varāḷi",
+              1
+            ],
+            [
+              "Kamās",
+              "Behāg",
+              1
+            ],
+            [
+              "Behāg",
+              "Sindhubhairavi",
+              1
+            ],
+            [
+              "Kānaḍa",
+              "Behāg",
+              1
+            ],
+            [
+              "Śankarābharaṇaṁ",
+              "Sencuruṭṭi",
+              1
+            ]
+          ]
+        }
+      },
+      "support": {
+        "Behāg": 2,
+        "Bhairavi": 4,
+        "Bēgaḍa": 1,
+        "Gauḷa": 1,
+        "Harikāmbhōji": 1,
+        "Kalyāṇi": 2,
+        "Kamās": 6,
+        "Karaharapriya": 1,
+        "Kāmavardani": 1,
+        "Kānaḍa": 2,
+        "Kāpi": 2,
+        "Kāṁbhōji": 3,
+        "Kēdāragauḷa": 1,
+        "Mōhanaṁ": 1,
+        "Nāṭa": 1,
+        "Rītigauḷa": 3,
+        "Sahānā": 2,
+        "Sencuruṭṭi": 1,
+        "Sindhubhairavi": 2,
+        "Sāma": 1,
+        "Sāvēri": 3,
+        "Tōḍi": 4,
+        "Ānandabhairavi": 1,
+        "Śankarābharaṇaṁ": 2,
+        "Śrī": 1,
+        "Śrīranjani": 1,
+        "Ṣanmukhapriya": 3
+      },
+      "median_ms": [
+        128.19
+      ]
+    },
+    "matched30": {
+      "n": 25,
+      "leads": 8,
+      "classes": 20,
+      "methods": {
+        "base": {
+          "correct": 20,
+          "accuracy": 0.8,
+          "interval": [
+            0.58333,
+            0.90625
+          ],
+          "paired_delta": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "f1": 0.7666666666666666,
+          "ece": 0.18809983992301352,
+          "confusions": [
+            [
+              "Śrīranjani",
+              "Harikāmbhōji",
+              1
+            ],
+            [
+              "Bhairavi",
+              "Mukhāri",
+              1
+            ],
+            [
+              "Karaharapriya",
+              "Nāṭakurinji",
+              1
+            ],
+            [
+              "Mōhanaṁ",
+              "Bēgaḍa",
+              1
+            ],
+            [
+              "Śankarābharaṇaṁ",
+              "Sencuruṭṭi",
+              1
+            ]
+          ]
+        },
+        "fixed": {
+          "correct": 19,
+          "accuracy": 0.76,
+          "interval": [
+            0.53846,
+            0.86667
+          ],
+          "paired_delta": [
+            -0.16667,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 1,
+          "f1": 0.7733333333333333,
+          "ece": 0.15847331979847198,
+          "confusions": [
+            [
+              "Śrīranjani",
+              "Aṭāna",
+              1
+            ],
+            [
+              "Bhairavi",
+              "Mukhāri",
+              1
+            ],
+            [
+              "Karaharapriya",
+              "Nāṭakurinji",
+              1
+            ],
+            [
+              "Mōhanaṁ",
+              "Bēgaḍa",
+              1
+            ],
+            [
+              "Rītigauḷa",
+              "Kamās",
+              1
+            ],
+            [
+              "Śankarābharaṇaṁ",
+              "Bēgaḍa",
+              1
+            ]
+          ]
+        },
+        "fixed_published": {
+          "correct": 20,
+          "accuracy": 0.8,
+          "interval": [
+            0.65,
+            0.9
+          ],
+          "paired_delta": [
+            -0.125,
+            0.16667
+          ],
+          "wins": 1,
+          "losses": 1,
+          "f1": 0.8066666666666666,
+          "ece": 0.07823562473075435,
+          "confusions": [
+            [
+              "Śrīranjani",
+              "Kēdāragauḷa",
+              1
+            ],
+            [
+              "Bhairavi",
+              "Mukhāri",
+              1
+            ],
+            [
+              "Mōhanaṁ",
+              "Bēgaḍa",
+              1
+            ],
+            [
+              "Rītigauḷa",
+              "Nāṭakurinji",
+              1
+            ],
+            [
+              "Śankarābharaṇaṁ",
+              "Bēgaḍa",
+              1
+            ]
+          ]
+        }
+      },
+      "support": {
+        "Bhairavi": 2,
+        "Gauḷa": 1,
+        "Harikāmbhōji": 1,
+        "Kalyāṇi": 2,
+        "Karaharapriya": 1,
+        "Kānaḍa": 1,
+        "Kāpi": 1,
+        "Kāṁbhōji": 1,
+        "Kēdāragauḷa": 1,
+        "Mōhanaṁ": 1,
+        "Nāṭa": 1,
+        "Rītigauḷa": 3,
+        "Sindhubhairavi": 2,
+        "Sāma": 1,
+        "Sāvēri": 1,
+        "Tōḍi": 1,
+        "Ānandabhairavi": 1,
+        "Śankarābharaṇaṁ": 1,
+        "Śrīranjani": 1,
+        "Ṣanmukhapriya": 1
+      },
+      "median_ms": [
+        128.19
+      ]
+    },
+    "raw90": {
+      "n": 53,
+      "leads": 8,
+      "classes": 27,
+      "methods": {
+        "base": {
+          "correct": 42,
+          "accuracy": 0.7924528301886793,
+          "interval": [
+            0.70588,
+            0.90323
+          ],
+          "paired_delta": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "f1": 0.798148148148148,
+          "ece": 0.06998665541059636,
+          "confusions": [
+            [
+              "Bhairavi",
+              "Mukhāri",
+              2
+            ],
+            [
+              "Kamās",
+              "Behāg",
+              2
+            ],
+            [
+              "Śrīranjani",
+              "Kamās",
+              1
+            ],
+            [
+              "Sencuruṭṭi",
+              "Sindhubhairavi",
+              1
+            ],
+            [
+              "Karaharapriya",
+              "Tōḍi",
+              1
+            ],
+            [
+              "Tōḍi",
+              "Nāṭakurinji",
+              1
+            ],
+            [
+              "Behāg",
+              "Kamās",
+              1
+            ],
+            [
+              "Kānaḍa",
+              "Behāg",
+              1
+            ],
+            [
+              "Śankarābharaṇaṁ",
+              "Sencuruṭṭi",
+              1
+            ]
+          ]
+        },
+        "vote": {
+          "correct": 42,
+          "accuracy": 0.7924528301886793,
+          "interval": [
+            0.70588,
+            0.90323
+          ],
+          "paired_delta": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "f1": 0.798148148148148,
+          "ece": 0.07239308749899681,
+          "confusions": [
+            [
+              "Bhairavi",
+              "Mukhāri",
+              2
+            ],
+            [
+              "Kamās",
+              "Behāg",
+              2
+            ],
+            [
+              "Śrīranjani",
+              "Kamās",
+              1
+            ],
+            [
+              "Sencuruṭṭi",
+              "Sindhubhairavi",
+              1
+            ],
+            [
+              "Karaharapriya",
+              "Tōḍi",
+              1
+            ],
+            [
+              "Tōḍi",
+              "Nāṭakurinji",
+              1
+            ],
+            [
+              "Behāg",
+              "Kamās",
+              1
+            ],
+            [
+              "Kānaḍa",
+              "Behāg",
+              1
+            ],
+            [
+              "Śankarābharaṇaṁ",
+              "Sencuruṭṭi",
+              1
+            ]
+          ]
+        },
+        "both": {
+          "correct": 41,
+          "accuracy": 0.7735849056603774,
+          "interval": [
+            0.69355,
+            0.90323
+          ],
+          "paired_delta": [
+            -0.03191,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 1,
+          "f1": 0.770410453743787,
+          "ece": 0.0694462759319103,
+          "confusions": [
+            [
+              "Bhairavi",
+              "Mukhāri",
+              2
+            ],
+            [
+              "Kamās",
+              "Behāg",
+              2
+            ],
+            [
+              "Śankarābharaṇaṁ",
+              "Sencuruṭṭi",
+              2
+            ],
+            [
+              "Śrīranjani",
+              "Kāṁbhōji",
+              1
+            ],
+            [
+              "Sencuruṭṭi",
+              "Sindhubhairavi",
+              1
+            ],
+            [
+              "Karaharapriya",
+              "Tōḍi",
+              1
+            ],
+            [
+              "Tōḍi",
+              "Nāṭakurinji",
+              1
+            ],
+            [
+              "Behāg",
+              "Kamās",
+              1
+            ],
+            [
+              "Kānaḍa",
+              "Behāg",
+              1
+            ]
+          ]
+        },
+        "marginal": {
+          "correct": 41,
+          "accuracy": 0.7735849056603774,
+          "interval": [
+            0.69355,
+            0.90323
+          ],
+          "paired_delta": [
+            -0.03191,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 1,
+          "f1": 0.770410453743787,
+          "ece": 0.06590942710444901,
+          "confusions": [
+            [
+              "Bhairavi",
+              "Mukhāri",
+              2
+            ],
+            [
+              "Kamās",
+              "Behāg",
+              2
+            ],
+            [
+              "Śankarābharaṇaṁ",
+              "Sencuruṭṭi",
+              2
+            ],
+            [
+              "Śrīranjani",
+              "Kāṁbhōji",
+              1
+            ],
+            [
+              "Sencuruṭṭi",
+              "Sindhubhairavi",
+              1
+            ],
+            [
+              "Karaharapriya",
+              "Tōḍi",
+              1
+            ],
+            [
+              "Tōḍi",
+              "Nāṭakurinji",
+              1
+            ],
+            [
+              "Behāg",
+              "Kamās",
+              1
+            ],
+            [
+              "Kānaḍa",
+              "Behāg",
+              1
+            ]
+          ]
+        },
+        "pooled": {
+          "correct": 42,
+          "accuracy": 0.7924528301886793,
+          "interval": [
+            0.70588,
+            0.90323
+          ],
+          "paired_delta": [
+            0.0,
+            0.0
+          ],
+          "wins": 1,
+          "losses": 1,
+          "f1": 0.7954545454545454,
+          "ece": 0.1628658735248294,
+          "confusions": [
+            [
+              "Bhairavi",
+              "Mukhāri",
+              2
+            ],
+            [
+              "Kamās",
+              "Behāg",
+              2
+            ],
+            [
+              "Śrīranjani",
+              "Aṭāna",
+              1
+            ],
+            [
+              "Sencuruṭṭi",
+              "Sindhubhairavi",
+              1
+            ],
+            [
+              "Karaharapriya",
+              "Tōḍi",
+              1
+            ],
+            [
+              "Tōḍi",
+              "Nāṭakurinji",
+              1
+            ],
+            [
+              "Behāg",
+              "Kamās",
+              1
+            ],
+            [
+              "Behāg",
+              "Sindhubhairavi",
+              1
+            ],
+            [
+              "Kānaḍa",
+              "Behāg",
+              1
+            ]
+          ]
+        }
+      },
+      "support": {
+        "Behāg": 2,
+        "Bhairavi": 4,
+        "Bēgaḍa": 1,
+        "Gauḷa": 1,
+        "Harikāmbhōji": 1,
+        "Kalyāṇi": 2,
+        "Kamās": 6,
+        "Karaharapriya": 1,
+        "Kāmavardani": 1,
+        "Kānaḍa": 2,
+        "Kāpi": 2,
+        "Kāṁbhōji": 3,
+        "Kēdāragauḷa": 1,
+        "Mōhanaṁ": 1,
+        "Nāṭa": 1,
+        "Rītigauḷa": 3,
+        "Sahānā": 2,
+        "Sencuruṭṭi": 1,
+        "Sindhubhairavi": 2,
+        "Sāma": 1,
+        "Sāvēri": 3,
+        "Tōḍi": 4,
+        "Ānandabhairavi": 1,
+        "Śankarābharaṇaṁ": 2,
+        "Śrī": 1,
+        "Śrīranjani": 1,
+        "Ṣanmukhapriya": 3
+      },
+      "median_ms": [
+        264.43
+      ]
+    },
+    "matched90": {
+      "n": 25,
+      "leads": 8,
+      "classes": 20,
+      "methods": {
+        "base": {
+          "correct": 22,
+          "accuracy": 0.88,
+          "interval": [
+            0.66667,
+            0.98077
+          ],
+          "paired_delta": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 0,
+          "f1": 0.8666666666666666,
+          "ece": 0.06373261352950337,
+          "confusions": [
+            [
+              "Śrīranjani",
+              "Kamās",
+              1
+            ],
+            [
+              "Bhairavi",
+              "Mukhāri",
+              1
+            ],
+            [
+              "Karaharapriya",
+              "Tōḍi",
+              1
+            ]
+          ]
+        },
+        "fixed": {
+          "correct": 21,
+          "accuracy": 0.84,
+          "interval": [
+            0.61111,
+            0.95657
+          ],
+          "paired_delta": [
+            -0.16667,
+            0.0
+          ],
+          "wins": 0,
+          "losses": 1,
+          "f1": 0.8566666666666667,
+          "ece": 0.04486923361258278,
+          "confusions": [
+            [
+              "Śrīranjani",
+              "Karaharapriya",
+              1
+            ],
+            [
+              "Bhairavi",
+              "Mukhāri",
+              1
+            ],
+            [
+              "Karaharapriya",
+              "Tōḍi",
+              1
+            ],
+            [
+              "Rītigauḷa",
+              "Suraṭi",
+              1
+            ]
+          ]
+        },
+        "fixed_published": {
+          "correct": 21,
+          "accuracy": 0.84,
+          "interval": [
+            0.72222,
+            0.92308
+          ],
+          "paired_delta": [
+            -0.14286,
+            0.15385
+          ],
+          "wins": 1,
+          "losses": 2,
+          "f1": 0.8566666666666667,
+          "ece": 0.09158810952850027,
+          "confusions": [
+            [
+              "Śrīranjani",
+              "Karaharapriya",
+              1
+            ],
+            [
+              "Bhairavi",
+              "Mukhāri",
+              1
+            ],
+            [
+              "Rītigauḷa",
+              "Suraṭi",
+              1
+            ],
+            [
+              "Harikāmbhōji",
+              "Yadukula kāṁbōji",
+              1
+            ]
+          ]
+        }
+      },
+      "support": {
+        "Bhairavi": 2,
+        "Gauḷa": 1,
+        "Harikāmbhōji": 1,
+        "Kalyāṇi": 2,
+        "Karaharapriya": 1,
+        "Kānaḍa": 1,
+        "Kāpi": 1,
+        "Kāṁbhōji": 1,
+        "Kēdāragauḷa": 1,
+        "Mōhanaṁ": 1,
+        "Nāṭa": 1,
+        "Rītigauḷa": 3,
+        "Sindhubhairavi": 2,
+        "Sāma": 1,
+        "Sāvēri": 1,
+        "Tōḍi": 1,
+        "Ānandabhairavi": 1,
+        "Śankarābharaṇaṁ": 1,
+        "Śrīranjani": 1,
+        "Ṣanmukhapriya": 1
+      },
+      "median_ms": [
+        265.1
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "36b431e2-5584-484a-a1a5-7470e23345bb",
+      "artist": "srividyajanakiraman",
+      "y": 31,
+      "duration": 30,
+      "fold": 0,
+      "times": [
+        0.23314240199999858
+      ],
+      "p": {
+        "base": [
+          31,
+          0.9374073722578149,
+          0
+        ],
+        "vote": [
+          31,
+          0.9584226908791882,
+          0
+        ],
+        "both": [
+          31,
+          0.9420031144894805,
+          0
+        ],
+        "marginal": [
+          31,
+          0.941918342958146,
+          0
+        ],
+        "pooled": [
+          31,
+          0.7931892504145969,
+          0
+        ]
+      }
+    },
+    {
+      "id": "36b431e2-5584-484a-a1a5-7470e23345bb",
+      "artist": "srividyajanakiraman",
+      "y": 31,
+      "duration": 90,
+      "fold": 0,
+      "times": [
+        0.30465180600003805
+      ],
+      "p": {
+        "base": [
+          31,
+          0.9997480133177347,
+          0
+        ],
+        "vote": [
+          31,
+          0.9997487330846453,
+          0
+        ],
+        "both": [
+          31,
+          0.9997032920635609,
+          0
+        ],
+        "marginal": [
+          31,
+          0.9997019600671389,
+          0
+        ],
+        "pooled": [
+          31,
+          0.790560214701936,
+          0
+        ]
+      }
+    },
+    {
+      "id": "415e65d6-77eb-4e06-a98f-c413151939b6",
+      "artist": "rithvikraja",
+      "y": 11,
+      "duration": 30,
+      "fold": 0,
+      "times": [
+        0.1279779479999661
+      ],
+      "p": {
+        "base": [
+          11,
+          0.5806442134547516,
+          0
+        ],
+        "vote": [
+          11,
+          0.4818288134571832,
+          0
+        ],
+        "both": [
+          11,
+          0.5104774228879454,
+          0
+        ],
+        "marginal": [
+          11,
+          0.4685536409880886,
+          0
+        ],
+        "pooled": [
+          11,
+          0.5155045930545292,
+          0
+        ]
+      }
+    },
+    {
+      "id": "415e65d6-77eb-4e06-a98f-c413151939b6",
+      "artist": "rithvikraja",
+      "y": 11,
+      "duration": 90,
+      "fold": 0,
+      "times": [
+        0.2742682679999007
+      ],
+      "p": {
+        "base": [
+          11,
+          0.8274629522784235,
+          0
+        ],
+        "vote": [
+          11,
+          0.8228930475466251,
+          0
+        ],
+        "both": [
+          11,
+          0.8497533541181409,
+          0
+        ],
+        "marginal": [
+          11,
+          0.8487541604145951,
+          0
+        ],
+        "pooled": [
+          11,
+          0.6393604120407695,
+          0
+        ]
+      }
+    },
+    {
+      "id": "47099770-87c1-4810-a8d7-d2e51906fc10",
+      "artist": "srividyajanakiraman",
+      "y": 38,
+      "duration": 30,
+      "fold": 0,
+      "times": [
+        0.128914438000038
+      ],
+      "p": {
+        "base": [
+          8,
+          0.580276140903179,
+          0
+        ],
+        "vote": [
+          8,
+          0.6082530333212813,
+          0
+        ],
+        "both": [
+          8,
+          0.46048298702117707,
+          0
+        ],
+        "marginal": [
+          8,
+          0.4547483274160527,
+          0
+        ],
+        "pooled": [
+          0,
+          0.28992908688965535,
+          0
+        ],
+        "fixed": [
+          0,
+          0.1117007930093293,
+          0
+        ],
+        "fixed_published": [
+          17,
+          0.09568451253572033,
+          0
+        ]
+      },
+      "ref_cents": -669.0000044180916
+    },
+    {
+      "id": "47099770-87c1-4810-a8d7-d2e51906fc10",
+      "artist": "srividyajanakiraman",
+      "y": 38,
+      "duration": 90,
+      "fold": 0,
+      "times": [
+        0.26382428699992033
+      ],
+      "p": {
+        "base": [
+          11,
+          0.2831280186526131,
+          0
+        ],
+        "vote": [
+          11,
+          0.27260727484441943,
+          0
+        ],
+        "both": [
+          16,
+          0.19037262549560588,
+          0
+        ],
+        "marginal": [
+          16,
+          0.18988941544739737,
+          0
+        ],
+        "pooled": [
+          0,
+          0.11774558558136769,
+          0
+        ],
+        "fixed": [
+          12,
+          0.21135235504129346,
+          0
+        ],
+        "fixed_published": [
+          12,
+          0.1733223539850981,
+          0
+        ]
+      },
+      "ref_cents": -669.0000044180916
+    },
+    {
+      "id": "4e2ee259-5448-4843-b29c-fc74906376f6",
+      "artist": "rithvikraja",
+      "y": 32,
+      "duration": 30,
+      "fold": 0,
+      "times": [
+        0.13157110099996316
+      ],
+      "p": {
+        "base": [
+          32,
+          0.9993926551418373,
+          0
+        ],
+        "vote": [
+          32,
+          0.999104706956841,
+          0
+        ],
+        "both": [
+          32,
+          0.9994938639315503,
+          0
+        ],
+        "marginal": [
+          32,
+          0.9994389102443908,
+          0
+        ],
+        "pooled": [
+          32,
+          0.8040160864206843,
+          0
+        ],
+        "fixed": [
+          32,
+          0.9996379869007002,
+          0
+        ],
+        "fixed_published": [
+          32,
+          0.9925857680446061,
+          0
+        ]
+      },
+      "ref_cents": -0.9999999999999746
+    },
+    {
+      "id": "4e2ee259-5448-4843-b29c-fc74906376f6",
+      "artist": "rithvikraja",
+      "y": 32,
+      "duration": 90,
+      "fold": 0,
+      "times": [
+        0.265189032999956
+      ],
+      "p": {
+        "base": [
+          32,
+          0.9966652137109064,
+          0
+        ],
+        "vote": [
+          32,
+          0.996102140456333,
+          0
+        ],
+        "both": [
+          32,
+          0.9972708891600065,
+          0
+        ],
+        "marginal": [
+          32,
+          0.9968682813459234,
+          0
+        ],
+        "pooled": [
+          32,
+          0.7845781628563094,
+          0
+        ],
+        "fixed": [
+          32,
+          0.997755419378984,
+          0
+        ],
+        "fixed_published": [
+          32,
+          0.9951878327183804,
+          0
+        ]
+      },
+      "ref_cents": -0.9999999999999746
+    },
+    {
+      "id": "6c860efd-82e8-4df5-8c54-ec212edeb888",
+      "artist": "rithvikraja",
+      "y": 17,
+      "duration": 30,
+      "fold": 0,
+      "times": [
+        0.12749463099999048
+      ],
+      "p": {
+        "base": [
+          17,
+          0.8204715814687893,
+          0
+        ],
+        "vote": [
+          17,
+          0.8209675441761857,
+          0
+        ],
+        "both": [
+          17,
+          0.8742160441366332,
+          0
+        ],
+        "marginal": [
+          17,
+          0.8638909104272862,
+          0
+        ],
+        "pooled": [
+          17,
+          0.6482122963419368,
+          0
+        ],
+        "fixed": [
+          17,
+          0.8479844191979894,
+          0
+        ],
+        "fixed_published": [
+          17,
+          0.872358736717402,
+          0
+        ]
+      },
+      "ref_cents": -2.000000000000008
+    },
+    {
+      "id": "6c860efd-82e8-4df5-8c54-ec212edeb888",
+      "artist": "rithvikraja",
+      "y": 17,
+      "duration": 90,
+      "fold": 0,
+      "times": [
+        0.2711484939999309
+      ],
+      "p": {
+        "base": [
+          17,
+          0.9874880219827065,
+          0
+        ],
+        "vote": [
+          17,
+          0.9887298085961541,
+          0
+        ],
+        "both": [
+          17,
+          0.9932025627524428,
+          0
+        ],
+        "marginal": [
+          17,
+          0.9930866164393061,
+          0
+        ],
+        "pooled": [
+          17,
+          0.6359815132411738,
+          0
+        ],
+        "fixed": [
+          17,
+          0.9825730156062521,
+          0
+        ],
+        "fixed_published": [
+          17,
+          0.9895359809754507,
+          0
+        ]
+      },
+      "ref_cents": -2.000000000000008
+    },
+    {
+      "id": "75c4ac9f-ce32-4449-94a1-965ace2d7df7",
+      "artist": "rithvikraja",
+      "y": 37,
+      "duration": 30,
+      "fold": 0,
+      "times": [
+        0.13111477900008595
+      ],
+      "p": {
+        "base": [
+          37,
+          0.1975116393243369,
+          0
+        ],
+        "vote": [
+          37,
+          0.20155244138593317,
+          0
+        ],
+        "both": [
+          37,
+          0.2174720497764408,
+          0
+        ],
+        "marginal": [
+          37,
+          0.19110730475139065,
+          0
+        ],
+        "pooled": [
+          37,
+          0.21314658949898194,
+          0
+        ]
+      }
+    },
+    {
+      "id": "75c4ac9f-ce32-4449-94a1-965ace2d7df7",
+      "artist": "rithvikraja",
+      "y": 37,
+      "duration": 90,
+      "fold": 0,
+      "times": [
+        0.27022226999997656
+      ],
+      "p": {
+        "base": [
+          37,
+          0.8866086899118414,
+          0
+        ],
+        "vote": [
+          37,
+          0.8767728496444348,
+          0
+        ],
+        "both": [
+          37,
+          0.9154700938162684,
+          0
+        ],
+        "marginal": [
+          37,
+          0.9087064025298064,
+          0
+        ],
+        "pooled": [
+          37,
+          0.7264130028429051,
+          0
+        ]
+      }
+    },
+    {
+      "id": "8ea50416-583b-4a7f-891c-dc21b1a3c2c9",
+      "artist": "rithvikraja",
+      "y": 2,
+      "duration": 30,
+      "fold": 0,
+      "times": [
+        0.12730656999997336
+      ],
+      "p": {
+        "base": [
+          19,
+          0.4235824733212722,
+          0
+        ],
+        "vote": [
+          19,
+          0.41169995365837725,
+          0
+        ],
+        "both": [
+          19,
+          0.45016191848411835,
+          0
+        ],
+        "marginal": [
+          19,
+          0.44957996845200376,
+          0
+        ],
+        "pooled": [
+          19,
+          0.4323322490467794,
+          0
+        ],
+        "fixed": [
+          19,
+          0.43627065077522376,
+          0
+        ],
+        "fixed_published": [
+          19,
+          0.6716626528848633,
+          0
+        ]
+      },
+      "ref_cents": 0.0
+    },
+    {
+      "id": "8ea50416-583b-4a7f-891c-dc21b1a3c2c9",
+      "artist": "rithvikraja",
+      "y": 2,
+      "duration": 90,
+      "fold": 0,
+      "times": [
+        0.2651617870000109
+      ],
+      "p": {
+        "base": [
+          19,
+          0.6053508894308892,
+          0
+        ],
+        "vote": [
+          19,
+          0.6050540547387738,
+          0
+        ],
+        "both": [
+          19,
+          0.46876088445361674,
+          0
+        ],
+        "marginal": [
+          19,
+          0.46452206134010615,
+          0
+        ],
+        "pooled": [
+          19,
+          0.338208552239501,
+          0
+        ],
+        "fixed": [
+          19,
+          0.6882052224552323,
+          0
+        ],
+        "fixed_published": [
+          19,
+          0.5739344980358219,
+          0
+        ]
+      },
+      "ref_cents": 0.0
+    },
+    {
+      "id": "9c7784e0-b808-466e-bd43-582b8ab4f8fb",
+      "artist": "srividyajanakiraman",
+      "y": 2,
+      "duration": 30,
+      "fold": 0,
+      "times": [
+        0.12751187900005334
+      ],
+      "p": {
+        "base": [
+          2,
+          0.6159164534745736,
+          0
+        ],
+        "vote": [
+          2,
+          0.663971346771942,
+          0
+        ],
+        "both": [
+          2,
+          0.6269543832053583,
+          0
+        ],
+        "marginal": [
+          2,
+          0.6259283512264879,
+          0
+        ],
+        "pooled": [
+          2,
+          0.748982358745658,
+          0
+        ]
+      }
+    },
+    {
+      "id": "9c7784e0-b808-466e-bd43-582b8ab4f8fb",
+      "artist": "srividyajanakiraman",
+      "y": 2,
+      "duration": 90,
+      "fold": 0,
+      "times": [
+        0.26196171199990204
+      ],
+      "p": {
+        "base": [
+          2,
+          0.9987039724570321,
+          0
+        ],
+        "vote": [
+          2,
+          0.998688579976353,
+          0
+        ],
+        "both": [
+          2,
+          0.9991407883697109,
+          0
+        ],
+        "marginal": [
+          2,
+          0.9991139439651827,
+          0
+        ],
+        "pooled": [
+          2,
+          0.9403408650163059,
+          0
+        ]
+      }
+    },
+    {
+      "id": "c6e17b47-57cd-4095-bfab-4cb7f335357c",
+      "artist": "srividyajanakiraman",
+      "y": 30,
+      "duration": 30,
+      "fold": 0,
+      "times": [
+        0.12778417899994565
+      ],
+      "p": {
+        "base": [
+          30,
+          0.6342480719699364,
+          0
+        ],
+        "vote": [
+          30,
+          0.5914625854212876,
+          0
+        ],
+        "both": [
+          30,
+          0.9054209606725657,
+          0
+        ],
+        "marginal": [
+          30,
+          0.8950543470005452,
+          0
+        ],
+        "pooled": [
+          30,
+          0.5443527817053698,
+          0
+        ],
+        "fixed": [
+          30,
+          0.798985124319416,
+          0
+        ],
+        "fixed_published": [
+          30,
+          0.7421210410710916,
+          0
+        ]
+      },
+      "ref_cents": 3.9999999999999005
+    },
+    {
+      "id": "c6e17b47-57cd-4095-bfab-4cb7f335357c",
+      "artist": "srividyajanakiraman",
+      "y": 30,
+      "duration": 90,
+      "fold": 0,
+      "times": [
+        0.2648992320000616
+      ],
+      "p": {
+        "base": [
+          30,
+          0.870636153989543,
+          0
+        ],
+        "vote": [
+          30,
+          0.8629149912391691,
+          0
+        ],
+        "both": [
+          30,
+          0.9002536120605856,
+          0
+        ],
+        "marginal": [
+          30,
+          0.899729527575066,
+          0
+        ],
+        "pooled": [
+          30,
+          0.5880884445752743,
+          0
+        ],
+        "fixed": [
+          30,
+          0.8388878968868452,
+          0
+        ],
+        "fixed_published": [
+          30,
+          0.586638576791005,
+          0
+        ]
+      },
+      "ref_cents": 3.9999999999999005
+    },
+    {
+      "id": "ca4ee2d1-401b-45d9-aa0c-bd8912b7292b",
+      "artist": "rithvikraja",
+      "y": 27,
+      "duration": 30,
+      "fold": 0,
+      "times": [
+        0.1256145380000362
+      ],
+      "p": {
+        "base": [
+          27,
+          0.5613288343728586,
+          0
+        ],
+        "vote": [
+          27,
+          0.5740274775388784,
+          0
+        ],
+        "both": [
+          27,
+          0.6698449591852542,
+          0
+        ],
+        "marginal": [
+          27,
+          0.6546905251033295,
+          0
+        ],
+        "pooled": [
+          27,
+          0.4168055888005687,
+          0
+        ]
+      }
+    },
+    {
+      "id": "ca4ee2d1-401b-45d9-aa0c-bd8912b7292b",
+      "artist": "rithvikraja",
+      "y": 27,
+      "duration": 90,
+      "fold": 0,
+      "times": [
+        0.26102488100002574
+      ],
+      "p": {
+        "base": [
+          28,
+          0.7625807265143851,
+          0
+        ],
+        "vote": [
+          28,
+          0.7374616633461831,
+          0
+        ],
+        "both": [
+          28,
+          0.7576301807567889,
+          0
+        ],
+        "marginal": [
+          28,
+          0.6827189457553986,
+          0
+        ],
+        "pooled": [
+          28,
+          0.4333959564878568,
+          0
+        ]
+      }
+    },
+    {
+      "id": "d485028d-a42c-4a03-a5b9-c927b9eb8b85",
+      "artist": "kpnandini",
+      "y": 12,
+      "duration": 30,
+      "fold": 0,
+      "times": [
+        0.12522892699996646
+      ],
+      "p": {
+        "base": [
+          23,
+          0.48524978613228825,
+          0
+        ],
+        "vote": [
+          23,
+          0.4380611787056367,
+          0
+        ],
+        "both": [
+          23,
+          0.2986615082925172,
+          0
+        ],
+        "marginal": [
+          23,
+          0.2741339262016561,
+          0
+        ],
+        "pooled": [
+          23,
+          0.2302375019938487,
+          0
+        ],
+        "fixed": [
+          23,
+          0.523415459623705,
+          0
+        ],
+        "fixed_published": [
+          12,
+          0.9628266939322151,
+          0
+        ]
+      },
+      "ref_cents": 0.0
+    },
+    {
+      "id": "d485028d-a42c-4a03-a5b9-c927b9eb8b85",
+      "artist": "kpnandini",
+      "y": 12,
+      "duration": 90,
+      "fold": 0,
+      "times": [
+        0.26315131199999087
+      ],
+      "p": {
+        "base": [
+          32,
+          0.32236092894730856,
+          0
+        ],
+        "vote": [
+          32,
+          0.31880193544729646,
+          0
+        ],
+        "both": [
+          32,
+          0.38172937245177224,
+          0
+        ],
+        "marginal": [
+          32,
+          0.3692211387625533,
+          0
+        ],
+        "pooled": [
+          32,
+          0.2584040835665048,
+          0
+        ],
+        "fixed": [
+          32,
+          0.3747857093538585,
+          0
+        ],
+        "fixed_published": [
+          12,
+          0.9914894428613256,
+          0
+        ]
+      },
+      "ref_cents": 0.0
+    },
+    {
+      "id": "d859fa0a-300d-4e53-b6bd-2366e12397e6",
+      "artist": "rithvikraja",
+      "y": 26,
+      "duration": 30,
+      "fold": 0,
+      "times": [
+        0.12549072900003466
+      ],
+      "p": {
+        "base": [
+          26,
+          0.9991780395121441,
+          0
+        ],
+        "vote": [
+          26,
+          0.9990149920322455,
+          0
+        ],
+        "both": [
+          26,
+          0.9994423520561873,
+          0
+        ],
+        "marginal": [
+          26,
+          0.9994406461784118,
+          0
+        ],
+        "pooled": [
+          26,
+          0.6757521541114733,
+          0
+        ]
+      }
+    },
+    {
+      "id": "d859fa0a-300d-4e53-b6bd-2366e12397e6",
+      "artist": "rithvikraja",
+      "y": 26,
+      "duration": 90,
+      "fold": 0,
+      "times": [
+        0.26259121700002197
+      ],
+      "p": {
+        "base": [
+          26,
+          0.9996395330497486,
+          0
+        ],
+        "vote": [
+          26,
+          0.9995894528518044,
+          0
+        ],
+        "both": [
+          26,
+          0.9996561713244001,
+          0
+        ],
+        "marginal": [
+          26,
+          0.9996559768858132,
+          0
+        ],
+        "pooled": [
+          26,
+          0.7759642979862428,
+          0
+        ]
+      }
+    },
+    {
+      "id": "e8027bb2-7550-4da5-afed-e40e353d497b",
+      "artist": "srividyajanakiraman",
+      "y": 22,
+      "duration": 30,
+      "fold": 0,
+      "times": [
+        0.12720625199995084
+      ],
+      "p": {
+        "base": [
+          22,
+          0.9928553872331664,
+          0
+        ],
+        "vote": [
+          22,
+          0.9913448867631369,
+          0
+        ],
+        "both": [
+          22,
+          0.9940267554916488,
+          0
+        ],
+        "marginal": [
+          22,
+          0.9937420487000496,
+          0
+        ],
+        "pooled": [
+          22,
+          0.8165843647473833,
+          0
+        ],
+        "fixed": [
+          22,
+          0.9932107813001757,
+          0
+        ],
+        "fixed_published": [
+          22,
+          0.9957205123275732,
+          0
+        ]
+      },
+      "ref_cents": -0.9999999999997823
+    },
+    {
+      "id": "e8027bb2-7550-4da5-afed-e40e353d497b",
+      "artist": "srividyajanakiraman",
+      "y": 22,
+      "duration": 90,
+      "fold": 0,
+      "times": [
+        0.26187776799997664
+      ],
+      "p": {
+        "base": [
+          22,
+          0.9997789552394378,
+          0
+        ],
+        "vote": [
+          22,
+          0.9997646532779868,
+          0
+        ],
+        "both": [
+          22,
+          0.9998463989395027,
+          0
+        ],
+        "marginal": [
+          22,
+          0.9998455737135085,
+          0
+        ],
+        "pooled": [
+          22,
+          0.9367658989241227,
+          0
+        ],
+        "fixed": [
+          22,
+          0.9998411126058024,
+          0
+        ],
+        "fixed_published": [
+          22,
+          0.9999064004264411,
+          0
+        ]
+      },
+      "ref_cents": -0.9999999999997823
+    },
+    {
+      "id": "0a1c2ae7-e933-458d-afac-fa081338d5de",
+      "artist": "chaitrasairam",
+      "y": 21,
+      "duration": 30,
+      "fold": 1,
+      "times": [
+        0.15410889299994324
+      ],
+      "p": {
+        "base": [
+          4,
+          0.4532048808312429,
+          0
+        ],
+        "vote": [
+          4,
+          0.35936335115202345,
+          0
+        ],
+        "both": [
+          4,
+          0.29035187755335967,
+          0
+        ],
+        "marginal": [
+          4,
+          0.2644744652710552,
+          0
+        ],
+        "pooled": [
+          4,
+          0.2610026024842644,
+          0
+        ],
+        "fixed": [
+          4,
+          0.5940844007169162,
+          0
+        ],
+        "fixed_published": [
+          4,
+          0.3735782893195591,
+          0
+        ]
+      },
+      "ref_cents": -11.999999999999957
+    },
+    {
+      "id": "0a1c2ae7-e933-458d-afac-fa081338d5de",
+      "artist": "chaitrasairam",
+      "y": 21,
+      "duration": 90,
+      "fold": 1,
+      "times": [
+        0.27595748600003844
+      ],
+      "p": {
+        "base": [
+          21,
+          0.694801787123836,
+          0
+        ],
+        "vote": [
+          21,
+          0.696879720757306,
+          0
+        ],
+        "both": [
+          21,
+          0.7625104606287592,
+          0
+        ],
+        "marginal": [
+          21,
+          0.7606736167073711,
+          0
+        ],
+        "pooled": [
+          21,
+          0.6465405306918641,
+          0
+        ],
+        "fixed": [
+          21,
+          0.6948027417305225,
+          0
+        ],
+        "fixed_published": [
+          21,
+          0.4903860551328509,
+          0
+        ]
+      },
+      "ref_cents": -11.999999999999957
+    },
+    {
+      "id": "0bc86ae5-dcfc-42ec-916e-bd9a1288f31d",
+      "artist": "vasundararajagopal",
+      "y": 32,
+      "duration": 30,
+      "fold": 1,
+      "times": [
+        0.12389920099997198
+      ],
+      "p": {
+        "base": [
+          23,
+          0.12541668015235802,
+          0
+        ],
+        "vote": [
+          23,
+          0.14005992223176966,
+          0
+        ],
+        "both": [
+          23,
+          0.21621922814456415,
+          0
+        ],
+        "marginal": [
+          23,
+          0.18615365451215218,
+          0
+        ],
+        "pooled": [
+          23,
+          0.1820706918224373,
+          0
+        ]
+      }
+    },
+    {
+      "id": "0bc86ae5-dcfc-42ec-916e-bd9a1288f31d",
+      "artist": "vasundararajagopal",
+      "y": 32,
+      "duration": 90,
+      "fold": 1,
+      "times": [
+        0.2607987809999486
+      ],
+      "p": {
+        "base": [
+          23,
+          0.3449597597152726,
+          0
+        ],
+        "vote": [
+          23,
+          0.3416720259429107,
+          0
+        ],
+        "both": [
+          23,
+          0.42435187604191776,
+          0
+        ],
+        "marginal": [
+          23,
+          0.405766792735255,
+          0
+        ],
+        "pooled": [
+          23,
+          0.4022083599926763,
+          0
+        ]
+      }
+    },
+    {
+      "id": "16a3263f-31dc-40da-839b-f5955b77c0b6",
+      "artist": "akkaraisisters",
+      "y": 39,
+      "duration": 30,
+      "fold": 1,
+      "times": [
+        0.12502707800001645
+      ],
+      "p": {
+        "base": [
+          39,
+          0.9835046709432902,
+          0
+        ],
+        "vote": [
+          39,
+          0.9855588394314068,
+          0
+        ],
+        "both": [
+          39,
+          0.9901453564136311,
+          0
+        ],
+        "marginal": [
+          39,
+          0.9896108323151119,
+          0
+        ],
+        "pooled": [
+          39,
+          0.9807375117163696,
+          0
+        ],
+        "fixed": [
+          39,
+          0.9873201353972293,
+          0
+        ],
+        "fixed_published": [
+          39,
+          0.9603897374140551,
+          0
+        ]
+      },
+      "ref_cents": -3.999999999999936
+    },
+    {
+      "id": "16a3263f-31dc-40da-839b-f5955b77c0b6",
+      "artist": "akkaraisisters",
+      "y": 39,
+      "duration": 90,
+      "fold": 1,
+      "times": [
+        0.26373922300001595
+      ],
+      "p": {
+        "base": [
+          39,
+          0.9987919903581111,
+          0
+        ],
+        "vote": [
+          39,
+          0.9987283480815471,
+          0
+        ],
+        "both": [
+          39,
+          0.9989333715689042,
+          0
+        ],
+        "marginal": [
+          39,
+          0.9989082004032528,
+          0
+        ],
+        "pooled": [
+          39,
+          0.9743838199932631,
+          0
+        ],
+        "fixed": [
+          39,
+          0.9988047374987754,
+          0
+        ],
+        "fixed_published": [
+          39,
+          0.996328558907785,
+          0
+        ]
+      },
+      "ref_cents": -3.999999999999936
+    },
+    {
+      "id": "56b13d8e-5237-4980-96e2-ffb5528b93db",
+      "artist": "akkaraisisters",
+      "y": 31,
+      "duration": 30,
+      "fold": 1,
+      "times": [
+        0.12391065000008439
+      ],
+      "p": {
+        "base": [
+          31,
+          0.8476981638103047,
+          0
+        ],
+        "vote": [
+          31,
+          0.8447376215469582,
+          0
+        ],
+        "both": [
+          31,
+          0.8773120480950936,
+          0
+        ],
+        "marginal": [
+          31,
+          0.8773112338422939,
+          0
+        ],
+        "pooled": [
+          31,
+          0.8770720649242258,
+          0
+        ]
+      }
+    },
+    {
+      "id": "56b13d8e-5237-4980-96e2-ffb5528b93db",
+      "artist": "akkaraisisters",
+      "y": 31,
+      "duration": 90,
+      "fold": 1,
+      "times": [
+        0.2661070630000495
+      ],
+      "p": {
+        "base": [
+          31,
+          0.9895507458179253,
+          0
+        ],
+        "vote": [
+          31,
+          0.9900986205741269,
+          0
+        ],
+        "both": [
+          31,
+          0.9933933566270989,
+          0
+        ],
+        "marginal": [
+          31,
+          0.9933914932961511,
+          0
+        ],
+        "pooled": [
+          31,
+          0.9927396100128459,
+          0
+        ]
+      }
+    },
+    {
+      "id": "5fa0bcfd-c71e-4d6f-940e-0cef6fbc2a32",
+      "artist": "akkaraisisters",
+      "y": 25,
+      "duration": 30,
+      "fold": 1,
+      "times": [
+        0.12579717199992047
+      ],
+      "p": {
+        "base": [
+          25,
+          0.605043471325133,
+          0
+        ],
+        "vote": [
+          25,
+          0.5328479540672548,
+          0
+        ],
+        "both": [
+          25,
+          0.38634816155664436,
+          0
+        ],
+        "marginal": [
+          25,
+          0.3859232576834735,
+          0
+        ],
+        "pooled": [
+          25,
+          0.3849415508031515,
+          0
+        ],
+        "fixed": [
+          11,
+          0.32777987240123413,
+          0
+        ],
+        "fixed_published": [
+          23,
+          0.4603836311845292,
+          0
+        ]
+      },
+      "ref_cents": 706.0000062434636
+    },
+    {
+      "id": "5fa0bcfd-c71e-4d6f-940e-0cef6fbc2a32",
+      "artist": "akkaraisisters",
+      "y": 25,
+      "duration": 90,
+      "fold": 1,
+      "times": [
+        0.2677817320000031
+      ],
+      "p": {
+        "base": [
+          25,
+          0.9929261129264016,
+          0
+        ],
+        "vote": [
+          25,
+          0.9913101668699447,
+          0
+        ],
+        "both": [
+          25,
+          0.9903509290299627,
+          0
+        ],
+        "marginal": [
+          25,
+          0.9903462002153797,
+          0
+        ],
+        "pooled": [
+          25,
+          0.9855600100181663,
+          0
+        ],
+        "fixed": [
+          29,
+          0.41532927098852085,
+          0
+        ],
+        "fixed_published": [
+          29,
+          0.7538729250886659,
+          0
+        ]
+      },
+      "ref_cents": 706.0000062434636
+    },
+    {
+      "id": "6c7f0f18-0ba6-471a-b641-0231ed4b7377",
+      "artist": "akkaraisisters",
+      "y": 13,
+      "duration": 30,
+      "fold": 1,
+      "times": [
+        0.12447299500001918
+      ],
+      "p": {
+        "base": [
+          13,
+          0.9968474275264783,
+          0
+        ],
+        "vote": [
+          13,
+          0.996475434833556,
+          0
+        ],
+        "both": [
+          13,
+          0.9965882561222946,
+          0
+        ],
+        "marginal": [
+          13,
+          0.9965747604726145,
+          0
+        ],
+        "pooled": [
+          13,
+          0.99415534503465,
+          0
+        ]
+      }
+    },
+    {
+      "id": "6c7f0f18-0ba6-471a-b641-0231ed4b7377",
+      "artist": "akkaraisisters",
+      "y": 13,
+      "duration": 90,
+      "fold": 1,
+      "times": [
+        0.2616245080000681
+      ],
+      "p": {
+        "base": [
+          13,
+          0.9995786711617831,
+          0
+        ],
+        "vote": [
+          13,
+          0.9995533915421311,
+          0
+        ],
+        "both": [
+          13,
+          0.9995563394276963,
+          0
+        ],
+        "marginal": [
+          13,
+          0.9995514511951394,
+          0
+        ],
+        "pooled": [
+          13,
+          0.9893872606603135,
+          0
+        ]
+      }
+    },
+    {
+      "id": "6feaf61d-1ac3-4f35-a73f-7f4ea6647056",
+      "artist": "vasundararajagopal",
+      "y": 25,
+      "duration": 30,
+      "fold": 1,
+      "times": [
+        0.12421181599995634
+      ],
+      "p": {
+        "base": [
+          25,
+          0.6996542584808046,
+          0
+        ],
+        "vote": [
+          25,
+          0.7159586896272967,
+          0
+        ],
+        "both": [
+          25,
+          0.6828035762792376,
+          0
+        ],
+        "marginal": [
+          25,
+          0.6492844250912924,
+          0
+        ],
+        "pooled": [
+          25,
+          0.6176419663331719,
+          0
+        ],
+        "fixed": [
+          25,
+          0.7254897742300626,
+          0
+        ],
+        "fixed_published": [
+          25,
+          0.6674961961272287,
+          0
+        ]
+      },
+      "ref_cents": -11.000000000000254
+    },
+    {
+      "id": "6feaf61d-1ac3-4f35-a73f-7f4ea6647056",
+      "artist": "vasundararajagopal",
+      "y": 25,
+      "duration": 90,
+      "fold": 1,
+      "times": [
+        0.2717782590000297
+      ],
+      "p": {
+        "base": [
+          25,
+          0.9649869633770144,
+          1
+        ],
+        "vote": [
+          25,
+          0.9667070524095084,
+          1
+        ],
+        "both": [
+          25,
+          0.9499653329421691,
+          1
+        ],
+        "marginal": [
+          25,
+          0.9472137857627744,
+          0
+        ],
+        "pooled": [
+          25,
+          0.4378693149645329,
+          0
+        ],
+        "fixed": [
+          25,
+          0.9923639573489889,
+          0
+        ],
+        "fixed_published": [
+          25,
+          0.9940055014194695,
+          0
+        ]
+      },
+      "ref_cents": -11.000000000000254
+    },
+    {
+      "id": "7a9eb235-f59f-4ef4-9507-4b9561f63bbe",
+      "artist": "kuldeeppai",
+      "y": 11,
+      "duration": 30,
+      "fold": 1,
+      "times": [
+        0.12537083400002302
+      ],
+      "p": {
+        "base": [
+          11,
+          0.9654636677163206,
+          0
+        ],
+        "vote": [
+          11,
+          0.9616705750128551,
+          0
+        ],
+        "both": [
+          11,
+          0.9842542597897354,
+          0
+        ],
+        "marginal": [
+          11,
+          0.9842499678970106,
+          0
+        ],
+        "pooled": [
+          11,
+          0.9513417907487791,
+          0
+        ]
+      }
+    },
+    {
+      "id": "7a9eb235-f59f-4ef4-9507-4b9561f63bbe",
+      "artist": "kuldeeppai",
+      "y": 11,
+      "duration": 90,
+      "fold": 1,
+      "times": [
+        0.26387404199999764
+      ],
+      "p": {
+        "base": [
+          11,
+          0.9847023540799771,
+          0
+        ],
+        "vote": [
+          11,
+          0.9825993239670464,
+          0
+        ],
+        "both": [
+          11,
+          0.9907644783960808,
+          0
+        ],
+        "marginal": [
+          11,
+          0.990729145657359,
+          0
+        ],
+        "pooled": [
+          11,
+          0.9251611667842906,
+          0
+        ]
+      }
+    },
+    {
+      "id": "9b5b7fe8-178c-4af3-bcb7-6964d4511752",
+      "artist": "akkaraisisters",
+      "y": 28,
+      "duration": 30,
+      "fold": 1,
+      "times": [
+        0.12600160099998448
+      ],
+      "p": {
+        "base": [
+          28,
+          0.9805094999290593,
+          0
+        ],
+        "vote": [
+          28,
+          0.9819934179640469,
+          0
+        ],
+        "both": [
+          28,
+          0.98540869075274,
+          0
+        ],
+        "marginal": [
+          28,
+          0.9853588211129595,
+          0
+        ],
+        "pooled": [
+          28,
+          0.9718761683340285,
+          0
+        ],
+        "fixed": [
+          28,
+          0.9805094361020282,
+          0
+        ],
+        "fixed_published": [
+          28,
+          0.9716595092804873,
+          0
+        ]
+      },
+      "ref_cents": -2.999999999999996
+    },
+    {
+      "id": "9b5b7fe8-178c-4af3-bcb7-6964d4511752",
+      "artist": "akkaraisisters",
+      "y": 28,
+      "duration": 90,
+      "fold": 1,
+      "times": [
+        0.26873393699997905
+      ],
+      "p": {
+        "base": [
+          28,
+          0.9987491928856775,
+          0
+        ],
+        "vote": [
+          28,
+          0.9987115863433261,
+          0
+        ],
+        "both": [
+          28,
+          0.9986677223912661,
+          0
+        ],
+        "marginal": [
+          28,
+          0.9986584116074232,
+          0
+        ],
+        "pooled": [
+          28,
+          0.9950479569371949,
+          0
+        ],
+        "fixed": [
+          28,
+          0.9987491902233955,
+          0
+        ],
+        "fixed_published": [
+          28,
+          0.9948968927911265,
+          0
+        ]
+      },
+      "ref_cents": -2.999999999999996
+    },
+    {
+      "id": "9bac6a08-158e-42eb-8a9b-4ad5b90a6e1a",
+      "artist": "kuldeeppai",
+      "y": 31,
+      "duration": 30,
+      "fold": 1,
+      "times": [
+        0.12429281599997921
+      ],
+      "p": {
+        "base": [
+          31,
+          0.6928793229229453,
+          0
+        ],
+        "vote": [
+          31,
+          0.7267907496411705,
+          0
+        ],
+        "both": [
+          31,
+          0.7078946210868285,
+          0
+        ],
+        "marginal": [
+          31,
+          0.7078444838091817,
+          0
+        ],
+        "pooled": [
+          31,
+          0.7018454033559808,
+          0
+        ],
+        "fixed": [
+          31,
+          0.678312453957502,
+          0
+        ],
+        "fixed_published": [
+          31,
+          0.5166560088074157,
+          0
+        ]
+      },
+      "ref_cents": 2.000000000000097
+    },
+    {
+      "id": "9bac6a08-158e-42eb-8a9b-4ad5b90a6e1a",
+      "artist": "kuldeeppai",
+      "y": 31,
+      "duration": 90,
+      "fold": 1,
+      "times": [
+        0.26350376899995354
+      ],
+      "p": {
+        "base": [
+          31,
+          0.9960711717066842,
+          0
+        ],
+        "vote": [
+          31,
+          0.9953616142200602,
+          0
+        ],
+        "both": [
+          31,
+          0.9959578637293557,
+          0
+        ],
+        "marginal": [
+          31,
+          0.9959464716383304,
+          0
+        ],
+        "pooled": [
+          31,
+          0.9533961031341593,
+          0
+        ],
+        "fixed": [
+          31,
+          0.9937632677123365,
+          0
+        ],
+        "fixed_published": [
+          31,
+          0.9840688358096548,
+          0
+        ]
+      },
+      "ref_cents": 2.000000000000097
+    },
+    {
+      "id": "a8ecff2f-f2ce-406f-a7a9-a5976b99521c",
+      "artist": "chaitrasairam",
+      "y": 35,
+      "duration": 30,
+      "fold": 1,
+      "times": [
+        0.12679971800002932
+      ],
+      "p": {
+        "base": [
+          35,
+          0.6714093563305737,
+          0
+        ],
+        "vote": [
+          35,
+          0.6603432850426362,
+          0
+        ],
+        "both": [
+          35,
+          0.7925192358627998,
+          0
+        ],
+        "marginal": [
+          35,
+          0.7908042873484595,
+          0
+        ],
+        "pooled": [
+          35,
+          0.3833218240592891,
+          0
+        ],
+        "fixed": [
+          35,
+          0.6728660374868101,
+          0
+        ],
+        "fixed_published": [
+          35,
+          0.9232484595040387,
+          0
+        ]
+      },
+      "ref_cents": -16.99999999999997
+    },
+    {
+      "id": "a8ecff2f-f2ce-406f-a7a9-a5976b99521c",
+      "artist": "chaitrasairam",
+      "y": 35,
+      "duration": 90,
+      "fold": 1,
+      "times": [
+        0.26672796100001506
+      ],
+      "p": {
+        "base": [
+          35,
+          0.43986668088863606,
+          0
+        ],
+        "vote": [
+          35,
+          0.4338888486774974,
+          0
+        ],
+        "both": [
+          35,
+          0.5399377490691019,
+          0
+        ],
+        "marginal": [
+          35,
+          0.5355402610687605,
+          0
+        ],
+        "pooled": [
+          35,
+          0.35516001349471854,
+          0
+        ],
+        "fixed": [
+          35,
+          0.4415117288690742,
+          0
+        ],
+        "fixed_published": [
+          35,
+          0.7326902467721629,
+          0
+        ]
+      },
+      "ref_cents": -16.99999999999997
+    },
+    {
+      "id": "ac2a95e1-25fb-4aaf-bd6c-1c45581543cd",
+      "artist": "akkaraisisters",
+      "y": 26,
+      "duration": 30,
+      "fold": 1,
+      "times": [
+        0.12563461399997777
+      ],
+      "p": {
+        "base": [
+          26,
+          0.9997664607796445,
+          0
+        ],
+        "vote": [
+          26,
+          0.9997426548274329,
+          0
+        ],
+        "both": [
+          26,
+          0.9996868362095429,
+          0
+        ],
+        "marginal": [
+          26,
+          0.9996864019077019,
+          0
+        ],
+        "pooled": [
+          26,
+          0.969951749020244,
+          0
+        ]
+      }
+    },
+    {
+      "id": "ac2a95e1-25fb-4aaf-bd6c-1c45581543cd",
+      "artist": "akkaraisisters",
+      "y": 26,
+      "duration": 90,
+      "fold": 1,
+      "times": [
+        0.2651683880000064
+      ],
+      "p": {
+        "base": [
+          26,
+          0.9999686457520011,
+          0
+        ],
+        "vote": [
+          26,
+          0.9999678215654094,
+          0
+        ],
+        "both": [
+          26,
+          0.9999759576128471,
+          0
+        ],
+        "marginal": [
+          26,
+          0.9999759163712676,
+          0
+        ],
+        "pooled": [
+          26,
+          0.8740863550809886,
+          0
+        ]
+      }
+    },
+    {
+      "id": "ba04f4c1-28cb-4e22-b6c8-cb949426ad0b",
+      "artist": "chaitrasairam",
+      "y": 16,
+      "duration": 30,
+      "fold": 1,
+      "times": [
+        0.12564197699998658
+      ],
+      "p": {
+        "base": [
+          16,
+          0.3955148449752801,
+          0
+        ],
+        "vote": [
+          16,
+          0.3807928363591696,
+          0
+        ],
+        "both": [
+          16,
+          0.5236784063137838,
+          0
+        ],
+        "marginal": [
+          16,
+          0.5236443240297133,
+          0
+        ],
+        "pooled": [
+          16,
+          0.49251965902502215,
+          0
+        ]
+      }
+    },
+    {
+      "id": "ba04f4c1-28cb-4e22-b6c8-cb949426ad0b",
+      "artist": "chaitrasairam",
+      "y": 16,
+      "duration": 90,
+      "fold": 1,
+      "times": [
+        0.2678883629999973
+      ],
+      "p": {
+        "base": [
+          16,
+          0.2723048031401753,
+          0
+        ],
+        "vote": [
+          16,
+          0.2721104336152733,
+          0
+        ],
+        "both": [
+          16,
+          0.3804122772194517,
+          0
+        ],
+        "marginal": [
+          16,
+          0.3800907134147919,
+          0
+        ],
+        "pooled": [
+          16,
+          0.3484506642901635,
+          0
+        ]
+      }
+    },
+    {
+      "id": "d04c37a2-732d-4484-ad4f-a5aa76237940",
+      "artist": "kuldeeppai",
+      "y": 32,
+      "duration": 30,
+      "fold": 1,
+      "times": [
+        0.12526193600001534
+      ],
+      "p": {
+        "base": [
+          32,
+          0.9468481764768732,
+          0
+        ],
+        "vote": [
+          32,
+          0.9350593106557991,
+          0
+        ],
+        "both": [
+          32,
+          0.9553211528336819,
+          0
+        ],
+        "marginal": [
+          32,
+          0.954568240721872,
+          0
+        ],
+        "pooled": [
+          32,
+          0.9190127526258257,
+          0
+        ]
+      }
+    },
+    {
+      "id": "d04c37a2-732d-4484-ad4f-a5aa76237940",
+      "artist": "kuldeeppai",
+      "y": 32,
+      "duration": 90,
+      "fold": 1,
+      "times": [
+        0.2661750000000893
+      ],
+      "p": {
+        "base": [
+          32,
+          0.8937115699780618,
+          0
+        ],
+        "vote": [
+          32,
+          0.8846811579229087,
+          0
+        ],
+        "both": [
+          32,
+          0.9026943328089506,
+          0
+        ],
+        "marginal": [
+          32,
+          0.8935184747908052,
+          0
+        ],
+        "pooled": [
+          32,
+          0.8722695786520094,
+          0
+        ]
+      }
+    },
+    {
+      "id": "06e944ea-ef9d-4cfc-abc7-daf20fe2f872",
+      "artist": "sanjaysubrahmanyan",
+      "y": 1,
+      "duration": 30,
+      "fold": 2,
+      "times": [
+        0.16016484600004333
+      ],
+      "p": {
+        "base": [
+          11,
+          0.9717197723553715,
+          0
+        ],
+        "vote": [
+          11,
+          0.9710715325167808,
+          0
+        ],
+        "both": [
+          11,
+          0.9916388614547407,
+          0
+        ],
+        "marginal": [
+          11,
+          0.9911320833875648,
+          0
+        ],
+        "pooled": [
+          11,
+          0.5675715444161017,
+          0
+        ]
+      }
+    },
+    {
+      "id": "06e944ea-ef9d-4cfc-abc7-daf20fe2f872",
+      "artist": "sanjaysubrahmanyan",
+      "y": 1,
+      "duration": 90,
+      "fold": 2,
+      "times": [
+        0.19888721699999223
+      ],
+      "p": {
+        "base": [
+          11,
+          0.9982033320575916,
+          0
+        ],
+        "vote": [
+          11,
+          0.9974550708071469,
+          0
+        ],
+        "both": [
+          11,
+          0.9991054860725876,
+          0
+        ],
+        "marginal": [
+          11,
+          0.9990089681774539,
+          0
+        ],
+        "pooled": [
+          11,
+          0.5685955997619135,
+          0
+        ]
+      }
+    },
+    {
+      "id": "0d9bce97-35e0-4896-b6d1-bf2e89ac02fa",
+      "artist": "sanjaysubrahmanyan",
+      "y": 32,
+      "duration": 30,
+      "fold": 2,
+      "times": [
+        0.12843568499999947
+      ],
+      "p": {
+        "base": [
+          5,
+          0.933936408912651,
+          0
+        ],
+        "vote": [
+          5,
+          0.9273035924715195,
+          0
+        ],
+        "both": [
+          5,
+          0.888020335794776,
+          0
+        ],
+        "marginal": [
+          5,
+          0.8878549428484607,
+          0
+        ],
+        "pooled": [
+          5,
+          0.5597133454806831,
+          0
+        ]
+      }
+    },
+    {
+      "id": "0d9bce97-35e0-4896-b6d1-bf2e89ac02fa",
+      "artist": "sanjaysubrahmanyan",
+      "y": 32,
+      "duration": 90,
+      "fold": 2,
+      "times": [
+        0.27303828499998417
+      ],
+      "p": {
+        "base": [
+          32,
+          0.9825227981321756,
+          0
+        ],
+        "vote": [
+          32,
+          0.9842829732035207,
+          0
+        ],
+        "both": [
+          32,
+          0.9912086332964312,
+          0
+        ],
+        "marginal": [
+          32,
+          0.991181826135773,
+          0
+        ],
+        "pooled": [
+          32,
+          0.6491517301235867,
+          0
+        ]
+      }
+    },
+    {
+      "id": "0f2006e9-ce85-47c2-a45b-de3586662d99",
+      "artist": "sanjaysubrahmanyan",
+      "y": 7,
+      "duration": 30,
+      "fold": 2,
+      "times": [
+        0.1297163909999881
+      ],
+      "p": {
+        "base": [
+          7,
+          0.9854657536982862,
+          0
+        ],
+        "vote": [
+          7,
+          0.9846640567168087,
+          0
+        ],
+        "both": [
+          7,
+          0.9916245029339809,
+          0
+        ],
+        "marginal": [
+          7,
+          0.9914973163191091,
+          0
+        ],
+        "pooled": [
+          7,
+          0.7363530295732734,
+          0
+        ],
+        "fixed": [
+          7,
+          0.9807798127343946,
+          0
+        ],
+        "fixed_published": [
+          7,
+          0.8705757494825482,
+          0
+        ]
+      },
+      "ref_cents": -4.000000000000129
+    },
+    {
+      "id": "0f2006e9-ce85-47c2-a45b-de3586662d99",
+      "artist": "sanjaysubrahmanyan",
+      "y": 7,
+      "duration": 90,
+      "fold": 2,
+      "times": [
+        0.26566752300004737
+      ],
+      "p": {
+        "base": [
+          7,
+          0.9957229159468457,
+          1
+        ],
+        "vote": [
+          7,
+          0.9947177022735719,
+          1
+        ],
+        "both": [
+          7,
+          0.9966757358412942,
+          1
+        ],
+        "marginal": [
+          7,
+          0.9965694514935828,
+          0
+        ],
+        "pooled": [
+          7,
+          0.433334178768921,
+          0
+        ],
+        "fixed": [
+          7,
+          0.9962292239947159,
+          0
+        ],
+        "fixed_published": [
+          7,
+          0.9983618754206545,
+          0
+        ]
+      },
+      "ref_cents": -4.000000000000129
+    },
+    {
+      "id": "1520c037-248b-46c8-8eab-65e31d3f3b08",
+      "artist": "sanjaysubrahmanyan",
+      "y": 16,
+      "duration": 30,
+      "fold": 2,
+      "times": [
+        0.12913707200004865
+      ],
+      "p": {
+        "base": [
+          16,
+          0.6462867393106645,
+          0
+        ],
+        "vote": [
+          16,
+          0.6476098505168598,
+          0
+        ],
+        "both": [
+          16,
+          0.7671885516723809,
+          0
+        ],
+        "marginal": [
+          16,
+          0.7670998151121609,
+          0
+        ],
+        "pooled": [
+          16,
+          0.6670511853318406,
+          0
+        ],
+        "fixed": [
+          16,
+          0.7157037348263809,
+          0
+        ],
+        "fixed_published": [
+          16,
+          0.5852519108607079,
+          0
+        ]
+      },
+      "ref_cents": -0.9999999999999746
+    },
+    {
+      "id": "1520c037-248b-46c8-8eab-65e31d3f3b08",
+      "artist": "sanjaysubrahmanyan",
+      "y": 16,
+      "duration": 90,
+      "fold": 2,
+      "times": [
+        0.2628734310000027
+      ],
+      "p": {
+        "base": [
+          16,
+          0.9298742326504673,
+          0
+        ],
+        "vote": [
+          16,
+          0.9308985241526349,
+          0
+        ],
+        "both": [
+          16,
+          0.9411712755756139,
+          0
+        ],
+        "marginal": [
+          16,
+          0.9411056736870247,
+          0
+        ],
+        "pooled": [
+          16,
+          0.7721985674655446,
+          0
+        ],
+        "fixed": [
+          16,
+          0.9433823522760613,
+          0
+        ],
+        "fixed_published": [
+          16,
+          0.8548998896481403,
+          0
+        ]
+      },
+      "ref_cents": -0.9999999999999746
+    },
+    {
+      "id": "1e6e54c5-1a73-4498-a296-0e6dd70ccc2f",
+      "artist": "sanjaysubrahmanyan",
+      "y": 11,
+      "duration": 30,
+      "fold": 2,
+      "times": [
+        0.12818831700008104
+      ],
+      "p": {
+        "base": [
+          20,
+          0.1687772737674675,
+          0
+        ],
+        "vote": [
+          20,
+          0.1913845326065911,
+          0
+        ],
+        "both": [
+          20,
+          0.2458985079791218,
+          0
+        ],
+        "marginal": [
+          20,
+          0.24228774019190988,
+          0
+        ],
+        "pooled": [
+          20,
+          0.1989789088214659,
+          0
+        ]
+      }
+    },
+    {
+      "id": "1e6e54c5-1a73-4498-a296-0e6dd70ccc2f",
+      "artist": "sanjaysubrahmanyan",
+      "y": 11,
+      "duration": 90,
+      "fold": 2,
+      "times": [
+        0.2654187530000627
+      ],
+      "p": {
+        "base": [
+          1,
+          0.3950032953707117,
+          0
+        ],
+        "vote": [
+          1,
+          0.37463660187764924,
+          0
+        ],
+        "both": [
+          1,
+          0.37457953024005797,
+          0
+        ],
+        "marginal": [
+          1,
+          0.36736224403376283,
+          0
+        ],
+        "pooled": [
+          1,
+          0.2899848856964863,
+          0
+        ]
+      }
+    },
+    {
+      "id": "1eb34c3e-fc59-460f-972b-7a47051863c4",
+      "artist": "sanjaysubrahmanyan",
+      "y": 16,
+      "duration": 30,
+      "fold": 2,
+      "times": [
+        0.12848774899998716
+      ],
+      "p": {
+        "base": [
+          16,
+          0.6881724564750297,
+          0
+        ],
+        "vote": [
+          16,
+          0.7228678046732452,
+          0
+        ],
+        "both": [
+          16,
+          0.8226787615062439,
+          0
+        ],
+        "marginal": [
+          16,
+          0.8226580971509816,
+          0
+        ],
+        "pooled": [
+          16,
+          0.722163631229213,
+          0
+        ]
+      }
+    },
+    {
+      "id": "1eb34c3e-fc59-460f-972b-7a47051863c4",
+      "artist": "sanjaysubrahmanyan",
+      "y": 16,
+      "duration": 90,
+      "fold": 2,
+      "times": [
+        0.26160623400005534
+      ],
+      "p": {
+        "base": [
+          16,
+          0.6454400983642689,
+          0
+        ],
+        "vote": [
+          16,
+          0.6647850362537613,
+          0
+        ],
+        "both": [
+          16,
+          0.775860112371222,
+          0
+        ],
+        "marginal": [
+          16,
+          0.7754260857227939,
+          0
+        ],
+        "pooled": [
+          16,
+          0.4225999633801729,
+          0
+        ]
+      }
+    },
+    {
+      "id": "21f72d0f-5167-4c89-b312-84574b65613b",
+      "artist": "sanjaysubrahmanyan",
+      "y": 25,
+      "duration": 30,
+      "fold": 2,
+      "times": [
+        0.12820324400001937
+      ],
+      "p": {
+        "base": [
+          25,
+          0.9531440212360786,
+          0
+        ],
+        "vote": [
+          25,
+          0.9490162426774627,
+          0
+        ],
+        "both": [
+          25,
+          0.9425750622076366,
+          0
+        ],
+        "marginal": [
+          25,
+          0.941663585784968,
+          0
+        ],
+        "pooled": [
+          25,
+          0.43186187755112354,
+          0
+        ],
+        "fixed": [
+          25,
+          0.9818122969071593,
+          0
+        ],
+        "fixed_published": [
+          25,
+          0.9872196285402853,
+          0
+        ]
+      },
+      "ref_cents": -2.999999999999996
+    },
+    {
+      "id": "21f72d0f-5167-4c89-b312-84574b65613b",
+      "artist": "sanjaysubrahmanyan",
+      "y": 25,
+      "duration": 90,
+      "fold": 2,
+      "times": [
+        0.2654915609999762
+      ],
+      "p": {
+        "base": [
+          25,
+          0.9955645484530602,
+          2
+        ],
+        "vote": [
+          25,
+          0.9922753162525413,
+          2
+        ],
+        "both": [
+          25,
+          0.9795167803874526,
+          2
+        ],
+        "marginal": [
+          25,
+          0.9782138938563911,
+          0
+        ],
+        "pooled": [
+          25,
+          0.29248281616614613,
+          0
+        ],
+        "fixed": [
+          25,
+          0.9995675805550034,
+          0
+        ],
+        "fixed_published": [
+          25,
+          0.9992718949279094,
+          0
+        ]
+      },
+      "ref_cents": -2.999999999999996
+    },
+    {
+      "id": "30ed13b0-58ac-48af-b8ac-f2c14ddbd71a",
+      "artist": "sanjaysubrahmanyan",
+      "y": 10,
+      "duration": 30,
+      "fold": 2,
+      "times": [
+        0.12801585299996532
+      ],
+      "p": {
+        "base": [
+          10,
+          0.9570715645084238,
+          0
+        ],
+        "vote": [
+          10,
+          0.9465746157450511,
+          0
+        ],
+        "both": [
+          10,
+          0.965716207408591,
+          0
+        ],
+        "marginal": [
+          10,
+          0.9653046569744231,
+          0
+        ],
+        "pooled": [
+          10,
+          0.7707470955366558,
+          0
+        ],
+        "fixed": [
+          10,
+          0.9719272721729545,
+          0
+        ],
+        "fixed_published": [
+          10,
+          0.7865428046962724,
+          0
+        ]
+      },
+      "ref_cents": 3.0000000000000355
+    },
+    {
+      "id": "30ed13b0-58ac-48af-b8ac-f2c14ddbd71a",
+      "artist": "sanjaysubrahmanyan",
+      "y": 10,
+      "duration": 90,
+      "fold": 2,
+      "times": [
+        0.2651018640000302
+      ],
+      "p": {
+        "base": [
+          10,
+          0.6534512332996675,
+          0
+        ],
+        "vote": [
+          10,
+          0.6610656172495295,
+          0
+        ],
+        "both": [
+          10,
+          0.7432588136928807,
+          0
+        ],
+        "marginal": [
+          10,
+          0.7423595175414555,
+          0
+        ],
+        "pooled": [
+          10,
+          0.4894906918871367,
+          0
+        ],
+        "fixed": [
+          10,
+          0.6539893273505603,
+          0
+        ],
+        "fixed_published": [
+          10,
+          0.9030158955284144,
+          0
+        ]
+      },
+      "ref_cents": 3.0000000000000355
+    },
+    {
+      "id": "32806112-2104-4df2-972e-a527be20e82a",
+      "artist": "sanjaysubrahmanyan",
+      "y": 2,
+      "duration": 30,
+      "fold": 2,
+      "times": [
+        0.13280021399998532
+      ],
+      "p": {
+        "base": [
+          2,
+          0.9928289437874259,
+          0
+        ],
+        "vote": [
+          2,
+          0.9900122094180849,
+          0
+        ],
+        "both": [
+          2,
+          0.9871602819164921,
+          0
+        ],
+        "marginal": [
+          2,
+          0.9869296608468616,
+          0
+        ],
+        "pooled": [
+          2,
+          0.5666025113921116,
+          0
+        ],
+        "fixed": [
+          2,
+          0.9967977632867733,
+          0
+        ],
+        "fixed_published": [
+          2,
+          0.9971639775668841,
+          0
+        ]
+      },
+      "ref_cents": 3.0000000000000355
+    },
+    {
+      "id": "32806112-2104-4df2-972e-a527be20e82a",
+      "artist": "sanjaysubrahmanyan",
+      "y": 2,
+      "duration": 90,
+      "fold": 2,
+      "times": [
+        0.2624538449999818
+      ],
+      "p": {
+        "base": [
+          2,
+          0.9944492415483841,
+          0
+        ],
+        "vote": [
+          2,
+          0.9937983639504823,
+          0
+        ],
+        "both": [
+          2,
+          0.9904754323899837,
+          0
+        ],
+        "marginal": [
+          2,
+          0.9902924092226656,
+          0
+        ],
+        "pooled": [
+          2,
+          0.8782079411722962,
+          0
+        ],
+        "fixed": [
+          2,
+          0.9945911839162939,
+          0
+        ],
+        "fixed_published": [
+          2,
+          0.98749544603023,
+          0
+        ]
+      },
+      "ref_cents": 3.0000000000000355
+    },
+    {
+      "id": "3fb546e4-a108-4b86-a368-02e3a5b9e96d",
+      "artist": "sanjaysubrahmanyan",
+      "y": 39,
+      "duration": 30,
+      "fold": 2,
+      "times": [
+        0.12691911599995365
+      ],
+      "p": {
+        "base": [
+          33,
+          0.6184980791605171,
+          0
+        ],
+        "vote": [
+          33,
+          0.5856962296447449,
+          0
+        ],
+        "both": [
+          33,
+          0.5345253425507044,
+          0
+        ],
+        "marginal": [
+          33,
+          0.5349701742005771,
+          0
+        ],
+        "pooled": [
+          33,
+          0.49468284594776374,
+          0
+        ]
+      }
+    },
+    {
+      "id": "3fb546e4-a108-4b86-a368-02e3a5b9e96d",
+      "artist": "sanjaysubrahmanyan",
+      "y": 39,
+      "duration": 90,
+      "fold": 2,
+      "times": [
+        0.26045103999990715
+      ],
+      "p": {
+        "base": [
+          39,
+          0.9858701524362712,
+          0
+        ],
+        "vote": [
+          39,
+          0.9851368502110025,
+          0
+        ],
+        "both": [
+          39,
+          0.9934711515482416,
+          0
+        ],
+        "marginal": [
+          39,
+          0.9929311444038406,
+          0
+        ],
+        "pooled": [
+          39,
+          0.8658164696038452,
+          0
+        ]
+      }
+    },
+    {
+      "id": "46b47787-9c78-4e7a-b608-66fdac079866",
+      "artist": "sanjaysubrahmanyan",
+      "y": 11,
+      "duration": 30,
+      "fold": 2,
+      "times": [
+        0.132262778999916
+      ],
+      "p": {
+        "base": [
+          1,
+          0.7767570400666747,
+          1
+        ],
+        "vote": [
+          1,
+          0.7351987977217537,
+          0
+        ],
+        "both": [
+          1,
+          0.8034202867596825,
+          0
+        ],
+        "marginal": [
+          1,
+          0.8267524019570086,
+          0
+        ],
+        "pooled": [
+          1,
+          0.7715821303420524,
+          0
+        ]
+      }
+    },
+    {
+      "id": "46b47787-9c78-4e7a-b608-66fdac079866",
+      "artist": "sanjaysubrahmanyan",
+      "y": 11,
+      "duration": 90,
+      "fold": 2,
+      "times": [
+        0.2690426919999709
+      ],
+      "p": {
+        "base": [
+          1,
+          0.7164965269678389,
+          0
+        ],
+        "vote": [
+          1,
+          0.7087639449662606,
+          0
+        ],
+        "both": [
+          1,
+          0.7527152458476549,
+          0
+        ],
+        "marginal": [
+          1,
+          0.7691553832571552,
+          0
+        ],
+        "pooled": [
+          1,
+          0.7353419986952093,
+          0
+        ]
+      }
+    },
+    {
+      "id": "492da8b2-c67b-451e-96e9-6956870a0049",
+      "artist": "sanjaysubrahmanyan",
+      "y": 39,
+      "duration": 30,
+      "fold": 2,
+      "times": [
+        0.13001837499996327
+      ],
+      "p": {
+        "base": [
+          39,
+          0.8783339720093454,
+          0
+        ],
+        "vote": [
+          39,
+          0.8385301309737384,
+          0
+        ],
+        "both": [
+          39,
+          0.9404633539935552,
+          0
+        ],
+        "marginal": [
+          39,
+          0.9328351353362924,
+          0
+        ],
+        "pooled": [
+          39,
+          0.3776044182911604,
+          0
+        ]
+      }
+    },
+    {
+      "id": "492da8b2-c67b-451e-96e9-6956870a0049",
+      "artist": "sanjaysubrahmanyan",
+      "y": 39,
+      "duration": 90,
+      "fold": 2,
+      "times": [
+        0.2637729450000279
+      ],
+      "p": {
+        "base": [
+          39,
+          0.5419230789345892,
+          1
+        ],
+        "vote": [
+          39,
+          0.4930857558794348,
+          1
+        ],
+        "both": [
+          39,
+          0.7982995934450082,
+          1
+        ],
+        "marginal": [
+          39,
+          0.7892454311013555,
+          0
+        ],
+        "pooled": [
+          39,
+          0.30827642348027057,
+          0
+        ]
+      }
+    },
+    {
+      "id": "53fa9f24-db5b-4419-b0db-79586b1c3f7d",
+      "artist": "sanjaysubrahmanyan",
+      "y": 11,
+      "duration": 30,
+      "fold": 2,
+      "times": [
+        0.1275263789999599
+      ],
+      "p": {
+        "base": [
+          11,
+          0.2725795869156896,
+          0
+        ],
+        "vote": [
+          11,
+          0.25840870917109776,
+          0
+        ],
+        "both": [
+          11,
+          0.4037755425937908,
+          0
+        ],
+        "marginal": [
+          11,
+          0.4026482095724943,
+          0
+        ],
+        "pooled": [
+          11,
+          0.27041665006202836,
+          0
+        ]
+      }
+    },
+    {
+      "id": "53fa9f24-db5b-4419-b0db-79586b1c3f7d",
+      "artist": "sanjaysubrahmanyan",
+      "y": 11,
+      "duration": 90,
+      "fold": 2,
+      "times": [
+        0.26509919199997967
+      ],
+      "p": {
+        "base": [
+          11,
+          0.6759476987121587,
+          0
+        ],
+        "vote": [
+          11,
+          0.6810809034075387,
+          0
+        ],
+        "both": [
+          11,
+          0.7628259685333658,
+          0
+        ],
+        "marginal": [
+          11,
+          0.7572020456009662,
+          0
+        ],
+        "pooled": [
+          11,
+          0.6229012558132099,
+          0
+        ]
+      }
+    },
+    {
+      "id": "574c2aec-15da-4cd7-95db-b2eb339623ad",
+      "artist": "sanjaysubrahmanyan",
+      "y": 1,
+      "duration": 30,
+      "fold": 2,
+      "times": [
+        0.13059114399993632
+      ],
+      "p": {
+        "base": [
+          1,
+          0.9983683469966723,
+          1
+        ],
+        "vote": [
+          1,
+          0.9982431369596538,
+          1
+        ],
+        "both": [
+          1,
+          0.9990986710227074,
+          1
+        ],
+        "marginal": [
+          1,
+          0.9989657056127386,
+          0
+        ],
+        "pooled": [
+          28,
+          0.43316527127221366,
+          0
+        ]
+      }
+    },
+    {
+      "id": "574c2aec-15da-4cd7-95db-b2eb339623ad",
+      "artist": "sanjaysubrahmanyan",
+      "y": 1,
+      "duration": 90,
+      "fold": 2,
+      "times": [
+        0.2644311970000217
+      ],
+      "p": {
+        "base": [
+          1,
+          0.9974784452905574,
+          1
+        ],
+        "vote": [
+          1,
+          0.9979645099888644,
+          1
+        ],
+        "both": [
+          1,
+          0.998917230959127,
+          1
+        ],
+        "marginal": [
+          1,
+          0.9987271588702364,
+          0
+        ],
+        "pooled": [
+          28,
+          0.48702425445406233,
+          0
+        ]
+      }
+    },
+    {
+      "id": "5f270bdb-4df2-4cb2-8c1a-31675de3593f",
+      "artist": "sanjaysubrahmanyan",
+      "y": 11,
+      "duration": 30,
+      "fold": 2,
+      "times": [
+        0.1282642250000663
+      ],
+      "p": {
+        "base": [
+          11,
+          0.9269597865258581,
+          0
+        ],
+        "vote": [
+          11,
+          0.9274081061756542,
+          0
+        ],
+        "both": [
+          11,
+          0.9556739890274325,
+          0
+        ],
+        "marginal": [
+          11,
+          0.9552657779161035,
+          0
+        ],
+        "pooled": [
+          11,
+          0.5343411927734631,
+          0
+        ]
+      }
+    },
+    {
+      "id": "5f270bdb-4df2-4cb2-8c1a-31675de3593f",
+      "artist": "sanjaysubrahmanyan",
+      "y": 11,
+      "duration": 90,
+      "fold": 2,
+      "times": [
+        0.2669167770000058
+      ],
+      "p": {
+        "base": [
+          11,
+          0.996453287890835,
+          0
+        ],
+        "vote": [
+          11,
+          0.9971510347794524,
+          0
+        ],
+        "both": [
+          11,
+          0.999295280526627,
+          0
+        ],
+        "marginal": [
+          11,
+          0.9992230354808361,
+          0
+        ],
+        "pooled": [
+          11,
+          0.4053826843062457,
+          0
+        ]
+      }
+    },
+    {
+      "id": "7afd0d40-c385-4762-82e3-74e14491c615",
+      "artist": "sanjaysubrahmanyan",
+      "y": 2,
+      "duration": 30,
+      "fold": 2,
+      "times": [
+        0.12835081600007925
+      ],
+      "p": {
+        "base": [
+          19,
+          0.4931211802996969,
+          0
+        ],
+        "vote": [
+          19,
+          0.5213888095158102,
+          0
+        ],
+        "both": [
+          19,
+          0.5328565541424278,
+          0
+        ],
+        "marginal": [
+          19,
+          0.5310915607851001,
+          0
+        ],
+        "pooled": [
+          19,
+          0.37177497527792014,
+          0
+        ]
+      }
+    },
+    {
+      "id": "7afd0d40-c385-4762-82e3-74e14491c615",
+      "artist": "sanjaysubrahmanyan",
+      "y": 2,
+      "duration": 90,
+      "fold": 2,
+      "times": [
+        0.2621871970000029
+      ],
+      "p": {
+        "base": [
+          19,
+          0.4491163352648445,
+          0
+        ],
+        "vote": [
+          19,
+          0.481919677036536,
+          0
+        ],
+        "both": [
+          19,
+          0.6630870867045451,
+          0
+        ],
+        "marginal": [
+          19,
+          0.6333853718643944,
+          0
+        ],
+        "pooled": [
+          19,
+          0.33625581845925623,
+          0
+        ]
+      }
+    },
+    {
+      "id": "825f48e3-8323-40d9-bc47-d29de805b8b1",
+      "artist": "sanjaysubrahmanyan",
+      "y": 14,
+      "duration": 30,
+      "fold": 2,
+      "times": [
+        0.12936734699997032
+      ],
+      "p": {
+        "base": [
+          1,
+          0.9701358713183053,
+          0
+        ],
+        "vote": [
+          1,
+          0.9603363949787408,
+          0
+        ],
+        "both": [
+          1,
+          0.9758430878169867,
+          0
+        ],
+        "marginal": [
+          1,
+          0.9756317346337648,
+          0
+        ],
+        "pooled": [
+          1,
+          0.7622354842051908,
+          0
+        ]
+      }
+    },
+    {
+      "id": "825f48e3-8323-40d9-bc47-d29de805b8b1",
+      "artist": "sanjaysubrahmanyan",
+      "y": 14,
+      "duration": 90,
+      "fold": 2,
+      "times": [
+        0.2621916269999929
+      ],
+      "p": {
+        "base": [
+          1,
+          0.9954776464513632,
+          0
+        ],
+        "vote": [
+          1,
+          0.9945179421653134,
+          0
+        ],
+        "both": [
+          1,
+          0.9977953157124857,
+          0
+        ],
+        "marginal": [
+          1,
+          0.9976839259992774,
+          0
+        ],
+        "pooled": [
+          1,
+          0.7499952721828574,
+          0
+        ]
+      }
+    },
+    {
+      "id": "9db9ebab-4238-4776-8531-6221547e2cb5",
+      "artist": "sanjaysubrahmanyan",
+      "y": 36,
+      "duration": 30,
+      "fold": 2,
+      "times": [
+        0.12809463900009632
+      ],
+      "p": {
+        "base": [
+          36,
+          0.40174697471449733,
+          0
+        ],
+        "vote": [
+          36,
+          0.3901253159700054,
+          0
+        ],
+        "both": [
+          36,
+          0.5677369856610649,
+          0
+        ],
+        "marginal": [
+          36,
+          0.5621809900603532,
+          0
+        ],
+        "pooled": [
+          36,
+          0.4492251432563149,
+          0
+        ]
+      }
+    },
+    {
+      "id": "9db9ebab-4238-4776-8531-6221547e2cb5",
+      "artist": "sanjaysubrahmanyan",
+      "y": 36,
+      "duration": 90,
+      "fold": 2,
+      "times": [
+        0.26078568900004484
+      ],
+      "p": {
+        "base": [
+          27,
+          0.7473781822340247,
+          1
+        ],
+        "vote": [
+          27,
+          0.7600716225567473,
+          1
+        ],
+        "both": [
+          27,
+          0.6168345947254797,
+          1
+        ],
+        "marginal": [
+          27,
+          0.6104535589628696,
+          0
+        ],
+        "pooled": [
+          36,
+          0.4001033025407693,
+          0
+        ]
+      }
+    },
+    {
+      "id": "a91ca01b-3338-4968-815a-6ae61644ccb5",
+      "artist": "sanjaysubrahmanyan",
+      "y": 15,
+      "duration": 30,
+      "fold": 2,
+      "times": [
+        0.12943209399998068
+      ],
+      "p": {
+        "base": [
+          15,
+          0.9497260726981112,
+          1
+        ],
+        "vote": [
+          15,
+          0.9370085106158698,
+          1
+        ],
+        "both": [
+          15,
+          0.9426412410581555,
+          1
+        ],
+        "marginal": [
+          15,
+          0.9417903972102663,
+          0
+        ],
+        "pooled": [
+          15,
+          0.4292720484162236,
+          0
+        ],
+        "fixed": [
+          15,
+          0.9509255982183761,
+          0
+        ],
+        "fixed_published": [
+          15,
+          0.9360579914548817,
+          0
+        ]
+      },
+      "ref_cents": 0.9999999999999819
+    },
+    {
+      "id": "a91ca01b-3338-4968-815a-6ae61644ccb5",
+      "artist": "sanjaysubrahmanyan",
+      "y": 15,
+      "duration": 90,
+      "fold": 2,
+      "times": [
+        0.26186200799998005
+      ],
+      "p": {
+        "base": [
+          15,
+          0.9765965494903124,
+          0
+        ],
+        "vote": [
+          15,
+          0.9752717840054789,
+          0
+        ],
+        "both": [
+          15,
+          0.982744035882293,
+          0
+        ],
+        "marginal": [
+          15,
+          0.9826265148580772,
+          0
+        ],
+        "pooled": [
+          15,
+          0.40731677235691155,
+          0
+        ],
+        "fixed": [
+          15,
+          0.9797528077502711,
+          0
+        ],
+        "fixed_published": [
+          15,
+          0.9842771100579184,
+          0
+        ]
+      },
+      "ref_cents": 0.9999999999999819
+    },
+    {
+      "id": "ae79b563-7d5e-4c31-b2f9-7cf7db1da1c1",
+      "artist": "sanjaysubrahmanyan",
+      "y": 10,
+      "duration": 30,
+      "fold": 2,
+      "times": [
+        0.1281864160000623
+      ],
+      "p": {
+        "base": [
+          10,
+          0.7159082272362333,
+          0
+        ],
+        "vote": [
+          10,
+          0.7735044981165238,
+          0
+        ],
+        "both": [
+          10,
+          0.806040234705205,
+          0
+        ],
+        "marginal": [
+          10,
+          0.8056760423960097,
+          0
+        ],
+        "pooled": [
+          10,
+          0.7317832656482118,
+          0
+        ],
+        "fixed": [
+          10,
+          0.7032163312176783,
+          0
+        ],
+        "fixed_published": [
+          10,
+          0.7682526702403223,
+          0
+        ]
+      },
+      "ref_cents": 8.000000000000071
+    },
+    {
+      "id": "ae79b563-7d5e-4c31-b2f9-7cf7db1da1c1",
+      "artist": "sanjaysubrahmanyan",
+      "y": 10,
+      "duration": 90,
+      "fold": 2,
+      "times": [
+        0.26190774100007275
+      ],
+      "p": {
+        "base": [
+          10,
+          0.920319462679666,
+          0
+        ],
+        "vote": [
+          10,
+          0.9199480193070192,
+          0
+        ],
+        "both": [
+          10,
+          0.9549413000725323,
+          0
+        ],
+        "marginal": [
+          10,
+          0.9549053525785196,
+          0
+        ],
+        "pooled": [
+          10,
+          0.7612377388447735,
+          0
+        ],
+        "fixed": [
+          10,
+          0.9238346938449549,
+          0
+        ],
+        "fixed_published": [
+          10,
+          0.9467423825819505,
+          0
+        ]
+      },
+      "ref_cents": 8.000000000000071
+    },
+    {
+      "id": "b8bf8bff-7570-4591-b819-e3182ea45515",
+      "artist": "sanjaysubrahmanyan",
+      "y": 36,
+      "duration": 30,
+      "fold": 2,
+      "times": [
+        0.1302297739999858
+      ],
+      "p": {
+        "base": [
+          27,
+          0.34258938717987814,
+          1
+        ],
+        "vote": [
+          27,
+          0.40299964019229734,
+          1
+        ],
+        "both": [
+          27,
+          0.47776445084769215,
+          1
+        ],
+        "marginal": [
+          27,
+          0.4766602245631594,
+          0
+        ],
+        "pooled": [
+          27,
+          0.21399647362434018,
+          0
+        ],
+        "fixed": [
+          4,
+          0.28237580417104075,
+          0
+        ],
+        "fixed_published": [
+          4,
+          0.2765386441494681,
+          0
+        ]
+      },
+      "ref_cents": 0.9999999999999819
+    },
+    {
+      "id": "b8bf8bff-7570-4591-b819-e3182ea45515",
+      "artist": "sanjaysubrahmanyan",
+      "y": 36,
+      "duration": 90,
+      "fold": 2,
+      "times": [
+        0.2604255800000601
+      ],
+      "p": {
+        "base": [
+          36,
+          0.47303481674252096,
+          0
+        ],
+        "vote": [
+          36,
+          0.3797729326784624,
+          0
+        ],
+        "both": [
+          27,
+          0.5352704469952433,
+          1
+        ],
+        "marginal": [
+          27,
+          0.5344497914068013,
+          0
+        ],
+        "pooled": [
+          36,
+          0.5356783472044068,
+          0
+        ],
+        "fixed": [
+          36,
+          0.5974360942839758,
+          0
+        ],
+        "fixed_published": [
+          36,
+          0.488615794305476,
+          0
+        ]
+      },
+      "ref_cents": 0.9999999999999819
+    },
+    {
+      "id": "ca0ab807-3c90-4fde-8612-260729350a69",
+      "artist": "sanjaysubrahmanyan",
+      "y": 15,
+      "duration": 30,
+      "fold": 2,
+      "times": [
+        0.12838456399992992
+      ],
+      "p": {
+        "base": [
+          15,
+          0.8819527930253319,
+          0
+        ],
+        "vote": [
+          15,
+          0.8897467041843952,
+          0
+        ],
+        "both": [
+          15,
+          0.8956713393714625,
+          0
+        ],
+        "marginal": [
+          15,
+          0.8948367806723423,
+          0
+        ],
+        "pooled": [
+          15,
+          0.7850716761256248,
+          0
+        ]
+      }
+    },
+    {
+      "id": "ca0ab807-3c90-4fde-8612-260729350a69",
+      "artist": "sanjaysubrahmanyan",
+      "y": 15,
+      "duration": 90,
+      "fold": 2,
+      "times": [
+        0.26363846100002775
+      ],
+      "p": {
+        "base": [
+          15,
+          0.9840721211290013,
+          0
+        ],
+        "vote": [
+          15,
+          0.981488651203816,
+          0
+        ],
+        "both": [
+          15,
+          0.9838573097366623,
+          0
+        ],
+        "marginal": [
+          15,
+          0.9830354816917,
+          0
+        ],
+        "pooled": [
+          15,
+          0.8305514814529318,
+          0
+        ]
+      }
+    },
+    {
+      "id": "cc475479-1358-41de-a76a-5f792b89a02d",
+      "artist": "sanjaysubrahmanyan",
+      "y": 28,
+      "duration": 30,
+      "fold": 2,
+      "times": [
+        0.13143108799999936
+      ],
+      "p": {
+        "base": [
+          28,
+          0.7307482301055958,
+          0
+        ],
+        "vote": [
+          28,
+          0.7528885038086124,
+          0
+        ],
+        "both": [
+          28,
+          0.8959290419961303,
+          0
+        ],
+        "marginal": [
+          28,
+          0.8954862870105166,
+          0
+        ],
+        "pooled": [
+          28,
+          0.8700072294521346,
+          0
+        ],
+        "fixed": [
+          28,
+          0.8068957390792989,
+          0
+        ],
+        "fixed_published": [
+          28,
+          0.6596133169163669,
+          0
+        ]
+      },
+      "ref_cents": 3.0000000000000355
+    },
+    {
+      "id": "cc475479-1358-41de-a76a-5f792b89a02d",
+      "artist": "sanjaysubrahmanyan",
+      "y": 28,
+      "duration": 90,
+      "fold": 2,
+      "times": [
+        0.2629667610000297
+      ],
+      "p": {
+        "base": [
+          28,
+          0.977181363176431,
+          0
+        ],
+        "vote": [
+          28,
+          0.9768136974876603,
+          0
+        ],
+        "both": [
+          28,
+          0.9880177498709513,
+          0
+        ],
+        "marginal": [
+          28,
+          0.9873359569841579,
+          0
+        ],
+        "pooled": [
+          28,
+          0.8208336867052801,
+          0
+        ],
+        "fixed": [
+          28,
+          0.98726626938551,
+          0
+        ],
+        "fixed_published": [
+          28,
+          0.9837353140649443,
+          0
+        ]
+      },
+      "ref_cents": 3.0000000000000355
+    },
+    {
+      "id": "e26cf70c-ce6c-47c2-b7bf-199f2cdd5a62",
+      "artist": "sanjaysubrahmanyan",
+      "y": 14,
+      "duration": 30,
+      "fold": 2,
+      "times": [
+        0.13204247400005897
+      ],
+      "p": {
+        "base": [
+          14,
+          0.9818021361636159,
+          0
+        ],
+        "vote": [
+          14,
+          0.9708636862499366,
+          0
+        ],
+        "both": [
+          14,
+          0.9722044871339671,
+          0
+        ],
+        "marginal": [
+          14,
+          0.9720113289491129,
+          0
+        ],
+        "pooled": [
+          14,
+          0.6608840335852594,
+          0
+        ],
+        "fixed": [
+          14,
+          0.9760669192613277,
+          0
+        ],
+        "fixed_published": [
+          14,
+          0.9609500127349315,
+          0
+        ]
+      },
+      "ref_cents": 7.0000000000001
+    },
+    {
+      "id": "e26cf70c-ce6c-47c2-b7bf-199f2cdd5a62",
+      "artist": "sanjaysubrahmanyan",
+      "y": 14,
+      "duration": 90,
+      "fold": 2,
+      "times": [
+        0.2702104180000333
+      ],
+      "p": {
+        "base": [
+          14,
+          0.9828145275596254,
+          0
+        ],
+        "vote": [
+          14,
+          0.9816340578924154,
+          0
+        ],
+        "both": [
+          14,
+          0.9891871354247557,
+          0
+        ],
+        "marginal": [
+          14,
+          0.9887126013910358,
+          0
+        ],
+        "pooled": [
+          14,
+          0.5650834684237036,
+          0
+        ],
+        "fixed": [
+          14,
+          0.9728811482173383,
+          0
+        ],
+        "fixed_published": [
+          14,
+          0.9260801278748407,
+          0
+        ]
+      },
+      "ref_cents": 7.0000000000001
+    },
+    {
+      "id": "e7776320-8766-4568-9b08-05369bf2ad64",
+      "artist": "sanjaysubrahmanyan",
+      "y": 8,
+      "duration": 30,
+      "fold": 2,
+      "times": [
+        0.13194074000000455
+      ],
+      "p": {
+        "base": [
+          8,
+          0.41054329419744684,
+          0
+        ],
+        "vote": [
+          8,
+          0.38424989761065703,
+          0
+        ],
+        "both": [
+          8,
+          0.634028993791402,
+          0
+        ],
+        "marginal": [
+          8,
+          0.63345577967686,
+          0
+        ],
+        "pooled": [
+          8,
+          0.5571256806943444,
+          0
+        ],
+        "fixed": [
+          8,
+          0.32504101599484325,
+          0
+        ],
+        "fixed_published": [
+          8,
+          0.20093995100912806,
+          0
+        ]
+      },
+      "ref_cents": 3.9999999999999005
+    },
+    {
+      "id": "e7776320-8766-4568-9b08-05369bf2ad64",
+      "artist": "sanjaysubrahmanyan",
+      "y": 8,
+      "duration": 90,
+      "fold": 2,
+      "times": [
+        0.2657584849999921
+      ],
+      "p": {
+        "base": [
+          8,
+          0.3560736889956697,
+          0
+        ],
+        "vote": [
+          8,
+          0.35082774913433457,
+          0
+        ],
+        "both": [
+          8,
+          0.5024654530278849,
+          0
+        ],
+        "marginal": [
+          8,
+          0.5018615442193977,
+          0
+        ],
+        "pooled": [
+          8,
+          0.4642816300617106,
+          0
+        ],
+        "fixed": [
+          8,
+          0.27460743548349426,
+          0
+        ],
+        "fixed_published": [
+          34,
+          0.2986915186763699,
+          0
+        ]
+      },
+      "ref_cents": 3.9999999999999005
+    },
+    {
+      "id": "fa539372-1c38-41a9-8790-91354ece9135",
+      "artist": "sanjaysubrahmanyan",
+      "y": 4,
+      "duration": 30,
+      "fold": 2,
+      "times": [
+        0.13573316700001214
+      ],
+      "p": {
+        "base": [
+          4,
+          0.9585578296187103,
+          0
+        ],
+        "vote": [
+          4,
+          0.9501690186012559,
+          0
+        ],
+        "both": [
+          4,
+          0.8923299742500861,
+          0
+        ],
+        "marginal": [
+          4,
+          0.8912690047272905,
+          0
+        ],
+        "pooled": [
+          4,
+          0.5544649203671577,
+          0
+        ]
+      }
+    },
+    {
+      "id": "fa539372-1c38-41a9-8790-91354ece9135",
+      "artist": "sanjaysubrahmanyan",
+      "y": 4,
+      "duration": 90,
+      "fold": 2,
+      "times": [
+        0.2628453019999597
+      ],
+      "p": {
+        "base": [
+          4,
+          0.9872474518932809,
+          0
+        ],
+        "vote": [
+          4,
+          0.98471647145411,
+          0
+        ],
+        "both": [
+          4,
+          0.9888136522548997,
+          0
+        ],
+        "marginal": [
+          4,
+          0.9886203288884171,
+          0
+        ],
+        "pooled": [
+          4,
+          0.7934051605716717,
+          0
+        ]
+      }
+    }
+  ]
+}

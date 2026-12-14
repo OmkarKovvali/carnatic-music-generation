@@ -1,0 +1,8894 @@
+{
+  "raw30": {
+    "n": 53,
+    "leads": 8,
+    "classes": 27,
+    "methods": {
+      "all": {
+        "correct": 41,
+        "accuracy": 0.7735849056603774,
+        "interval": [
+          0.68889,
+          0.88889
+        ],
+        "paired_delta": [
+          0.0,
+          0.03191
+        ],
+        "wins": 1,
+        "losses": 0,
+        "f1": 0.7701459034792367,
+        "ece": 0.12366859418796836,
+        "confusions": [
+          [
+            "Bhairavi",
+            "Mukhāri",
+            2
+          ],
+          [
+            "Śrīranjani",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Behāg",
+            "Kamās",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Dhanyāsi",
+            1
+          ],
+          [
+            "Kamās",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Kamās",
+            "Behāg",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Behāg",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Sencuruṭṭi",
+            1
+          ]
+        ]
+      },
+      "base": {
+        "correct": 40,
+        "accuracy": 0.7547169811320755,
+        "interval": [
+          0.66667,
+          0.88889
+        ],
+        "paired_delta": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0,
+        "f1": 0.7627384960718294,
+        "ece": 0.10568434660628857,
+        "confusions": [
+          [
+            "Bhairavi",
+            "Mukhāri",
+            2
+          ],
+          [
+            "Śrīranjani",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Behāg",
+            "Kamās",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Dhanyāsi",
+            1
+          ],
+          [
+            "Kamās",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Varāḷi",
+            1
+          ],
+          [
+            "Kamās",
+            "Behāg",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Behāg",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Sencuruṭṭi",
+            1
+          ]
+        ]
+      },
+      "cnn": {
+        "correct": 36,
+        "accuracy": 0.6792452830188679,
+        "interval": [
+          0.57692,
+          0.82759
+        ],
+        "paired_delta": [
+          -0.18421,
+          -0.01724
+        ],
+        "wins": 1,
+        "losses": 5,
+        "f1": 0.6331088664421998,
+        "ece": 0.2983674036139896,
+        "confusions": [
+          [
+            "Śrīranjani",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Śrī",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Dhanyāsi",
+            1
+          ],
+          [
+            "Sāma",
+            "Kēdāragauḷa",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Bilahari",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Behāg",
+            "Kamās",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Dhanyāsi",
+            1
+          ],
+          [
+            "Kamās",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Kēdāragauḷa",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Varāḷi",
+            1
+          ],
+          [
+            "Kamās",
+            "Behāg",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Behāg",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Bēgaḍa",
+            1
+          ]
+        ]
+      },
+      "filtered": {
+        "correct": 37,
+        "accuracy": 0.6981132075471698,
+        "interval": [
+          0.61538,
+          0.82859
+        ],
+        "paired_delta": [
+          -0.13636,
+          -0.01754
+        ],
+        "wins": 0,
+        "losses": 3,
+        "f1": 0.6920153920153921,
+        "ece": 0.09466991385466007,
+        "confusions": [
+          [
+            "Bhairavi",
+            "Mukhāri",
+            2
+          ],
+          [
+            "Kamās",
+            "Behāg",
+            2
+          ],
+          [
+            "Śrīranjani",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Śrī",
+            "Madhyamāvati",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Pūrvīkaḷyāṇi",
+            1
+          ],
+          [
+            "Sāvēri",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Behāg",
+            "Kamās",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Dhanyāsi",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Varāḷi",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Behāg",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Bēgaḍa",
+            1
+          ]
+        ]
+      },
+      "fused": {
+        "correct": 40,
+        "accuracy": 0.7547169811320755,
+        "interval": [
+          0.66667,
+          0.88889
+        ],
+        "paired_delta": [
+          0.0,
+          0.0
+        ],
+        "wins": 1,
+        "losses": 1,
+        "f1": 0.7611992945326278,
+        "ece": 0.14085861097238303,
+        "confusions": [
+          [
+            "Kamās",
+            "Behāg",
+            3
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            2
+          ],
+          [
+            "Śrīranjani",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Behāg",
+            "Kamās",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Dhanyāsi",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Behāg",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Sencuruṭṭi",
+            1
+          ]
+        ]
+      },
+      "given": {
+        "correct": 39,
+        "accuracy": 0.7358490566037735,
+        "interval": [
+          0.66667,
+          0.83721
+        ],
+        "paired_delta": [
+          -0.08333,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 1,
+        "f1": 0.7716049382716049,
+        "ece": 0.14866416439278127,
+        "confusions": [
+          [
+            "Bhairavi",
+            "Mukhāri",
+            2
+          ],
+          [
+            "Śrīranjani",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Kamās",
+            1
+          ],
+          [
+            "Behāg",
+            "Kamās",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Dhanyāsi",
+            1
+          ],
+          [
+            "Kamās",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Varāḷi",
+            1
+          ],
+          [
+            "Kamās",
+            "Behāg",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Behāg",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Bēgaḍa",
+            1
+          ]
+        ]
+      },
+      "given_filtered": {
+        "correct": 36,
+        "accuracy": 0.6792452830188679,
+        "interval": [
+          0.60976,
+          0.75758
+        ],
+        "paired_delta": [
+          -0.16667,
+          -0.03478
+        ],
+        "wins": 0,
+        "losses": 4,
+        "f1": 0.6920153920153921,
+        "ece": 0.10157488011372115,
+        "confusions": [
+          [
+            "Bhairavi",
+            "Mukhāri",
+            2
+          ],
+          [
+            "Kamās",
+            "Behāg",
+            2
+          ],
+          [
+            "Śrīranjani",
+            "Sāvēri",
+            1
+          ],
+          [
+            "Śrī",
+            "Madhyamāvati",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Sāvēri",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Behāg",
+            "Kamās",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Dhanyāsi",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Varāḷi",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Behāg",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Bēgaḍa",
+            1
+          ]
+        ]
+      },
+      "initial": {
+        "correct": 32,
+        "accuracy": 0.6037735849056604,
+        "interval": [
+          0.38462,
+          0.75758
+        ],
+        "paired_delta": [
+          -0.36364,
+          -0.06817
+        ],
+        "wins": 0,
+        "losses": 8,
+        "f1": 0.5826679493346161,
+        "ece": 0.13812074977010538,
+        "confusions": [
+          [
+            "Bhairavi",
+            "Mukhāri",
+            2
+          ],
+          [
+            "Bhairavi",
+            "Tōḍi",
+            2
+          ],
+          [
+            "Kamās",
+            "Behāg",
+            2
+          ],
+          [
+            "Śrīranjani",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Sāma",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Nāṭa",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Sencuruṭṭi",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Kāpi",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Dēvagāndhāri",
+            1
+          ],
+          [
+            "Ānandabhairavi",
+            "Sencuruṭṭi",
+            1
+          ],
+          [
+            "Behāg",
+            "Kamās",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Dhanyāsi",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Varāḷi",
+            1
+          ],
+          [
+            "Behāg",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Behāg",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Dhanyāsi",
+            1
+          ]
+        ]
+      },
+      "longer": {
+        "correct": 38,
+        "accuracy": 0.7169811320754716,
+        "interval": [
+          0.65,
+          0.80556
+        ],
+        "paired_delta": [
+          -0.11429,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 2,
+        "f1": 0.7191758858425524,
+        "ece": 0.12715460854095106,
+        "confusions": [
+          [
+            "Bhairavi",
+            "Mukhāri",
+            2
+          ],
+          [
+            "Śrīranjani",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Śrī",
+            "Sāvēri",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Kāmavardani",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Sencuruṭṭi",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Behāg",
+            "Kamās",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Dhanyāsi",
+            1
+          ],
+          [
+            "Kamās",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Varāḷi",
+            1
+          ],
+          [
+            "Kamās",
+            "Behāg",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Behāg",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Sencuruṭṭi",
+            1
+          ]
+        ]
+      },
+      "mix": {
+        "correct": 40,
+        "accuracy": 0.7547169811320755,
+        "interval": [
+          0.66667,
+          0.88889
+        ],
+        "paired_delta": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0,
+        "f1": 0.7627384960718294,
+        "ece": 0.09432061342243418,
+        "confusions": [
+          [
+            "Bhairavi",
+            "Mukhāri",
+            2
+          ],
+          [
+            "Śrīranjani",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Behāg",
+            "Kamās",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Dhanyāsi",
+            1
+          ],
+          [
+            "Kamās",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Varāḷi",
+            1
+          ],
+          [
+            "Kamās",
+            "Behāg",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Behāg",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Sencuruṭṭi",
+            1
+          ]
+        ]
+      },
+      "phrase": {
+        "correct": 37,
+        "accuracy": 0.6981132075471698,
+        "interval": [
+          0.61538,
+          0.77778
+        ],
+        "paired_delta": [
+          -0.14634,
+          -0.00855
+        ],
+        "wins": 2,
+        "losses": 5,
+        "f1": 0.6336379669713004,
+        "ece": 0.2814900553572195,
+        "confusions": [
+          [
+            "Sāvēri",
+            "Gauḷa",
+            1
+          ],
+          [
+            "Śrīranjani",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Śrī",
+            "Dhanyāsi",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Hussēnī",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Kāmavardani",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Sencuruṭṭi",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Bilahari",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Behāg",
+            "Kamās",
+            1
+          ],
+          [
+            "Kamās",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Kamās",
+            "Behāg",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Behāg",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Bēgaḍa",
+            "Harikāmbhōji",
+            1
+          ]
+        ]
+      },
+      "poly": {
+        "correct": 38,
+        "accuracy": 0.7169811320754716,
+        "interval": [
+          0.64179,
+          0.83721
+        ],
+        "paired_delta": [
+          -0.08475,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 2,
+        "f1": 0.7358024691358024,
+        "ece": 0.3416346103126232,
+        "confusions": [
+          [
+            "Bhairavi",
+            "Mukhāri",
+            2
+          ],
+          [
+            "Kamās",
+            "Behāg",
+            2
+          ],
+          [
+            "Śrīranjani",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Kāmavardani",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Behāg",
+            "Kamās",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Dhanyāsi",
+            1
+          ],
+          [
+            "Kamās",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Varāḷi",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Behāg",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Sencuruṭṭi",
+            1
+          ]
+        ]
+      },
+      "spectral": {
+        "correct": 26,
+        "accuracy": 0.49056603773584906,
+        "interval": [
+          0.34615,
+          0.65789
+        ],
+        "paired_delta": [
+          -0.42857,
+          -0.14539
+        ],
+        "wins": 3,
+        "losses": 17,
+        "f1": 0.5008818342151675,
+        "ece": 0.3107396018203819,
+        "confusions": [
+          [
+            "Sāvēri",
+            "Gauḷa",
+            1
+          ],
+          [
+            "Kamās",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Śrīranjani",
+            "Mōhanaṁ",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Kānaḍa",
+            1
+          ],
+          [
+            "Sāma",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Suraṭi",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Kamās",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Ānandabhairavi",
+            "Suraṭi",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Mōhanaṁ",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Bhairavi",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Behāg",
+            1
+          ],
+          [
+            "Kamās",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Kamās",
+            "Madhyamāvati",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Madhyamāvati",
+            1
+          ],
+          [
+            "Kamās",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Behāg",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Behāg",
+            1
+          ],
+          [
+            "Kāpi",
+            "Bilahari",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Sencuruṭṭi",
+            1
+          ],
+          [
+            "Kāpi",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Behāg",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Kānaḍa",
+            1
+          ]
+        ]
+      }
+    },
+    "support": {
+      "Behāg": 2,
+      "Bhairavi": 4,
+      "Bēgaḍa": 1,
+      "Gauḷa": 1,
+      "Harikāmbhōji": 1,
+      "Kalyāṇi": 2,
+      "Kamās": 6,
+      "Karaharapriya": 1,
+      "Kāmavardani": 1,
+      "Kānaḍa": 2,
+      "Kāpi": 2,
+      "Kāṁbhōji": 3,
+      "Kēdāragauḷa": 1,
+      "Mōhanaṁ": 1,
+      "Nāṭa": 1,
+      "Rītigauḷa": 3,
+      "Sahānā": 2,
+      "Sencuruṭṭi": 1,
+      "Sindhubhairavi": 2,
+      "Sāma": 1,
+      "Sāvēri": 3,
+      "Tōḍi": 4,
+      "Ānandabhairavi": 1,
+      "Śankarābharaṇaṁ": 2,
+      "Śrī": 1,
+      "Śrīranjani": 1,
+      "Ṣanmukhapriya": 3
+    },
+    "median_ms": [
+      271.26,
+      1143.99,
+      815.64,
+      262.04,
+      53.03,
+      4.61,
+      5.49,
+      12.16
+    ],
+    "tonic_within_50": [
+      42,
+      49
+    ]
+  },
+  "cmd30": {
+    "n": 398,
+    "leads": 46,
+    "classes": 40,
+    "methods": {
+      "all": {
+        "correct": 307,
+        "accuracy": 0.7713567839195979,
+        "interval": [
+          0.71674,
+          0.81197
+        ],
+        "paired_delta": [
+          -0.02622,
+          0.03182
+        ],
+        "wins": 14,
+        "losses": 13,
+        "f1": 0.7743014796446281,
+        "ece": 0.040647368917128314,
+        "confusions": [
+          [
+            "Bhairavi",
+            "Mukhāri",
+            4
+          ],
+          [
+            "Aṭāna",
+            "Dhanyāsi",
+            3
+          ],
+          [
+            "Mōhanaṁ",
+            "Śankarābharaṇaṁ",
+            3
+          ],
+          [
+            "Harikāmbhōji",
+            "Śankarābharaṇaṁ",
+            2
+          ],
+          [
+            "Śrīranjani",
+            "Rītigauḷa",
+            2
+          ],
+          [
+            "Dhanyāsi",
+            "Tōḍi",
+            2
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Śankarābharaṇaṁ",
+            2
+          ],
+          [
+            "Bēgaḍa",
+            "Śankarābharaṇaṁ",
+            2
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Varāḷi",
+            2
+          ],
+          [
+            "Kāmavardani",
+            "Sāvēri",
+            2
+          ],
+          [
+            "Sāvēri",
+            "Māyāmāḷavagauḷa",
+            2
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Yadukula kāṁbōji",
+            2
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Bilahari",
+            2
+          ],
+          [
+            "Kāṁbhōji",
+            "Harikāmbhōji",
+            2
+          ],
+          [
+            "Kāṁbhōji",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Śrī",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Śrīranjani",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Pūrvīkaḷyāṇi",
+            1
+          ],
+          [
+            "Hussēnī",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Kāpi",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Sahānā",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Kamās",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Varāḷi",
+            "Kāmavardani",
+            1
+          ],
+          [
+            "Māyāmāḷavagauḷa",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Behāg",
+            1
+          ],
+          [
+            "Śrī",
+            "Kalyāṇi",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Kāpi",
+            "Hussēnī",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Sāvēri",
+            1
+          ],
+          [
+            "Aṭāna",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Dēvagāndhāri",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Nāṭa",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Sahānā",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Mōhanaṁ",
+            1
+          ],
+          [
+            "Dhanyāsi",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Kēdāragauḷa",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Ānandabhairavi",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Aṭāna",
+            "Pūrvīkaḷyāṇi",
+            1
+          ],
+          [
+            "Bēgaḍa",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Sahānā",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Kēdāragauḷa",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Bilahari",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Bēgaḍa",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Śrī",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Śrī",
+            1
+          ],
+          [
+            "Kāpi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Kamās",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Śrīranjani",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Śrī",
+            1
+          ],
+          [
+            "Hussēnī",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Śrī",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Kēdāragauḷa",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Varāḷi",
+            1
+          ]
+        ]
+      },
+      "base": {
+        "correct": 306,
+        "accuracy": 0.7688442211055276,
+        "interval": [
+          0.70758,
+          0.81865
+        ],
+        "paired_delta": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0,
+        "f1": 0.7735992728293677,
+        "ece": 0.06517481213641327,
+        "confusions": [
+          [
+            "Mōhanaṁ",
+            "Bēgaḍa",
+            4
+          ],
+          [
+            "Śrīranjani",
+            "Rītigauḷa",
+            3
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            3
+          ],
+          [
+            "Harikāmbhōji",
+            "Śankarābharaṇaṁ",
+            2
+          ],
+          [
+            "Dhanyāsi",
+            "Tōḍi",
+            2
+          ],
+          [
+            "Mukhāri",
+            "Bēgaḍa",
+            2
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Śankarābharaṇaṁ",
+            2
+          ],
+          [
+            "Bēgaḍa",
+            "Śankarābharaṇaṁ",
+            2
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Varāḷi",
+            2
+          ],
+          [
+            "Kāmavardani",
+            "Sāvēri",
+            2
+          ],
+          [
+            "Kāṁbhōji",
+            "Harikāmbhōji",
+            2
+          ],
+          [
+            "Nāṭakurinji",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Śrī",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Hussēnī",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Śrīranjani",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Pūrvīkaḷyāṇi",
+            1
+          ],
+          [
+            "Hussēnī",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Sahānā",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Dēvagāndhāri",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Māyāmāḷavagauḷa",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Kamās",
+            1
+          ],
+          [
+            "Śrī",
+            "Kalyāṇi",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Aṭāna",
+            "Dhanyāsi",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Kāpi",
+            "Hussēnī",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Sāvēri",
+            1
+          ],
+          [
+            "Aṭāna",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Dēvagāndhāri",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Nāṭa",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Sahānā",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Mōhanaṁ",
+            1
+          ],
+          [
+            "Dhanyāsi",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Kēdāragauḷa",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Ānandabhairavi",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Aṭāna",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Bēgaḍa",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Sahānā",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Kēdāragauḷa",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Pūrvīkaḷyāṇi",
+            "Kāmavardani",
+            1
+          ],
+          [
+            "Bēgaḍa",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Śrī",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Kāpi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Kamās",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Kalyāṇi",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Bilahari",
+            1
+          ],
+          [
+            "Hussēnī",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Kamās",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Sāvēri",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Śrī",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Kēdāragauḷa",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Varāḷi",
+            1
+          ],
+          [
+            "Śrī",
+            "Hussēnī",
+            1
+          ]
+        ]
+      },
+      "cnn": {
+        "correct": 299,
+        "accuracy": 0.7512562814070352,
+        "interval": [
+          0.70318,
+          0.79006
+        ],
+        "paired_delta": [
+          -0.05651,
+          0.02479
+        ],
+        "wins": 20,
+        "losses": 27,
+        "f1": 0.7567829893679605,
+        "ece": 0.4239095934388188,
+        "confusions": [
+          [
+            "Mōhanaṁ",
+            "Bēgaḍa",
+            4
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            3
+          ],
+          [
+            "Madhyamāvati",
+            "Śrī",
+            3
+          ],
+          [
+            "Kāpi",
+            "Mukhāri",
+            3
+          ],
+          [
+            "Kalyāṇi",
+            "Mōhanaṁ",
+            2
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Śankarābharaṇaṁ",
+            2
+          ],
+          [
+            "Śrīranjani",
+            "Rītigauḷa",
+            2
+          ],
+          [
+            "Kānaḍa",
+            "Śankarābharaṇaṁ",
+            2
+          ],
+          [
+            "Bēgaḍa",
+            "Śankarābharaṇaṁ",
+            2
+          ],
+          [
+            "Kāmavardani",
+            "Sāvēri",
+            2
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Harikāmbhōji",
+            2
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Bēgaḍa",
+            2
+          ],
+          [
+            "Kāṁbhōji",
+            "Harikāmbhōji",
+            2
+          ],
+          [
+            "Harikāmbhōji",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Śrīranjani",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Sāvēri",
+            1
+          ],
+          [
+            "Hussēnī",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Sahānā",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Aṭāna",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Varāḷi",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Māyāmāḷavagauḷa",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Kamās",
+            1
+          ],
+          [
+            "Śrī",
+            "Kāmavardani",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Sāma",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Sāvēri",
+            "Bilahari",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Aṭāna",
+            "Kēdāragauḷa",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Dēvagāndhāri",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Nāṭa",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Sahānā",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Dhanyāsi",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Kēdāragauḷa",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Ānandabhairavi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Nāṭa",
+            "Sahānā",
+            1
+          ],
+          [
+            "Sahānā",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Kēdāragauḷa",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Bilahari",
+            "Mōhanaṁ",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Dēvagāndhāri",
+            1
+          ],
+          [
+            "Pūrvīkaḷyāṇi",
+            "Kāmavardani",
+            1
+          ],
+          [
+            "Bilahari",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Bēgaḍa",
+            "Sahānā",
+            1
+          ],
+          [
+            "Śrī",
+            "Dēvagāndhāri",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Śrī",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Kamās",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Gauḷa",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Behāg",
+            "Kēdāragauḷa",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Kēdāragauḷa",
+            1
+          ],
+          [
+            "Pūrvīkaḷyāṇi",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Bilahari",
+            1
+          ],
+          [
+            "Hussēnī",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Varāḷi",
+            1
+          ],
+          [
+            "Gauḷa",
+            "Dhanyāsi",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Kamās",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Sāvēri",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Suraṭi",
+            "Dēvagāndhāri",
+            1
+          ],
+          [
+            "Nāṭakurinji",
+            "Śrīranjani",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Kēdāragauḷa",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Behāg",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Bhairavi",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Varāḷi",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Hussēnī",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Harikāmbhōji",
+            1
+          ]
+        ]
+      },
+      "fused": {
+        "correct": 302,
+        "accuracy": 0.7587939698492462,
+        "interval": [
+          0.69444,
+          0.81168
+        ],
+        "paired_delta": [
+          -0.03463,
+          0.00973
+        ],
+        "wins": 6,
+        "losses": 10,
+        "f1": 0.7624318820584299,
+        "ece": 0.06116056151525466,
+        "confusions": [
+          [
+            "Bhairavi",
+            "Mukhāri",
+            4
+          ],
+          [
+            "Śrīranjani",
+            "Rītigauḷa",
+            3
+          ],
+          [
+            "Mōhanaṁ",
+            "Bēgaḍa",
+            3
+          ],
+          [
+            "Harikāmbhōji",
+            "Śankarābharaṇaṁ",
+            2
+          ],
+          [
+            "Nāṭakurinji",
+            "Śankarābharaṇaṁ",
+            2
+          ],
+          [
+            "Dhanyāsi",
+            "Tōḍi",
+            2
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Śankarābharaṇaṁ",
+            2
+          ],
+          [
+            "Bēgaḍa",
+            "Śankarābharaṇaṁ",
+            2
+          ],
+          [
+            "Mōhanaṁ",
+            "Śankarābharaṇaṁ",
+            2
+          ],
+          [
+            "Aṭāna",
+            "Dhanyāsi",
+            2
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Varāḷi",
+            2
+          ],
+          [
+            "Kāmavardani",
+            "Sāvēri",
+            2
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Bilahari",
+            2
+          ],
+          [
+            "Kāṁbhōji",
+            "Harikāmbhōji",
+            2
+          ],
+          [
+            "Kāṁbhōji",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Śrī",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Śrīranjani",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Pūrvīkaḷyāṇi",
+            1
+          ],
+          [
+            "Mukhāri",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Hussēnī",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Kāpi",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Sahānā",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Dēvagāndhāri",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Kāmavardani",
+            1
+          ],
+          [
+            "Varāḷi",
+            "Kāmavardani",
+            1
+          ],
+          [
+            "Māyāmāḷavagauḷa",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Kamās",
+            1
+          ],
+          [
+            "Śrī",
+            "Kalyāṇi",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Kāpi",
+            "Hussēnī",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Sāvēri",
+            1
+          ],
+          [
+            "Aṭāna",
+            "Ṣanmukhapriya",
+            1
+          ],
+          [
+            "Dēvagāndhāri",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Nāṭa",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Sahānā",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Mukhāri",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Mōhanaṁ",
+            1
+          ],
+          [
+            "Dhanyāsi",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Kēdāragauḷa",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Ānandabhairavi",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Aṭāna",
+            "Pūrvīkaḷyāṇi",
+            1
+          ],
+          [
+            "Bēgaḍa",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Sahānā",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Kēdāragauḷa",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Bilahari",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Pūrvīkaḷyāṇi",
+            "Kāmavardani",
+            1
+          ],
+          [
+            "Bēgaḍa",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Śrī",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Śrī",
+            1
+          ],
+          [
+            "Kāpi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Kamās",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Śrīranjani",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Śrī",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Sāvēri",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Śrī",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Kēdāragauḷa",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Varāḷi",
+            1
+          ]
+        ]
+      },
+      "longer": {
+        "correct": 311,
+        "accuracy": 0.7814070351758794,
+        "interval": [
+          0.73969,
+          0.81754
+        ],
+        "paired_delta": [
+          -0.02214,
+          0.04859
+        ],
+        "wins": 13,
+        "losses": 8,
+        "f1": 0.787516155643873,
+        "ece": 0.03543866550331628,
+        "confusions": [
+          [
+            "Bhairavi",
+            "Mukhāri",
+            3
+          ],
+          [
+            "Mōhanaṁ",
+            "Śankarābharaṇaṁ",
+            3
+          ],
+          [
+            "Harikāmbhōji",
+            "Śankarābharaṇaṁ",
+            2
+          ],
+          [
+            "Śrīranjani",
+            "Rītigauḷa",
+            2
+          ],
+          [
+            "Bēgaḍa",
+            "Śankarābharaṇaṁ",
+            2
+          ],
+          [
+            "Kānaḍa",
+            "Śankarābharaṇaṁ",
+            2
+          ],
+          [
+            "Aṭāna",
+            "Dhanyāsi",
+            2
+          ],
+          [
+            "Mōhanaṁ",
+            "Bēgaḍa",
+            2
+          ],
+          [
+            "Kāmavardani",
+            "Sāvēri",
+            2
+          ],
+          [
+            "Sāvēri",
+            "Māyāmāḷavagauḷa",
+            2
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Yadukula kāṁbōji",
+            2
+          ],
+          [
+            "Kāṁbhōji",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Śrī",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Dhanyāsi",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Śrīranjani",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Pūrvīkaḷyāṇi",
+            1
+          ],
+          [
+            "Hussēnī",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Varāḷi",
+            1
+          ],
+          [
+            "Kāpi",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Sahānā",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Māyāmāḷavagauḷa",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Śrī",
+            "Kalyāṇi",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Kāpi",
+            "Hussēnī",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Sāvēri",
+            1
+          ],
+          [
+            "Aṭāna",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Dēvagāndhāri",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Nāṭa",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Sahānā",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Mukhāri",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Behāg",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Mōhanaṁ",
+            1
+          ],
+          [
+            "Dhanyāsi",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Kēdāragauḷa",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Ānandabhairavi",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Aṭāna",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Bēgaḍa",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Sahānā",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Kēdāragauḷa",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Bēgaḍa",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Śrī",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Kāpi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Kamās",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Kalyāṇi",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Bilahari",
+            1
+          ],
+          [
+            "Hussēnī",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Varāḷi",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Kamās",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Gauḷa",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Śrī",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Kēdāragauḷa",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Varāḷi",
+            1
+          ],
+          [
+            "Śrī",
+            "Hussēnī",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Bēgaḍa",
+            1
+          ]
+        ]
+      },
+      "mix": {
+        "correct": 308,
+        "accuracy": 0.7738693467336684,
+        "interval": [
+          0.73016,
+          0.80909
+        ],
+        "paired_delta": [
+          -0.02215,
+          0.03438
+        ],
+        "wins": 9,
+        "losses": 7,
+        "f1": 0.7791961919269484,
+        "ece": 0.03980742607037582,
+        "confusions": [
+          [
+            "Śrīranjani",
+            "Rītigauḷa",
+            3
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            3
+          ],
+          [
+            "Harikāmbhōji",
+            "Śankarābharaṇaṁ",
+            2
+          ],
+          [
+            "Dhanyāsi",
+            "Tōḍi",
+            2
+          ],
+          [
+            "Bēgaḍa",
+            "Śankarābharaṇaṁ",
+            2
+          ],
+          [
+            "Kānaḍa",
+            "Śankarābharaṇaṁ",
+            2
+          ],
+          [
+            "Mōhanaṁ",
+            "Śankarābharaṇaṁ",
+            2
+          ],
+          [
+            "Aṭāna",
+            "Dhanyāsi",
+            2
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Varāḷi",
+            2
+          ],
+          [
+            "Mōhanaṁ",
+            "Bēgaḍa",
+            2
+          ],
+          [
+            "Kāmavardani",
+            "Sāvēri",
+            2
+          ],
+          [
+            "Sāvēri",
+            "Māyāmāḷavagauḷa",
+            2
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Yadukula kāṁbōji",
+            2
+          ],
+          [
+            "Kāṁbhōji",
+            "Harikāmbhōji",
+            2
+          ],
+          [
+            "Kāṁbhōji",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Śrī",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Śrīranjani",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Pūrvīkaḷyāṇi",
+            1
+          ],
+          [
+            "Hussēnī",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Varāḷi",
+            1
+          ],
+          [
+            "Kāpi",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Sahānā",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Māyāmāḷavagauḷa",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Kamās",
+            1
+          ],
+          [
+            "Śrī",
+            "Kalyāṇi",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Kāpi",
+            "Hussēnī",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Sāvēri",
+            1
+          ],
+          [
+            "Aṭāna",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Dēvagāndhāri",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Nāṭa",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Sahānā",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Mukhāri",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Mōhanaṁ",
+            1
+          ],
+          [
+            "Dhanyāsi",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Kēdāragauḷa",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Ānandabhairavi",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Aṭāna",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Bēgaḍa",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Sahānā",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Kēdāragauḷa",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Bēgaḍa",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Śrī",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Kāpi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Kamās",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Kalyāṇi",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Bilahari",
+            1
+          ],
+          [
+            "Hussēnī",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Kamās",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Gauḷa",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Śrī",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Kēdāragauḷa",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Varāḷi",
+            1
+          ],
+          [
+            "Śrī",
+            "Hussēnī",
+            1
+          ]
+        ]
+      },
+      "phrase": {
+        "correct": 312,
+        "accuracy": 0.7839195979899497,
+        "interval": [
+          0.74841,
+          0.81331
+        ],
+        "paired_delta": [
+          -0.02439,
+          0.05848
+        ],
+        "wins": 31,
+        "losses": 25,
+        "f1": 0.7883217018171251,
+        "ece": 0.3431746665650642,
+        "confusions": [
+          [
+            "Mōhanaṁ",
+            "Bēgaḍa",
+            4
+          ],
+          [
+            "Harikāmbhōji",
+            "Śankarābharaṇaṁ",
+            2
+          ],
+          [
+            "Kānaḍa",
+            "Śankarābharaṇaṁ",
+            2
+          ],
+          [
+            "Bēgaḍa",
+            "Śankarābharaṇaṁ",
+            2
+          ],
+          [
+            "Aṭāna",
+            "Kalyāṇi",
+            2
+          ],
+          [
+            "Sāvēri",
+            "Māyāmāḷavagauḷa",
+            2
+          ],
+          [
+            "Madhyamāvati",
+            "Śrī",
+            2
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Yadukula kāṁbōji",
+            2
+          ],
+          [
+            "Kalyāṇi",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Śrīranjani",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Pūrvīkaḷyāṇi",
+            1
+          ],
+          [
+            "Kamās",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Hussēnī",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Varāḷi",
+            1
+          ],
+          [
+            "Kāpi",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Sahānā",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Dēvagāndhāri",
+            "Sahānā",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Bhairavi",
+            1
+          ],
+          [
+            "Varāḷi",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Māyāmāḷavagauḷa",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Śrī",
+            "Kalyāṇi",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Sāvēri",
+            "Dhanyāsi",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Mōhanaṁ",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Aṭāna",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Kāpi",
+            1
+          ],
+          [
+            "Dēvagāndhāri",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Nāṭa",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Sahānā",
+            "Mōhanaṁ",
+            1
+          ],
+          [
+            "Mukhāri",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Behāg",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Madhyamāvati",
+            1
+          ],
+          [
+            "Dhanyāsi",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Kēdāragauḷa",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Ānandabhairavi",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Kāmavardani",
+            "Sāvēri",
+            1
+          ],
+          [
+            "Sahānā",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Aṭāna",
+            "Madhyamāvati",
+            1
+          ],
+          [
+            "Bilahari",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Bēgaḍa",
+            "Kāmavardani",
+            1
+          ],
+          [
+            "Śrī",
+            "Sahānā",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Śrī",
+            1
+          ],
+          [
+            "Kāpi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Kamās",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Kalyāṇi",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Bilahari",
+            1
+          ],
+          [
+            "Hussēnī",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Varāḷi",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Sāma",
+            "Sahānā",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Ānandabhairavi",
+            "Bhairavi",
+            1
+          ],
+          [
+            "Gauḷa",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Suraṭi",
+            "Sahānā",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Kēdāragauḷa",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Kēdāragauḷa",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Bhairavi",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Bilahari",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Varāḷi",
+            1
+          ],
+          [
+            "Śrī",
+            "Hussēnī",
+            1
+          ],
+          [
+            "Bēgaḍa",
+            "Mōhanaṁ",
+            1
+          ]
+        ]
+      },
+      "poly": {
+        "correct": 272,
+        "accuracy": 0.6834170854271356,
+        "interval": [
+          0.62849,
+          0.72793
+        ],
+        "paired_delta": [
+          -0.10526,
+          -0.06515
+        ],
+        "wins": 4,
+        "losses": 38,
+        "f1": 0.6778184475107513,
+        "ece": 0.27312976230780406,
+        "confusions": [
+          [
+            "Bhairavi",
+            "Mukhāri",
+            4
+          ],
+          [
+            "Mōhanaṁ",
+            "Śankarābharaṇaṁ",
+            4
+          ],
+          [
+            "Hussēnī",
+            "Ānandabhairavi",
+            3
+          ],
+          [
+            "Aṭāna",
+            "Dhanyāsi",
+            3
+          ],
+          [
+            "Mōhanaṁ",
+            "Bēgaḍa",
+            3
+          ],
+          [
+            "Harikāmbhōji",
+            "Śankarābharaṇaṁ",
+            2
+          ],
+          [
+            "Nāṭakurinji",
+            "Śankarābharaṇaṁ",
+            2
+          ],
+          [
+            "Dhanyāsi",
+            "Tōḍi",
+            2
+          ],
+          [
+            "Mukhāri",
+            "Bēgaḍa",
+            2
+          ],
+          [
+            "Śrīranjani",
+            "Rītigauḷa",
+            2
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Śankarābharaṇaṁ",
+            2
+          ],
+          [
+            "Bēgaḍa",
+            "Śankarābharaṇaṁ",
+            2
+          ],
+          [
+            "Śrī",
+            "Hussēnī",
+            2
+          ],
+          [
+            "Kāṁbhōji",
+            "Kamās",
+            2
+          ],
+          [
+            "Harikāmbhōji",
+            "Bēgaḍa",
+            2
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Varāḷi",
+            2
+          ],
+          [
+            "Kāmavardani",
+            "Sāvēri",
+            2
+          ],
+          [
+            "Tōḍi",
+            "Varāḷi",
+            2
+          ],
+          [
+            "Sāvēri",
+            "Māyāmāḷavagauḷa",
+            2
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Yadukula kāṁbōji",
+            2
+          ],
+          [
+            "Kāṁbhōji",
+            "Harikāmbhōji",
+            2
+          ],
+          [
+            "Sahānā",
+            "Suraṭi",
+            1
+          ],
+          [
+            "Śrīranjani",
+            "Dēvagāndhāri",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Varāḷi",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Śrī",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Śrīranjani",
+            "Kāmavardani",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Pūrvīkaḷyāṇi",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Kāpi",
+            "Sencuruṭṭi",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Sahānā",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Pūrvīkaḷyāṇi",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Dēvagāndhāri",
+            "Varāḷi",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Dēvagāndhāri",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Kēdāragauḷa",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Māyāmāḷavagauḷa",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Behāg",
+            1
+          ],
+          [
+            "Śrī",
+            "Kalyāṇi",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Kāpi",
+            "Hussēnī",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Sāvēri",
+            1
+          ],
+          [
+            "Aṭāna",
+            "Ṣanmukhapriya",
+            1
+          ],
+          [
+            "Dēvagāndhāri",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Nāṭa",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Sahānā",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Mōhanaṁ",
+            1
+          ],
+          [
+            "Dhanyāsi",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Kēdāragauḷa",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Ānandabhairavi",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Aṭāna",
+            "Pūrvīkaḷyāṇi",
+            1
+          ],
+          [
+            "Bēgaḍa",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Sahānā",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Kēdāragauḷa",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Bilahari",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Suraṭi",
+            "Sāma",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Śrī",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Bēgaḍa",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Śrī",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Kāpi",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Kamās",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Sāma",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Pūrvīkaḷyāṇi",
+            1
+          ],
+          [
+            "Dēvagāndhāri",
+            "Suraṭi",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Śrī",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Kalyāṇi",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Bilahari",
+            1
+          ],
+          [
+            "Hussēnī",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Kēdāragauḷa",
+            "Bilahari",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Varāḷi",
+            1
+          ],
+          [
+            "Sahānā",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Śrī",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Kēdāragauḷa",
+            1
+          ],
+          [
+            "Bilahari",
+            "Sāma",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Śrī",
+            "Madhyamāvati",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Bilahari",
+            1
+          ]
+        ]
+      },
+      "spectral": {
+        "correct": 262,
+        "accuracy": 0.6582914572864321,
+        "interval": [
+          0.59166,
+          0.71045
+        ],
+        "paired_delta": [
+          -0.15932,
+          -0.06805
+        ],
+        "wins": 19,
+        "losses": 63,
+        "f1": 0.6539590296147371,
+        "ece": 0.27919188540052114,
+        "confusions": [
+          [
+            "Aṭāna",
+            "Dhanyāsi",
+            4
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            4
+          ],
+          [
+            "Sāvēri",
+            "Gauḷa",
+            3
+          ],
+          [
+            "Kāmavardani",
+            "Sāvēri",
+            3
+          ],
+          [
+            "Madhyamāvati",
+            "Mukhāri",
+            2
+          ],
+          [
+            "Kalyāṇi",
+            "Yadukula kāṁbōji",
+            2
+          ],
+          [
+            "Dhanyāsi",
+            "Tōḍi",
+            2
+          ],
+          [
+            "Kāpi",
+            "Māyāmāḷavagauḷa",
+            2
+          ],
+          [
+            "Madhyamāvati",
+            "Ānandabhairavi",
+            2
+          ],
+          [
+            "Bēgaḍa",
+            "Śankarābharaṇaṁ",
+            2
+          ],
+          [
+            "Mukhāri",
+            "Bhairavi",
+            2
+          ],
+          [
+            "Harikāmbhōji",
+            "Bēgaḍa",
+            2
+          ],
+          [
+            "Aṭāna",
+            "Śrī",
+            2
+          ],
+          [
+            "Mōhanaṁ",
+            "Yadukula kāṁbōji",
+            2
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Śankarābharaṇaṁ",
+            2
+          ],
+          [
+            "Karaharapriya",
+            "Aṭāna",
+            2
+          ],
+          [
+            "Sahānā",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Śrīranjani",
+            "Dēvagāndhāri",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Bilahari",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Śrī",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Kāpi",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Śrīranjani",
+            "Kānaḍa",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Kāpi",
+            "Kalyāṇi",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Pūrvīkaḷyāṇi",
+            1
+          ],
+          [
+            "Kamās",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Mukhāri",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Hussēnī",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Bhairavi",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Sahānā",
+            "Gauḷa",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Bhairavi",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Sāma",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Behāg",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Gauḷa",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Varāḷi",
+            "Kāmavardani",
+            1
+          ],
+          [
+            "Māyāmāḷavagauḷa",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Hussēnī",
+            1
+          ],
+          [
+            "Śrī",
+            "Kalyāṇi",
+            1
+          ],
+          [
+            "Kamās",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Dēvagāndhāri",
+            "Sāma",
+            1
+          ],
+          [
+            "Sāma",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Bilahari",
+            "Kamās",
+            1
+          ],
+          [
+            "Dēvagāndhāri",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Nāṭa",
+            "Bhairavi",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Bhairavi",
+            1
+          ],
+          [
+            "Sahānā",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Behāg",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Kēdāragauḷa",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Dhanyāsi",
+            "Kalyāṇi",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Bhairavi",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Kēdāragauḷa",
+            "Sahānā",
+            1
+          ],
+          [
+            "Ānandabhairavi",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Aṭāna",
+            "Pūrvīkaḷyāṇi",
+            1
+          ],
+          [
+            "Bēgaḍa",
+            "Kānaḍa",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Sahānā",
+            "Mōhanaṁ",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Śrīranjani",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Bilahari",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Pūrvīkaḷyāṇi",
+            "Kāmavardani",
+            1
+          ],
+          [
+            "Bilahari",
+            "Behāg",
+            1
+          ],
+          [
+            "Bilahari",
+            "Kēdāragauḷa",
+            1
+          ],
+          [
+            "Bēgaḍa",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Śrī",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Śrī",
+            1
+          ],
+          [
+            "Nāṭakurinji",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Kamās",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Hussēnī",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Behāg",
+            "Dēvagāndhāri",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Kāmavardani",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Śrīranjani",
+            1
+          ],
+          [
+            "Dēvagāndhāri",
+            "Kānaḍa",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Śrī",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Sāvēri",
+            1
+          ],
+          [
+            "Mukhāri",
+            "Dhanyāsi",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Varāḷi",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Sāma",
+            1
+          ],
+          [
+            "Sāma",
+            "Dēvagāndhāri",
+            1
+          ],
+          [
+            "Gauḷa",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Dhanyāsi",
+            1
+          ],
+          [
+            "Kēdāragauḷa",
+            "Bilahari",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Bilahari",
+            1
+          ],
+          [
+            "Dhanyāsi",
+            "Kānaḍa",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Śrī",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Kēdāragauḷa",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Kēdāragauḷa",
+            1
+          ],
+          [
+            "Bilahari",
+            "Kalyāṇi",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Kāpi",
+            "Hussēnī",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Bilahari",
+            "Dhanyāsi",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Śrī",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Kalyāṇi",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Harikāmbhōji",
+            1
+          ]
+        ]
+      }
+    },
+    "support": {
+      "Aṭāna": 10,
+      "Behāg": 11,
+      "Bhairavi": 9,
+      "Bilahari": 10,
+      "Bēgaḍa": 10,
+      "Dhanyāsi": 9,
+      "Dēvagāndhāri": 10,
+      "Gauḷa": 11,
+      "Harikāmbhōji": 10,
+      "Hussēnī": 10,
+      "Kalyāṇi": 10,
+      "Kamās": 11,
+      "Karaharapriya": 10,
+      "Kāmavardani": 9,
+      "Kānaḍa": 10,
+      "Kāpi": 10,
+      "Kāṁbhōji": 10,
+      "Kēdāragauḷa": 10,
+      "Madhyamāvati": 10,
+      "Mukhāri": 10,
+      "Māyāmāḷavagauḷa": 10,
+      "Mōhanaṁ": 10,
+      "Nāṭa": 10,
+      "Nāṭakurinji": 10,
+      "Pūrvīkaḷyāṇi": 10,
+      "Rītigauḷa": 10,
+      "Sahānā": 10,
+      "Sencuruṭṭi": 10,
+      "Sindhubhairavi": 10,
+      "Suraṭi": 10,
+      "Sāma": 10,
+      "Sāvēri": 10,
+      "Tōḍi": 10,
+      "Varāḷi": 9,
+      "Yadukula kāṁbōji": 10,
+      "Ānandabhairavi": 11,
+      "Śankarābharaṇaṁ": 10,
+      "Śrī": 9,
+      "Śrīranjani": 10,
+      "Ṣanmukhapriya": 9
+    },
+    "median_ms": [
+      35.43,
+      2.67,
+      3.95,
+      3.13
+    ]
+  },
+  "paired30": {
+    "n": 25,
+    "leads": 8,
+    "classes": 20,
+    "methods": {
+      "all": {
+        "correct": 20,
+        "accuracy": 0.8,
+        "interval": [
+          0.58333,
+          0.90625
+        ],
+        "paired_delta": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0,
+        "f1": 0.7666666666666666,
+        "ece": 0.12583344600860166,
+        "confusions": [
+          [
+            "Śrīranjani",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Sencuruṭṭi",
+            1
+          ]
+        ]
+      },
+      "base": {
+        "correct": 20,
+        "accuracy": 0.8,
+        "interval": [
+          0.58333,
+          0.90625
+        ],
+        "paired_delta": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0,
+        "f1": 0.7666666666666666,
+        "ece": 0.18790022453867228,
+        "confusions": [
+          [
+            "Śrīranjani",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Sencuruṭṭi",
+            1
+          ]
+        ]
+      },
+      "cnn": {
+        "correct": 20,
+        "accuracy": 0.8,
+        "interval": [
+          0.53846,
+          0.93023
+        ],
+        "paired_delta": [
+          -0.125,
+          0.15385
+        ],
+        "wins": 1,
+        "losses": 1,
+        "f1": 0.75,
+        "ece": 0.43969860456332915,
+        "confusions": [
+          [
+            "Śrīranjani",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Dhanyāsi",
+            1
+          ],
+          [
+            "Sāma",
+            "Kēdāragauḷa",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Bēgaḍa",
+            1
+          ]
+        ]
+      },
+      "filtered": {
+        "correct": 19,
+        "accuracy": 0.76,
+        "interval": [
+          0.46154,
+          0.88
+        ],
+        "paired_delta": [
+          -0.21429,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 1,
+        "f1": 0.7166666666666666,
+        "ece": 0.12912500966565146,
+        "confusions": [
+          [
+            "Śrīranjani",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Sāvēri",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Bēgaḍa",
+            1
+          ]
+        ]
+      },
+      "fused": {
+        "correct": 20,
+        "accuracy": 0.8,
+        "interval": [
+          0.58333,
+          0.90625
+        ],
+        "paired_delta": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0,
+        "f1": 0.7666666666666666,
+        "ece": 0.11962216779434921,
+        "confusions": [
+          [
+            "Śrīranjani",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Sencuruṭṭi",
+            1
+          ]
+        ]
+      },
+      "given": {
+        "correct": 19,
+        "accuracy": 0.76,
+        "interval": [
+          0.53846,
+          0.86667
+        ],
+        "paired_delta": [
+          -0.16667,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 1,
+        "f1": 0.7733333333333333,
+        "ece": 0.15847331064316733,
+        "confusions": [
+          [
+            "Śrīranjani",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Kamās",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Bēgaḍa",
+            1
+          ]
+        ]
+      },
+      "given_filtered": {
+        "correct": 18,
+        "accuracy": 0.72,
+        "interval": [
+          0.45455,
+          0.84375
+        ],
+        "paired_delta": [
+          -0.28571,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 2,
+        "f1": 0.7233333333333334,
+        "ece": 0.11652365695951797,
+        "confusions": [
+          [
+            "Śrīranjani",
+            "Sāvēri",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Sāvēri",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Bēgaḍa",
+            1
+          ]
+        ]
+      },
+      "initial": {
+        "correct": 14,
+        "accuracy": 0.56,
+        "interval": [
+          0.15385,
+          0.75
+        ],
+        "paired_delta": [
+          -0.52632,
+          -0.1
+        ],
+        "wins": 0,
+        "losses": 6,
+        "f1": 0.5285714285714286,
+        "ece": 0.208275035768849,
+        "confusions": [
+          [
+            "Śrīranjani",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Sāma",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Nāṭa",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Sencuruṭṭi",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Kāpi",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Dēvagāndhāri",
+            1
+          ],
+          [
+            "Ānandabhairavi",
+            "Sencuruṭṭi",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Dhanyāsi",
+            1
+          ]
+        ]
+      },
+      "longer": {
+        "correct": 19,
+        "accuracy": 0.76,
+        "interval": [
+          0.53846,
+          0.86667
+        ],
+        "paired_delta": [
+          -0.16667,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 1,
+        "f1": 0.7733333333333333,
+        "ece": 0.1783077240525785,
+        "confusions": [
+          [
+            "Śrīranjani",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Kāmavardani",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Sencuruṭṭi",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Sencuruṭṭi",
+            1
+          ]
+        ]
+      },
+      "mix": {
+        "correct": 20,
+        "accuracy": 0.8,
+        "interval": [
+          0.58333,
+          0.90625
+        ],
+        "paired_delta": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0,
+        "f1": 0.7666666666666666,
+        "ece": 0.15221694156094745,
+        "confusions": [
+          [
+            "Śrīranjani",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Sencuruṭṭi",
+            1
+          ]
+        ]
+      },
+      "phrase": {
+        "correct": 19,
+        "accuracy": 0.76,
+        "interval": [
+          0.53846,
+          0.86667
+        ],
+        "paired_delta": [
+          -0.16667,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 1,
+        "f1": 0.7733333333333333,
+        "ece": 0.340106415950999,
+        "confusions": [
+          [
+            "Śrīranjani",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Hussēnī",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Kāmavardani",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Sencuruṭṭi",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Bēgaḍa",
+            1
+          ]
+        ]
+      },
+      "poly": {
+        "correct": 19,
+        "accuracy": 0.76,
+        "interval": [
+          0.53846,
+          0.86667
+        ],
+        "paired_delta": [
+          -0.16667,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 1,
+        "f1": 0.7566666666666666,
+        "ece": 0.35441881161829847,
+        "confusions": [
+          [
+            "Śrīranjani",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Kāmavardani",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Sencuruṭṭi",
+            1
+          ]
+        ]
+      },
+      "published": {
+        "correct": 21,
+        "accuracy": 0.84,
+        "interval": [
+          0.65,
+          0.96154
+        ],
+        "paired_delta": [
+          -0.125,
+          0.18182
+        ],
+        "wins": 2,
+        "losses": 1,
+        "f1": 0.85,
+        "ece": 0.09422126327216249,
+        "confusions": [
+          [
+            "Śrīranjani",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Karaharapriya",
+            1
+          ]
+        ]
+      },
+      "spectral": {
+        "correct": 13,
+        "accuracy": 0.52,
+        "interval": [
+          0.33333,
+          0.66667
+        ],
+        "paired_delta": [
+          -0.35714,
+          -0.09091
+        ],
+        "wins": 0,
+        "losses": 7,
+        "f1": 0.49833333333333324,
+        "ece": 0.31663622602110664,
+        "confusions": [
+          [
+            "Śrīranjani",
+            "Mōhanaṁ",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Kānaḍa",
+            1
+          ],
+          [
+            "Sāma",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Suraṭi",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Ānandabhairavi",
+            "Suraṭi",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Kāpi",
+            "Bilahari",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Sencuruṭṭi",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Behāg",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Kānaḍa",
+            1
+          ]
+        ]
+      }
+    },
+    "support": {
+      "Bhairavi": 2,
+      "Gauḷa": 1,
+      "Harikāmbhōji": 1,
+      "Kalyāṇi": 2,
+      "Karaharapriya": 1,
+      "Kānaḍa": 1,
+      "Kāpi": 1,
+      "Kāṁbhōji": 1,
+      "Kēdāragauḷa": 1,
+      "Mōhanaṁ": 1,
+      "Nāṭa": 1,
+      "Rītigauḷa": 3,
+      "Sindhubhairavi": 2,
+      "Sāma": 1,
+      "Sāvēri": 1,
+      "Tōḍi": 1,
+      "Ānandabhairavi": 1,
+      "Śankarābharaṇaṁ": 1,
+      "Śrīranjani": 1,
+      "Ṣanmukhapriya": 1
+    },
+    "median_ms": [
+      279.22,
+      1096.57,
+      815.64,
+      243.45,
+      52.97,
+      4.59,
+      5.51,
+      12.17
+    ],
+    "tonic_within_50": [
+      16,
+      22
+    ]
+  },
+  "raw90": {
+    "n": 53,
+    "leads": 8,
+    "classes": 27,
+    "methods": {
+      "all": {
+        "correct": 42,
+        "accuracy": 0.7924528301886793,
+        "interval": [
+          0.70588,
+          0.90323
+        ],
+        "paired_delta": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0,
+        "f1": 0.7951018117684784,
+        "ece": 0.03540971051605708,
+        "confusions": [
+          [
+            "Bhairavi",
+            "Mukhāri",
+            2
+          ],
+          [
+            "Kamās",
+            "Behāg",
+            2
+          ],
+          [
+            "Śrīranjani",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Behāg",
+            "Kamās",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Behāg",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Sencuruṭṭi",
+            1
+          ]
+        ]
+      },
+      "base": {
+        "correct": 42,
+        "accuracy": 0.7924528301886793,
+        "interval": [
+          0.70588,
+          0.90323
+        ],
+        "paired_delta": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0,
+        "f1": 0.798148148148148,
+        "ece": 0.069508538393997,
+        "confusions": [
+          [
+            "Bhairavi",
+            "Mukhāri",
+            2
+          ],
+          [
+            "Kamās",
+            "Behāg",
+            2
+          ],
+          [
+            "Śrīranjani",
+            "Kamās",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Behāg",
+            "Kamās",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Behāg",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Sencuruṭṭi",
+            1
+          ]
+        ]
+      },
+      "cnn": {
+        "correct": 40,
+        "accuracy": 0.7547169811320755,
+        "interval": [
+          0.66667,
+          0.88889
+        ],
+        "paired_delta": [
+          -0.10004,
+          0.0625
+        ],
+        "wins": 1,
+        "losses": 3,
+        "f1": 0.8025653358986693,
+        "ece": 0.3581930080713849,
+        "confusions": [
+          [
+            "Bhairavi",
+            "Mukhāri",
+            2
+          ],
+          [
+            "Kamās",
+            "Behāg",
+            2
+          ],
+          [
+            "Śrīranjani",
+            "Kamās",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Madhyamāvati",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Bilahari",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Behāg",
+            "Kamās",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Kamās",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Behāg",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Yadukula kāṁbōji",
+            1
+          ]
+        ]
+      },
+      "filtered": {
+        "correct": 41,
+        "accuracy": 0.7735849056603774,
+        "interval": [
+          0.69355,
+          0.90323
+        ],
+        "paired_delta": [
+          -0.03191,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 1,
+        "f1": 0.7738977072310406,
+        "ece": 0.10752108189722105,
+        "confusions": [
+          [
+            "Kamās",
+            "Behāg",
+            2
+          ],
+          [
+            "Śrīranjani",
+            "Kamās",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Kāmavardani",
+            1
+          ],
+          [
+            "Behāg",
+            "Kamās",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Behāg",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Sencuruṭṭi",
+            1
+          ]
+        ]
+      },
+      "fused": {
+        "correct": 42,
+        "accuracy": 0.7924528301886793,
+        "interval": [
+          0.70588,
+          0.90323
+        ],
+        "paired_delta": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0,
+        "f1": 0.798148148148148,
+        "ece": 0.06337899036137198,
+        "confusions": [
+          [
+            "Bhairavi",
+            "Mukhāri",
+            2
+          ],
+          [
+            "Kamās",
+            "Behāg",
+            2
+          ],
+          [
+            "Śrīranjani",
+            "Kamās",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Behāg",
+            "Kamās",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Behāg",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Sencuruṭṭi",
+            1
+          ]
+        ]
+      },
+      "given": {
+        "correct": 43,
+        "accuracy": 0.8113207547169812,
+        "interval": [
+          0.73077,
+          0.875
+        ],
+        "paired_delta": [
+          -0.07319,
+          0.07143
+        ],
+        "wins": 2,
+        "losses": 1,
+        "f1": 0.8497755331088664,
+        "ece": 0.047116750872608665,
+        "confusions": [
+          [
+            "Bhairavi",
+            "Mukhāri",
+            2
+          ],
+          [
+            "Kamās",
+            "Behāg",
+            2
+          ],
+          [
+            "Śrīranjani",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Suraṭi",
+            1
+          ],
+          [
+            "Behāg",
+            "Kamās",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Behāg",
+            1
+          ]
+        ]
+      },
+      "given_filtered": {
+        "correct": 43,
+        "accuracy": 0.8113207547169812,
+        "interval": [
+          0.73077,
+          0.875
+        ],
+        "paired_delta": [
+          -0.07319,
+          0.07143
+        ],
+        "wins": 2,
+        "losses": 1,
+        "f1": 0.8537437870771204,
+        "ece": 0.06956125592707516,
+        "confusions": [
+          [
+            "Bhairavi",
+            "Mukhāri",
+            2
+          ],
+          [
+            "Kamās",
+            "Behāg",
+            2
+          ],
+          [
+            "Śrīranjani",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Suraṭi",
+            1
+          ],
+          [
+            "Behāg",
+            "Kamās",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Behāg",
+            1
+          ]
+        ]
+      },
+      "initial": {
+        "correct": 39,
+        "accuracy": 0.7358490566037735,
+        "interval": [
+          0.55,
+          0.86111
+        ],
+        "paired_delta": [
+          -0.2381,
+          0.03333
+        ],
+        "wins": 2,
+        "losses": 5,
+        "f1": 0.7497755331088664,
+        "ece": 0.07011970947914377,
+        "confusions": [
+          [
+            "Bhairavi",
+            "Mukhāri",
+            2
+          ],
+          [
+            "Kamās",
+            "Behāg",
+            2
+          ],
+          [
+            "Śrīranjani",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Suraṭi",
+            1
+          ],
+          [
+            "Ānandabhairavi",
+            "Sencuruṭṭi",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Behāg",
+            "Kamās",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Madhyamāvati",
+            1
+          ],
+          [
+            "Behāg",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Behāg",
+            1
+          ]
+        ]
+      },
+      "longer": {
+        "correct": 42,
+        "accuracy": 0.7924528301886793,
+        "interval": [
+          0.71429,
+          0.92308
+        ],
+        "paired_delta": [
+          -0.03158,
+          0.07692
+        ],
+        "wins": 1,
+        "losses": 1,
+        "f1": 0.7827561327561328,
+        "ece": 0.07726807550270991,
+        "confusions": [
+          [
+            "Kamās",
+            "Behāg",
+            2
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Sencuruṭṭi",
+            2
+          ],
+          [
+            "Śrīranjani",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Behāg",
+            "Kamās",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Behāg",
+            1
+          ]
+        ]
+      },
+      "mix": {
+        "correct": 42,
+        "accuracy": 0.7924528301886793,
+        "interval": [
+          0.70588,
+          0.90323
+        ],
+        "paired_delta": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0,
+        "f1": 0.798148148148148,
+        "ece": 0.06784357766431974,
+        "confusions": [
+          [
+            "Bhairavi",
+            "Mukhāri",
+            2
+          ],
+          [
+            "Kamās",
+            "Behāg",
+            2
+          ],
+          [
+            "Śrīranjani",
+            "Kamās",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Behāg",
+            "Kamās",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Behāg",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Sencuruṭṭi",
+            1
+          ]
+        ]
+      },
+      "phrase": {
+        "correct": 43,
+        "accuracy": 0.8113207547169812,
+        "interval": [
+          0.72093,
+          0.96667
+        ],
+        "paired_delta": [
+          -0.03158,
+          0.15385
+        ],
+        "wins": 2,
+        "losses": 1,
+        "f1": 0.843514510181177,
+        "ece": 0.3149249880883112,
+        "confusions": [
+          [
+            "Kamās",
+            "Behāg",
+            2
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            2
+          ],
+          [
+            "Śrīranjani",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Madhyamāvati",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Behāg",
+            "Kamās",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Behāg",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Kāṁbhōji",
+            1
+          ]
+        ]
+      },
+      "poly": {
+        "correct": 39,
+        "accuracy": 0.7358490566037735,
+        "interval": [
+          0.65217,
+          0.86667
+        ],
+        "paired_delta": [
+          -0.1087,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 3,
+        "f1": 0.7092592592592593,
+        "ece": 0.15666185685527495,
+        "confusions": [
+          [
+            "Bhairavi",
+            "Mukhāri",
+            2
+          ],
+          [
+            "Kamās",
+            "Behāg",
+            2
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Sencuruṭṭi",
+            2
+          ],
+          [
+            "Śrīranjani",
+            "Kamās",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Behāg",
+            "Kamās",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Behāg",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Kalyāṇi",
+            1
+          ]
+        ]
+      },
+      "spectral": {
+        "correct": 26,
+        "accuracy": 0.49056603773584906,
+        "interval": [
+          0.36765,
+          0.75758
+        ],
+        "paired_delta": [
+          -0.40581,
+          -0.09375
+        ],
+        "wins": 0,
+        "losses": 16,
+        "f1": 0.4897707231040564,
+        "ece": 0.3050488288376468,
+        "confusions": [
+          [
+            "Kamās",
+            "Behāg",
+            2
+          ],
+          [
+            "Kamās",
+            "Suraṭi",
+            1
+          ],
+          [
+            "Śrīranjani",
+            "Suraṭi",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Suraṭi",
+            1
+          ],
+          [
+            "Sāma",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Gauḷa",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Kamās",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Ānandabhairavi",
+            "Śrī",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Mōhanaṁ",
+            1
+          ],
+          [
+            "Behāg",
+            "Kamās",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Dhanyāsi",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Dēvagāndhāri",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Kamās",
+            "Kāpi",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Behāg",
+            1
+          ],
+          [
+            "Behāg",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Kamās",
+            "Kalyāṇi",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Madhyamāvati",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Behāg",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Kāpi",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Behāg",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Bēgaḍa",
+            1
+          ]
+        ]
+      }
+    },
+    "support": {
+      "Behāg": 2,
+      "Bhairavi": 4,
+      "Bēgaḍa": 1,
+      "Gauḷa": 1,
+      "Harikāmbhōji": 1,
+      "Kalyāṇi": 2,
+      "Kamās": 6,
+      "Karaharapriya": 1,
+      "Kāmavardani": 1,
+      "Kānaḍa": 2,
+      "Kāpi": 2,
+      "Kāṁbhōji": 3,
+      "Kēdāragauḷa": 1,
+      "Mōhanaṁ": 1,
+      "Nāṭa": 1,
+      "Rītigauḷa": 3,
+      "Sahānā": 2,
+      "Sencuruṭṭi": 1,
+      "Sindhubhairavi": 2,
+      "Sāma": 1,
+      "Sāvēri": 3,
+      "Tōḍi": 4,
+      "Ānandabhairavi": 1,
+      "Śankarābharaṇaṁ": 2,
+      "Śrī": 1,
+      "Śrīranjani": 1,
+      "Ṣanmukhapriya": 3
+    },
+    "median_ms": [
+      555.76,
+      3428.82,
+      2401.39,
+      785.92,
+      59.79,
+      10.58,
+      13.18,
+      20.79
+    ],
+    "tonic_within_50": [
+      48,
+      49
+    ]
+  },
+  "cmd90": {
+    "n": 398,
+    "leads": 46,
+    "classes": 40,
+    "methods": {
+      "all": {
+        "correct": 371,
+        "accuracy": 0.9321608040201005,
+        "interval": [
+          0.9,
+          0.95775
+        ],
+        "paired_delta": [
+          -0.02214,
+          0.01488
+        ],
+        "wins": 5,
+        "losses": 6,
+        "f1": 0.9315960803397706,
+        "ece": 0.07113895534611767,
+        "confusions": [
+          [
+            "Harikāmbhōji",
+            "Kāṁbhōji",
+            3
+          ],
+          [
+            "Śrīranjani",
+            "Rītigauḷa",
+            2
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            2
+          ],
+          [
+            "Śrīranjani",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Hussēnī",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Kāpi",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Śrī",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Dēvagāndhāri",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Nāṭa",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Behāg",
+            1
+          ],
+          [
+            "Kāmavardani",
+            "Sāvēri",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Kamās",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Kēdāragauḷa",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Kāṁbhōji",
+            1
+          ]
+        ]
+      },
+      "base": {
+        "correct": 372,
+        "accuracy": 0.9346733668341709,
+        "interval": [
+          0.90584,
+          0.95955
+        ],
+        "paired_delta": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0,
+        "f1": 0.9346214529775574,
+        "ece": 0.07033183918101198,
+        "confusions": [
+          [
+            "Śrīranjani",
+            "Rītigauḷa",
+            2
+          ],
+          [
+            "Harikāmbhōji",
+            "Kāṁbhōji",
+            2
+          ],
+          [
+            "Madhyamāvati",
+            "Śrī",
+            2
+          ],
+          [
+            "Madhyamāvati",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Hussēnī",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Dēvagāndhāri",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Nāṭa",
+            "Varāḷi",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Behāg",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Kamās",
+            1
+          ],
+          [
+            "Pūrvīkaḷyāṇi",
+            "Kāmavardani",
+            1
+          ],
+          [
+            "Kamās",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Kamās",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Kēdāragauḷa",
+            1
+          ],
+          [
+            "Śrī",
+            "Madhyamāvati",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Kāṁbhōji",
+            1
+          ]
+        ]
+      },
+      "cnn": {
+        "correct": 366,
+        "accuracy": 0.9195979899497487,
+        "interval": [
+          0.8902,
+          0.94752
+        ],
+        "paired_delta": [
+          -0.03279,
+          0.0068
+        ],
+        "wins": 6,
+        "losses": 12,
+        "f1": 0.9196083420886557,
+        "ece": 0.4814306955503605,
+        "confusions": [
+          [
+            "Harikāmbhōji",
+            "Kāṁbhōji",
+            2
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Yadukula kāṁbōji",
+            2
+          ],
+          [
+            "Śrīranjani",
+            "Kāpi",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Mōhanaṁ",
+            1
+          ],
+          [
+            "Hussēnī",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Śrīranjani",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Śrī",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Kāpi",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Dēvagāndhāri",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Nāṭa",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Kamās",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Dēvagāndhāri",
+            1
+          ],
+          [
+            "Pūrvīkaḷyāṇi",
+            "Kāmavardani",
+            1
+          ],
+          [
+            "Hussēnī",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Kamās",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Kamās",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Dhanyāsi",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Kēdāragauḷa",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Bēgaḍa",
+            1
+          ]
+        ]
+      },
+      "fused": {
+        "correct": 369,
+        "accuracy": 0.9271356783919598,
+        "interval": [
+          0.89706,
+          0.95335
+        ],
+        "paired_delta": [
+          -0.02062,
+          0.00238
+        ],
+        "wins": 1,
+        "losses": 4,
+        "f1": 0.9269541140815033,
+        "ece": 0.07615723360401616,
+        "confusions": [
+          [
+            "Harikāmbhōji",
+            "Kāṁbhōji",
+            3
+          ],
+          [
+            "Śrīranjani",
+            "Rītigauḷa",
+            2
+          ],
+          [
+            "Madhyamāvati",
+            "Śrī",
+            2
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            2
+          ],
+          [
+            "Madhyamāvati",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Hussēnī",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Kāpi",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Dēvagāndhāri",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Nāṭa",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Behāg",
+            1
+          ],
+          [
+            "Kāmavardani",
+            "Sāvēri",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Kamās",
+            1
+          ],
+          [
+            "Pūrvīkaḷyāṇi",
+            "Kāmavardani",
+            1
+          ],
+          [
+            "Kamās",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Kamās",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Kēdāragauḷa",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Kāṁbhōji",
+            1
+          ]
+        ]
+      },
+      "longer": {
+        "correct": 378,
+        "accuracy": 0.949748743718593,
+        "interval": [
+          0.92151,
+          0.97279
+        ],
+        "paired_delta": [
+          -0.00245,
+          0.03374
+        ],
+        "wins": 9,
+        "losses": 3,
+        "f1": 0.9491538213995812,
+        "ece": 0.05942203199124213,
+        "confusions": [
+          [
+            "Harikāmbhōji",
+            "Kāṁbhōji",
+            3
+          ],
+          [
+            "Śrīranjani",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Śrīranjani",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Hussēnī",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Dēvagāndhāri",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Nāṭa",
+            "Varāḷi",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Kamās",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Kēdāragauḷa",
+            1
+          ],
+          [
+            "Śrī",
+            "Madhyamāvati",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Kāṁbhōji",
+            1
+          ]
+        ]
+      },
+      "mix": {
+        "correct": 377,
+        "accuracy": 0.9472361809045227,
+        "interval": [
+          0.92063,
+          0.96923
+        ],
+        "paired_delta": [
+          -0.00283,
+          0.02857
+        ],
+        "wins": 7,
+        "losses": 2,
+        "f1": 0.9468451841939188,
+        "ece": 0.0664436342228979,
+        "confusions": [
+          [
+            "Harikāmbhōji",
+            "Kāṁbhōji",
+            3
+          ],
+          [
+            "Śrīranjani",
+            "Rītigauḷa",
+            2
+          ],
+          [
+            "Madhyamāvati",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Hussēnī",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Dēvagāndhāri",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Nāṭa",
+            "Varāḷi",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Behāg",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Kamās",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Kēdāragauḷa",
+            1
+          ],
+          [
+            "Śrī",
+            "Madhyamāvati",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Kāṁbhōji",
+            1
+          ]
+        ]
+      },
+      "phrase": {
+        "correct": 375,
+        "accuracy": 0.9422110552763819,
+        "interval": [
+          0.91083,
+          0.96793
+        ],
+        "paired_delta": [
+          -0.0133,
+          0.02847
+        ],
+        "wins": 11,
+        "losses": 8,
+        "f1": 0.9423881817132926,
+        "ece": 0.396718463567013,
+        "confusions": [
+          [
+            "Harikāmbhōji",
+            "Kāṁbhōji",
+            3
+          ],
+          [
+            "Śrīranjani",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Śrīranjani",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Māyāmāḷavagauḷa",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Mōhanaṁ",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Dēvagāndhāri",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Nāṭa",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Kamās",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Behāg",
+            "Kalyāṇi",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Kēdāragauḷa",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Bēgaḍa",
+            1
+          ]
+        ]
+      },
+      "poly": {
+        "correct": 363,
+        "accuracy": 0.9120603015075377,
+        "interval": [
+          0.88102,
+          0.93855
+        ],
+        "paired_delta": [
+          -0.04138,
+          -0.00746
+        ],
+        "wins": 2,
+        "losses": 11,
+        "f1": 0.9106918990172119,
+        "ece": 0.30420158360500965,
+        "confusions": [
+          [
+            "Harikāmbhōji",
+            "Kāṁbhōji",
+            3
+          ],
+          [
+            "Śrī",
+            "Madhyamāvati",
+            2
+          ],
+          [
+            "Śrīranjani",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Śrīranjani",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Hussēnī",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Kāpi",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Śrīranjani",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Śrī",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Śrī",
+            "Kalyāṇi",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Dēvagāndhāri",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Nāṭa",
+            "Varāḷi",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Behāg",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Kāpi",
+            1
+          ],
+          [
+            "Kāmavardani",
+            "Sāvēri",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Kamās",
+            1
+          ],
+          [
+            "Kamās",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Sencuruṭṭi",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Kēdāragauḷa",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Yadukula kāṁbōji",
+            1
+          ]
+        ]
+      },
+      "spectral": {
+        "correct": 336,
+        "accuracy": 0.8442211055276382,
+        "interval": [
+          0.80769,
+          0.87941
+        ],
+        "paired_delta": [
+          -0.12857,
+          -0.0534
+        ],
+        "wins": 5,
+        "losses": 41,
+        "f1": 0.8333568159398519,
+        "ece": 0.45604076018323336,
+        "confusions": [
+          [
+            "Bhairavi",
+            "Mukhāri",
+            5
+          ],
+          [
+            "Madhyamāvati",
+            "Śrī",
+            3
+          ],
+          [
+            "Kalyāṇi",
+            "Behāg",
+            3
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Kēdāragauḷa",
+            2
+          ],
+          [
+            "Harikāmbhōji",
+            "Bēgaḍa",
+            2
+          ],
+          [
+            "Madhyamāvati",
+            "Ānandabhairavi",
+            2
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Nāṭakurinji",
+            2
+          ],
+          [
+            "Harikāmbhōji",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Śrīranjani",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Bilahari",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Śrīranjani",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Yadukula kāṁbōji",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Mukhāri",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Hussēnī",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Dēvagāndhāri",
+            1
+          ],
+          [
+            "Kāpi",
+            "Sindhubhairavi",
+            1
+          ],
+          [
+            "Sahānā",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Mōhanaṁ",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Sāvēri",
+            1
+          ],
+          [
+            "Māyāmāḷavagauḷa",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Hussēnī",
+            1
+          ],
+          [
+            "Śrī",
+            "Kalyāṇi",
+            1
+          ],
+          [
+            "Bilahari",
+            "Mōhanaṁ",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Dēvagāndhāri",
+            "Nāṭa",
+            1
+          ],
+          [
+            "Nāṭa",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Kāpi",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Kamās",
+            1
+          ],
+          [
+            "Kāmavardani",
+            "Sāvēri",
+            1
+          ],
+          [
+            "Madhyamāvati",
+            "Dēvagāndhāri",
+            1
+          ],
+          [
+            "Pūrvīkaḷyāṇi",
+            "Kāmavardani",
+            1
+          ],
+          [
+            "Śrī",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Kamās",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Yadukula kāṁbōji",
+            1
+          ],
+          [
+            "Bēgaḍa",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Sāma",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Dhanyāsi",
+            1
+          ],
+          [
+            "Sāvēri",
+            "Māyāmāḷavagauḷa",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Ṣanmukhapriya",
+            "Kēdāragauḷa",
+            1
+          ],
+          [
+            "Mōhanaṁ",
+            "Harikāmbhōji",
+            1
+          ],
+          [
+            "Sencuruṭṭi",
+            "Śankarābharaṇaṁ",
+            1
+          ],
+          [
+            "Tōḍi",
+            "Dhanyāsi",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Bēgaḍa",
+            1
+          ],
+          [
+            "Kāṁbhōji",
+            "Harikāmbhōji",
+            1
+          ]
+        ]
+      }
+    },
+    "support": {
+      "Aṭāna": 10,
+      "Behāg": 11,
+      "Bhairavi": 9,
+      "Bilahari": 10,
+      "Bēgaḍa": 10,
+      "Dhanyāsi": 9,
+      "Dēvagāndhāri": 10,
+      "Gauḷa": 11,
+      "Harikāmbhōji": 10,
+      "Hussēnī": 10,
+      "Kalyāṇi": 10,
+      "Kamās": 11,
+      "Karaharapriya": 10,
+      "Kāmavardani": 9,
+      "Kānaḍa": 10,
+      "Kāpi": 10,
+      "Kāṁbhōji": 10,
+      "Kēdāragauḷa": 10,
+      "Madhyamāvati": 10,
+      "Mukhāri": 10,
+      "Māyāmāḷavagauḷa": 10,
+      "Mōhanaṁ": 10,
+      "Nāṭa": 10,
+      "Nāṭakurinji": 10,
+      "Pūrvīkaḷyāṇi": 10,
+      "Rītigauḷa": 10,
+      "Sahānā": 10,
+      "Sencuruṭṭi": 10,
+      "Sindhubhairavi": 10,
+      "Suraṭi": 10,
+      "Sāma": 10,
+      "Sāvēri": 10,
+      "Tōḍi": 10,
+      "Varāḷi": 9,
+      "Yadukula kāṁbōji": 10,
+      "Ānandabhairavi": 11,
+      "Śankarābharaṇaṁ": 10,
+      "Śrī": 9,
+      "Śrīranjani": 10,
+      "Ṣanmukhapriya": 9
+    },
+    "median_ms": [
+      37.46,
+      4.56,
+      5.5,
+      3.95
+    ]
+  },
+  "paired90": {
+    "n": 25,
+    "leads": 8,
+    "classes": 20,
+    "methods": {
+      "all": {
+        "correct": 22,
+        "accuracy": 0.88,
+        "interval": [
+          0.66667,
+          0.98077
+        ],
+        "paired_delta": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0,
+        "f1": 0.85,
+        "ece": 0.11152446963896688,
+        "confusions": [
+          [
+            "Śrīranjani",
+            "Kāṁbhōji",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Tōḍi",
+            1
+          ]
+        ]
+      },
+      "base": {
+        "correct": 22,
+        "accuracy": 0.88,
+        "interval": [
+          0.66667,
+          0.98077
+        ],
+        "paired_delta": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0,
+        "f1": 0.8666666666666666,
+        "ece": 0.06248811528740734,
+        "confusions": [
+          [
+            "Śrīranjani",
+            "Kamās",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Tōḍi",
+            1
+          ]
+        ]
+      },
+      "cnn": {
+        "correct": 22,
+        "accuracy": 0.88,
+        "interval": [
+          0.66667,
+          0.98077
+        ],
+        "paired_delta": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0,
+        "f1": 0.8833333333333332,
+        "ece": 0.4927590305951549,
+        "confusions": [
+          [
+            "Śrīranjani",
+            "Kamās",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Madhyamāvati",
+            1
+          ]
+        ]
+      },
+      "filtered": {
+        "correct": 22,
+        "accuracy": 0.88,
+        "interval": [
+          0.66667,
+          0.98077
+        ],
+        "paired_delta": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0,
+        "f1": 0.8833333333333332,
+        "ece": 0.11048707519823607,
+        "confusions": [
+          [
+            "Śrīranjani",
+            "Kamās",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Nāṭakurinji",
+            1
+          ]
+        ]
+      },
+      "fused": {
+        "correct": 22,
+        "accuracy": 0.88,
+        "interval": [
+          0.66667,
+          0.98077
+        ],
+        "paired_delta": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0,
+        "f1": 0.8666666666666666,
+        "ece": 0.09409089089085905,
+        "confusions": [
+          [
+            "Śrīranjani",
+            "Kamās",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Tōḍi",
+            1
+          ]
+        ]
+      },
+      "given": {
+        "correct": 21,
+        "accuracy": 0.84,
+        "interval": [
+          0.61111,
+          0.95657
+        ],
+        "paired_delta": [
+          -0.16667,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 1,
+        "f1": 0.8566666666666667,
+        "ece": 0.044869231596005685,
+        "confusions": [
+          [
+            "Śrīranjani",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Suraṭi",
+            1
+          ]
+        ]
+      },
+      "given_filtered": {
+        "correct": 21,
+        "accuracy": 0.84,
+        "interval": [
+          0.61111,
+          0.95657
+        ],
+        "paired_delta": [
+          -0.16667,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 1,
+        "f1": 0.8733333333333334,
+        "ece": 0.02855599863448945,
+        "confusions": [
+          [
+            "Śrīranjani",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Nāṭakurinji",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Suraṭi",
+            1
+          ]
+        ]
+      },
+      "initial": {
+        "correct": 19,
+        "accuracy": 0.76,
+        "interval": [
+          0.46667,
+          0.88095
+        ],
+        "paired_delta": [
+          -0.30769,
+          -0.03125
+        ],
+        "wins": 0,
+        "losses": 3,
+        "f1": 0.7916666666666666,
+        "ece": 0.07160726410190155,
+        "confusions": [
+          [
+            "Śrīranjani",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Suraṭi",
+            1
+          ],
+          [
+            "Ānandabhairavi",
+            "Sencuruṭṭi",
+            1
+          ],
+          [
+            "Rītigauḷa",
+            "Madhyamāvati",
+            1
+          ]
+        ]
+      },
+      "longer": {
+        "correct": 22,
+        "accuracy": 0.88,
+        "interval": [
+          0.72222,
+          0.96552
+        ],
+        "paired_delta": [
+          -0.07143,
+          0.15789
+        ],
+        "wins": 1,
+        "losses": 1,
+        "f1": 0.8333333333333333,
+        "ece": 0.07537204704119332,
+        "confusions": [
+          [
+            "Śrīranjani",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Sencuruṭṭi",
+            1
+          ]
+        ]
+      },
+      "mix": {
+        "correct": 22,
+        "accuracy": 0.88,
+        "interval": [
+          0.66667,
+          0.98077
+        ],
+        "paired_delta": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0,
+        "f1": 0.8666666666666666,
+        "ece": 0.09081081459890086,
+        "confusions": [
+          [
+            "Śrīranjani",
+            "Kamās",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Tōḍi",
+            1
+          ]
+        ]
+      },
+      "phrase": {
+        "correct": 22,
+        "accuracy": 0.88,
+        "interval": [
+          0.72222,
+          0.96552
+        ],
+        "paired_delta": [
+          -0.07143,
+          0.15789
+        ],
+        "wins": 1,
+        "losses": 1,
+        "f1": 0.8833333333333332,
+        "ece": 0.4084173488815487,
+        "confusions": [
+          [
+            "Śrīranjani",
+            "Aṭāna",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Madhyamāvati",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            1
+          ]
+        ]
+      },
+      "poly": {
+        "correct": 20,
+        "accuracy": 0.8,
+        "interval": [
+          0.66667,
+          0.91667
+        ],
+        "paired_delta": [
+          -0.14545,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 2,
+        "f1": 0.7566666666666666,
+        "ece": 0.2203965342999814,
+        "confusions": [
+          [
+            "Śrīranjani",
+            "Kamās",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Tōḍi",
+            1
+          ],
+          [
+            "Śankarābharaṇaṁ",
+            "Sencuruṭṭi",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Kalyāṇi",
+            1
+          ]
+        ]
+      },
+      "published": {
+        "correct": 23,
+        "accuracy": 0.92,
+        "interval": [
+          0.76471,
+          1.0
+        ],
+        "paired_delta": [
+          0.0,
+          0.2
+        ],
+        "wins": 1,
+        "losses": 0,
+        "f1": 0.9261904761904762,
+        "ece": 0.0785868009974439,
+        "confusions": [
+          [
+            "Śrīranjani",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Mukhāri",
+            1
+          ]
+        ]
+      },
+      "spectral": {
+        "correct": 15,
+        "accuracy": 0.6,
+        "interval": [
+          0.46154,
+          0.8
+        ],
+        "paired_delta": [
+          -0.40541,
+          -0.05
+        ],
+        "wins": 0,
+        "losses": 7,
+        "f1": 0.5761904761904761,
+        "ece": 0.3984000670707982,
+        "confusions": [
+          [
+            "Śrīranjani",
+            "Suraṭi",
+            1
+          ],
+          [
+            "Bhairavi",
+            "Suraṭi",
+            1
+          ],
+          [
+            "Sāma",
+            "Ānandabhairavi",
+            1
+          ],
+          [
+            "Karaharapriya",
+            "Gauḷa",
+            1
+          ],
+          [
+            "Ānandabhairavi",
+            "Śrī",
+            1
+          ],
+          [
+            "Kalyāṇi",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Kāpi",
+            "Karaharapriya",
+            1
+          ],
+          [
+            "Sindhubhairavi",
+            "Behāg",
+            1
+          ],
+          [
+            "Kānaḍa",
+            "Rītigauḷa",
+            1
+          ],
+          [
+            "Harikāmbhōji",
+            "Bēgaḍa",
+            1
+          ]
+        ]
+      }
+    },
+    "support": {
+      "Bhairavi": 2,
+      "Gauḷa": 1,
+      "Harikāmbhōji": 1,
+      "Kalyāṇi": 2,
+      "Karaharapriya": 1,
+      "Kānaḍa": 1,
+      "Kāpi": 1,
+      "Kāṁbhōji": 1,
+      "Kēdāragauḷa": 1,
+      "Mōhanaṁ": 1,
+      "Nāṭa": 1,
+      "Rītigauḷa": 3,
+      "Sindhubhairavi": 2,
+      "Sāma": 1,
+      "Sāvēri": 1,
+      "Tōḍi": 1,
+      "Ānandabhairavi": 1,
+      "Śankarābharaṇaṁ": 1,
+      "Śrīranjani": 1,
+      "Ṣanmukhapriya": 1
+    },
+    "median_ms": [
+      555.76,
+      3511.4,
+      2351.48,
+      774.58,
+      59.69,
+      10.63,
+      13.19,
+      20.79
+    ],
+    "tonic_within_50": [
+      21,
+      23
+    ]
+  }
+}
