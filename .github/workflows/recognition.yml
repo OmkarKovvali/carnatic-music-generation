@@ -1,0 +1,82 @@
+name: Audio benchmark
+on:
+  workflow_dispatch:
+    inputs:
+      suite:
+        description: Select one frozen benchmark
+        type: choice
+        required: true
+        options: [concert, regression, varnam, blind]
+
+permissions:
+  contents: read
+
+jobs:
+  evaluate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 80
+    env:
+      PYTHONPATH: src
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+      RAGA_WORKERS: 3
+      SUITE: ${{ inputs.suite }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 58f2e098879b15c02e71b40f50ca80dda83d8868
+          path: frozen
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install audio dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libchromaprint-tools
+          python -m pip install -r classifier/requirements.txt
+      - name: Verify splits, checkpoints and scoring
+        run: |
+          python -m unittest discover -s tests -v
+          for name in listener data features drone quadratic project search windows model quiz; do
+            cmp "src/ragalab/$name.py" "frozen/src/ragalab/$name.py"
+          done
+          for name in requirements.txt listener.npz cmd.csv blind.csv; do
+            cmp "classifier/$name" "frozen/classifier/$name"
+          done
+      - name: Score the selected corpus
+        run: |
+          mkdir report
+          case "$SUITE" in
+            concert)
+              python -m ragalab.concert fetch
+              python -m ragalab.concert evaluate
+              python -m ragalab.verify
+              cp classifier/av-{predictions,results}.json report/
+              ;;
+            regression)
+              python -m ragalab.replay
+              cp classifier/saraga-replay.json report/
+              ;;
+            varnam)
+              python -m ragalab.varnam
+              cp classifier/varnam-results.json report/
+              ;;
+            blind)
+              python -m ragalab.recount before
+              python -m ragalab.blind
+              python -m ragalab.recount after
+              cp classifier/blind-{predictions,results}.json classifier/blind-coverage.csv report/
+              ;;
+            *) exit 2 ;;
+          esac
+      - uses: actions/upload-artifact@v4
+        with:
+          name: report
+          path: report/*.json
+          if-no-files-found: error
+          retention-days: 1
+
