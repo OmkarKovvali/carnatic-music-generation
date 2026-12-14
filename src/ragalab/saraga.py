@@ -9,7 +9,7 @@ from .data import CACHE, records
 URL = "https://zenodo.org/records/4301737/files/saraga1.5_carnatic.zip"
 
 
-def remote_prefix(row):
+def remote_prefix(row, url=URL):
     start = int(row["offset"])
     size = int(row["span"])
     packet = subprocess.check_output(
@@ -24,7 +24,7 @@ def remote_prefix(row):
             str(size),
             "-r",
             f"{start}-{start + size - 1}",
-            URL,
+            url,
         ]
     )
     if len(packet) != size or packet[:4] != b"PK\x03\x04":
