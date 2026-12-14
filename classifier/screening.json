@@ -1,0 +1,10 @@
+{
+  "candidates": 302,
+  "admitted": 297,
+  "excluded": {
+    "short": 5,
+    "matched_audio": 0,
+    "over_quota": 0
+  },
+  "matches": []
+}
