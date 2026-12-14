@@ -16,3 +16,4 @@ study/
 *.mid
 *.wav
 !renders/begada-*.wav
+.raga/

@@ -1,0 +1,86 @@
+{
+  "train_recordings": 323,
+  "fit_examples": 644,
+  "validation": {
+    "pitch": {
+      "full": {
+        "n": 75,
+        "classes": 40,
+        "top1": 46,
+        "top3": 63,
+        "macro_recall": 0.6458
+      },
+      "excerpt": {
+        "n": 75,
+        "classes": 40,
+        "top1": 25,
+        "top3": 44,
+        "macro_recall": 0.3833
+      }
+    },
+    "dwell": {
+      "full": {
+        "n": 75,
+        "classes": 40,
+        "top1": 50,
+        "top3": 63,
+        "macro_recall": 0.6917
+      },
+      "excerpt": {
+        "n": 75,
+        "classes": 40,
+        "top1": 31,
+        "top3": 51,
+        "macro_recall": 0.4583
+      }
+    },
+    "motion": {
+      "full": {
+        "n": 75,
+        "classes": 40,
+        "top1": 61,
+        "top3": 68,
+        "macro_recall": 0.8167
+      },
+      "excerpt": {
+        "n": 75,
+        "classes": 40,
+        "top1": 40,
+        "top3": 54,
+        "macro_recall": 0.5542
+      }
+    },
+    "phrases": {
+      "full": {
+        "n": 75,
+        "classes": 40,
+        "top1": 73,
+        "top3": 73,
+        "macro_recall": 0.975
+      },
+      "excerpt": {
+        "n": 75,
+        "classes": 40,
+        "top1": 63,
+        "top3": 69,
+        "macro_recall": 0.8583
+      }
+    },
+    "context": {
+      "full": {
+        "n": 75,
+        "classes": 40,
+        "top1": 73,
+        "top3": 73,
+        "macro_recall": 0.975
+      },
+      "excerpt": {
+        "n": 75,
+        "classes": 40,
+        "top1": 63,
+        "top3": 68,
+        "macro_recall": 0.8583
+      }
+    }
+  }
+}
