@@ -92,7 +92,7 @@ def probe(row):
     return signature(path, 90)
 
 
-def main():
+def main(strict=True):
     rows = records("blind")
     with ThreadPoolExecutor(2) as pool:
         probes = list(pool.map(probe, rows))
@@ -124,9 +124,11 @@ def main():
             )
         print(name, report["groups"][name], flush=True)
     (CONFIG / "crosscheck.json").write_text(json.dumps(report, indent=2) + "\n")
-    if report["flags"]:
+    if strict and report["flags"]:
         raise ValueError("Possible overlaps require review")
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+
+    main("--report-only" not in sys.argv)

@@ -2,6 +2,12 @@
 
 **[Raga classifier and listening benchmark](classifier/README.md)** · [Agent protocol](classifier/PROTOCOL.md) · [Manodharma guide](classifier/MANODHARMA.md) · [40 raga cards](classifier/CARDS.md)
 
+## Raga recognition from audio
+
+The frozen [40-raga listener](classifier/STUDY.md) identified **383 of 493 archival recordings (77.7%)** from the first 90 seconds without supplied pitch or tonic. The answer was among its top three on 436. The [partial benchmark](classifier/combined/RESULTS.md) includes 53 credited leads and all 40 ragas. Only two reached 25 examples. The [protocol](classifier/BLIND.md) explains selection, duplicate checks and the missing 507 recordings. The earlier 92.3% figure measures development performance with published pitch and tonic.
+
+The [controlled experiments](classifier/CONTROLLED.md) compare tonic estimation, melody tracking, spectral evidence and longer phrase context. They include an experimental command for [ranking user-defined labels](classifier/CONTROLLED.md#use-the-experimental-encoder) from a few examples per label.
+
 ## Bēgaḍā · three violin ālāpanas
 
 Each performance lasts 30 seconds. A single synthesized violin plays over a quiet four-string drone, without percussion or a fixed beat. Sa is E4 (329.63 Hz).

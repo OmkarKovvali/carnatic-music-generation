@@ -6,7 +6,7 @@ on:
         description: Select one frozen benchmark
         type: choice
         required: true
-        options: [concert, regression, varnam, blind]
+        options: [concert, regression, varnam, blind, overlap, recount]
 
 permissions:
   contents: read
@@ -14,7 +14,7 @@ permissions:
 jobs:
   evaluate:
     runs-on: ubuntu-24.04
-    timeout-minutes: 80
+    timeout-minutes: 110
     env:
       PYTHONPATH: src
       OPENBLAS_NUM_THREADS: 1
@@ -27,7 +27,7 @@ jobs:
           persist-credentials: false
       - uses: actions/checkout@v4
         with:
-          ref: 58f2e098879b15c02e71b40f50ca80dda83d8868
+          ref: d7a9c635ab3fe84bf97e6db30df0ee6f286a5573
           path: frozen
           persist-credentials: false
       - uses: actions/setup-python@v5
@@ -41,10 +41,10 @@ jobs:
       - name: Verify splits, checkpoints and scoring
         run: |
           python -m unittest discover -s tests -v
-          for name in listener data features drone quadratic project search windows model quiz; do
+          for name in listener data features drone quadratic project search windows model quiz blind screen recount; do
             cmp "src/ragalab/$name.py" "frozen/src/ragalab/$name.py"
           done
-          for name in requirements.txt listener.npz cmd.csv blind.csv; do
+          for name in requirements.txt listener.npz cmd.csv blind.csv additional/blind.csv combined/blind.csv; do
             cmp "classifier/$name" "frozen/classifier/$name"
           done
       - name: Score the selected corpus
@@ -66,12 +66,16 @@ jobs:
               cp classifier/varnam-results.json report/
               ;;
             blind)
-              python -m ragalab.recount before
-              python -m ragalab.blind
-              python -m ragalab.recount after
-              python -m ragalab.report
-              cp classifier/RESULTS.md report/
-              cp classifier/blind-{predictions,results}.json classifier/blind-coverage.csv report/
+              python -m ragalab.intakes replay
+              cp .raga/replay/blind-* report/
+              ;;
+            overlap)
+              python -m ragalab.intakes overlap
+              cp .raga/replay/{crosscheck,overlap-review}.json report/
+              ;;
+            recount)
+              python -m ragalab.intakes verify
+              cp classifier/combined/blind-{coverage,ranks}.csv report/
               ;;
             *) exit 2 ;;
           esac

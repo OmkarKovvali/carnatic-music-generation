@@ -1,6 +1,6 @@
 # Carnatic raga recognition and listening benchmark
 
-See the [second study](STUDY.md) for the new trained listener, experiments and cloud evaluation protocol.
+Start with the [current listener](STUDY.md), [493-recording results](combined/RESULTS.md), [duplicate audit and exclusions](BLIND.md) and [controlled experiments](CONTROLLED.md). Use `python -m ragalab.classify recording.wav --seconds 90` for the frozen 40-way listener. The experimental [few-shot tool](CONTROLLED.md#use-the-experimental-encoder) accepts a separate example library. The original baseline and listening study follow.
 
 This repository includes a [trained model](raga40.npz), a [listening guide](MANODHARMA.md), [40 training-set profiles](CARDS.md), and a blind audio quiz generator. It ranks three of 40 Carnatic ragas from a recording. The best input is a sustained passage in one raga. It always chooses from the list, even for unrelated audio or a rāgamālika. A ranking is not a probability or an authenticity judgment.
 

@@ -1,5 +1,7 @@
 # Concert recognition study
 
+The same frozen listener subsequently scored **383/493 (77.7%)** on [archival audio from 53 other leads](combined/RESULTS.md). Neither sample estimates a balanced 1,000-recording test. See the [development ablations](CONTROLLED.md) for later model comparisons.
+
 The [plan](PLAN.md) defines the holdout and thresholds. The trained [listener](listener.npz) uses a temporal convolutional network and quadratic classifier. It ranks the same 40 labels as the [first study](README.md). The checkpoint contains classifier weights, with no audio or per-track pitch input needed at inference. The generator remains separate.
 
 ## Development record

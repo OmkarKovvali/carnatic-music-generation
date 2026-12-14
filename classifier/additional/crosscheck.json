@@ -1,0 +1,34 @@
+{
+  "roster_sha256": "c0b57ac825e46d858eb56fbfd657832e8db6eb27c69c7a51cd3091cc231642a3",
+  "recordings": 182,
+  "history_limit_seconds": 180,
+  "minimum_words": 200,
+  "threshold": 0.74,
+  "groups": {
+    "av": {
+      "files": 107,
+      "pairs": 19474,
+      "shortest_words": 455,
+      "max_agreement": 0.6273
+    },
+    "reference": {
+      "files": 4,
+      "pairs": 728,
+      "shortest_words": 759,
+      "max_agreement": 0.614286
+    },
+    "saraga": {
+      "files": 90,
+      "pairs": 16380,
+      "shortest_words": 225,
+      "max_agreement": 0.66151
+    },
+    "varnam": {
+      "files": 28,
+      "pairs": 5096,
+      "shortest_words": 1432,
+      "max_agreement": 0.627185
+    }
+  },
+  "flags": []
+}

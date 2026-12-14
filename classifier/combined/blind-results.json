@@ -1,0 +1,333 @@
+{
+  "target": 1000,
+  "n": 493,
+  "gap": 507,
+  "classes": 40,
+  "artists": 53,
+  "top1": 383,
+  "top3": 436,
+  "accuracy": 0.7768762677484787,
+  "artist_interval": [
+    0.7168831168831169,
+    0.8234203810715645
+  ],
+  "macro_recall": 0.7653468921644231,
+  "failures": 0,
+  "calibration": [
+    {
+      "lower": 0.0,
+      "n": 23,
+      "correct": 4,
+      "mean": 0.15802393275942928
+    },
+    {
+      "lower": 0.2,
+      "n": 69,
+      "correct": 29,
+      "mean": 0.29967590628623747
+    },
+    {
+      "lower": 0.4,
+      "n": 60,
+      "correct": 42,
+      "mean": 0.5081482874729671
+    },
+    {
+      "lower": 0.6,
+      "n": 85,
+      "correct": 66,
+      "mean": 0.7055601598841192
+    },
+    {
+      "lower": 0.8,
+      "n": 256,
+      "correct": 242,
+      "mean": 0.9388396844021857
+    }
+  ],
+  "ece5": 0.0565585029762577,
+  "per_raga": {
+    "Aṭāna": {
+      "n": 14,
+      "gap": 11,
+      "first": 12,
+      "top3": 12,
+      "artists": 10
+    },
+    "Behāg": {
+      "n": 10,
+      "gap": 15,
+      "first": 9,
+      "top3": 10,
+      "artists": 8
+    },
+    "Bhairavi": {
+      "n": 15,
+      "gap": 10,
+      "first": 10,
+      "top3": 12,
+      "artists": 11
+    },
+    "Bilahari": {
+      "n": 10,
+      "gap": 15,
+      "first": 7,
+      "top3": 8,
+      "artists": 8
+    },
+    "Bēgaḍa": {
+      "n": 10,
+      "gap": 15,
+      "first": 10,
+      "top3": 10,
+      "artists": 6
+    },
+    "Dhanyāsi": {
+      "n": 8,
+      "gap": 17,
+      "first": 6,
+      "top3": 6,
+      "artists": 8
+    },
+    "Dēvagāndhāri": {
+      "n": 7,
+      "gap": 18,
+      "first": 7,
+      "top3": 7,
+      "artists": 7
+    },
+    "Gauḷa": {
+      "n": 6,
+      "gap": 19,
+      "first": 4,
+      "top3": 4,
+      "artists": 6
+    },
+    "Harikāmbhōji": {
+      "n": 10,
+      "gap": 15,
+      "first": 6,
+      "top3": 9,
+      "artists": 8
+    },
+    "Hussēnī": {
+      "n": 3,
+      "gap": 22,
+      "first": 2,
+      "top3": 2,
+      "artists": 3
+    },
+    "Kalyāṇi": {
+      "n": 25,
+      "gap": 0,
+      "first": 22,
+      "top3": 23,
+      "artists": 14
+    },
+    "Kamās": {
+      "n": 15,
+      "gap": 10,
+      "first": 12,
+      "top3": 15,
+      "artists": 12
+    },
+    "Karaharapriya": {
+      "n": 16,
+      "gap": 9,
+      "first": 11,
+      "top3": 14,
+      "artists": 12
+    },
+    "Kāmavardani": {
+      "n": 14,
+      "gap": 11,
+      "first": 14,
+      "top3": 14,
+      "artists": 12
+    },
+    "Kānaḍa": {
+      "n": 13,
+      "gap": 12,
+      "first": 12,
+      "top3": 12,
+      "artists": 13
+    },
+    "Kāpi": {
+      "n": 8,
+      "gap": 17,
+      "first": 6,
+      "top3": 7,
+      "artists": 7
+    },
+    "Kāṁbhōji": {
+      "n": 24,
+      "gap": 1,
+      "first": 15,
+      "top3": 22,
+      "artists": 17
+    },
+    "Kēdāragauḷa": {
+      "n": 6,
+      "gap": 19,
+      "first": 5,
+      "top3": 5,
+      "artists": 5
+    },
+    "Madhyamāvati": {
+      "n": 15,
+      "gap": 10,
+      "first": 9,
+      "top3": 13,
+      "artists": 11
+    },
+    "Mukhāri": {
+      "n": 10,
+      "gap": 15,
+      "first": 8,
+      "top3": 10,
+      "artists": 10
+    },
+    "Māyāmāḷavagauḷa": {
+      "n": 12,
+      "gap": 13,
+      "first": 11,
+      "top3": 11,
+      "artists": 9
+    },
+    "Mōhanaṁ": {
+      "n": 19,
+      "gap": 6,
+      "first": 17,
+      "top3": 18,
+      "artists": 13
+    },
+    "Nāṭa": {
+      "n": 19,
+      "gap": 6,
+      "first": 14,
+      "top3": 17,
+      "artists": 13
+    },
+    "Nāṭakurinji": {
+      "n": 6,
+      "gap": 19,
+      "first": 5,
+      "top3": 6,
+      "artists": 6
+    },
+    "Pūrvīkaḷyāṇi": {
+      "n": 14,
+      "gap": 11,
+      "first": 13,
+      "top3": 13,
+      "artists": 11
+    },
+    "Rītigauḷa": {
+      "n": 13,
+      "gap": 12,
+      "first": 8,
+      "top3": 11,
+      "artists": 11
+    },
+    "Sahānā": {
+      "n": 15,
+      "gap": 10,
+      "first": 12,
+      "top3": 13,
+      "artists": 13
+    },
+    "Sencuruṭṭi": {
+      "n": 5,
+      "gap": 20,
+      "first": 2,
+      "top3": 2,
+      "artists": 5
+    },
+    "Sindhubhairavi": {
+      "n": 17,
+      "gap": 8,
+      "first": 16,
+      "top3": 16,
+      "artists": 12
+    },
+    "Suraṭi": {
+      "n": 15,
+      "gap": 10,
+      "first": 11,
+      "top3": 12,
+      "artists": 10
+    },
+    "Sāma": {
+      "n": 9,
+      "gap": 16,
+      "first": 8,
+      "top3": 8,
+      "artists": 7
+    },
+    "Sāvēri": {
+      "n": 12,
+      "gap": 13,
+      "first": 11,
+      "top3": 11,
+      "artists": 9
+    },
+    "Tōḍi": {
+      "n": 25,
+      "gap": 0,
+      "first": 17,
+      "top3": 23,
+      "artists": 13
+    },
+    "Varāḷi": {
+      "n": 6,
+      "gap": 19,
+      "first": 5,
+      "top3": 5,
+      "artists": 5
+    },
+    "Yadukula kāṁbōji": {
+      "n": 6,
+      "gap": 19,
+      "first": 4,
+      "top3": 6,
+      "artists": 4
+    },
+    "Ānandabhairavi": {
+      "n": 18,
+      "gap": 7,
+      "first": 15,
+      "top3": 15,
+      "artists": 11
+    },
+    "Śankarābharaṇaṁ": {
+      "n": 20,
+      "gap": 5,
+      "first": 16,
+      "top3": 17,
+      "artists": 15
+    },
+    "Śrī": {
+      "n": 9,
+      "gap": 16,
+      "first": 2,
+      "top3": 5,
+      "artists": 8
+    },
+    "Śrīranjani": {
+      "n": 5,
+      "gap": 20,
+      "first": 3,
+      "top3": 4,
+      "artists": 4
+    },
+    "Ṣanmukhapriya": {
+      "n": 9,
+      "gap": 16,
+      "first": 6,
+      "top3": 8,
+      "artists": 9
+    }
+  },
+  "manifest_sha256": "235f0cf6c0e6119f81ee5dfdcafa74eccabd2622b4880ed483b213388d87821c",
+  "model_sha256": "874baaa8aaa63280060994cc4f428c53d907adeec57766d8cae122c6b0094ff7"
+}

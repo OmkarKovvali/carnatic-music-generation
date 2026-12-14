@@ -33,3 +33,29 @@ While the first 311 recordings were running, before inspecting their scores, we 
 Lock the additional eligible list separately before its inference. Retain the original 311 and exclude any new match with them. Apply the 25-recording limit across both groups together. The candidate counts already satisfy it even before duration and fingerprint checks. Publish both groups and their union, counted once each, including failures. Use the same seed and whole-lead resampling on the combined roster. Run a supplemental fingerprint audit against publicly accessible earlier audio and flag any suspected overlap without silently changing the roster. This check was added during the run. It does not set the model, listening policy, confidence bins, ranking or admissions threshold.
 
 A final query by composer, tag and archive creator returned 595 items. It led to [82 nominations](series.csv) from 20 further leads, including musicians credited on recordings in the Lakshman Ragde collection. We treated these together with the preceding 101 as the second intake. In particular, we did not take both releases of the Geetha Rajashekar program. We omitted an unidentified work, uncertain labels and duplicate attributions. All 183 nominations were made before seeing any first-intake scores. No intake was selected by performance or model confidence. This closes nominations for this evaluation. The initial and additional sets will have separate results plus a combined report.
+
+## Overlap audit
+
+The [first roster](https://github.com/OmkarKovvali/carnatic-music-generation/tree/58f2e09/classifier) and the [extended roster](https://github.com/OmkarKovvali/carnatic-music-generation/tree/d7a9c63/classifier) were each pinned before their own inference. The second pool had 183 nominees, with one too short ([first search](additional/followup-screening.json) and [second search](additional/series-screening.json)). There were 501 nominations across all searches. Eight short tracks left 493 eligible recordings with 53 credited leads. No more than one item per archive and raga was admitted. Kalyāṇi and Tōḍi each reached 25. The smallest group, Hussēnī, has three. All [gaps](combined/blind-coverage.csv) total 507.
+
+Each worker checked its own source hashes and duplicates before prediction. The pooled preflight and supplemental cross-corpus audit ran concurrently with scoring. The pooled check passed for all 493 files, including 121,278 pairs within the new roster. The history audit compares each 90-second input against up to 180 seconds of each of 90 Saraga, 107 Saraga Audiovisual, 28 varnam and four synthesis reference files. This covers 112,897 cross-corpus pairs. It tests all fingerprint shifts retaining at least 200 words, with a 74% agreement threshold. The prior files are from [the published studies](SOURCES.md) and [synthesis reference list](../audit/sources.json). Exact track-level findings are in the [first audit](crosscheck.json) and [additional audit](additional/crosscheck.json). This check uses no labels or predicted melodies.
+
+The first audit flagged one pair at 75.28% agreement. The credits identify [T M Thyagarajan singing Annapoorne](https://archive.org/details/526-tmt-msg) and Chandana Bala singing Swara Raga Sudha. The [secondary check](overlap-review.json) found a maximum absolute normalized waveform correlation of 0.0112 at 4 kHz and 0.0557 for changes in five frequency bands. Both checked all shifts with at least 24 seconds in common. The two-second shifted-copy control reached 1.000. Those checks and the independent credits argue against a reused excerpt. The frozen report retains the track. It was a miss. Excluding it alone would yield 383/492 (77.85%) instead of 383/493 (77.69%).
+
+The absence of a match does not rule out speed changes, disjoint parts of the same performance, metadata errors, or inaccessible audio. Of 480 CMD recording IDs, 37 have Saraga proxy audio. For the rest we relied on performer and recording provenance. This is a partial benchmark of screened items. The different era, repertoire and instruments make comparisons with other sets descriptive. The result does not establish accuracy on an ālāpana-only task. All ten Bēgaḍa items from six leads were recognized, and one Kāṁbhōji item was called Bēgaḍa.
+
+## Verification and reuse
+
+The original inference revision and [admission protocol](https://github.com/OmkarKovvali/carnatic-music-generation/blob/f20acd6/classifier/BLIND.md) predate the scoring. We checked that the listener code, weights, class order and pinned Python packages had not changed. Both CPU workers used Python 3.12, FFmpeg and Chromaprint. The combined score concatenates the original predictions in roster order. No example was rescored to improve a result. We independently tallied the ranked answers and checked all three summaries against the prediction vectors, including failure handling and whole-lead intervals.
+
+Use the cloud setup from [STUDY.md](STUDY.md) and install libchromaprint-tools for the audio checks. Replays write to .raga/replay. The first command only needs the Git artifacts.
+
+```sh
+python -m ragalab.intakes verify
+python -m ragalab.intakes replay
+python -m ragalab.intakes overlap
+```
+
+The [exclusion manifest](EXCLUSIONS.md) is for the independent collection owner. The [prospective protocol](NEXT.md) keeps any future blind set separate. No comparison against that pool has been performed here.
+
+Across both intakes the history screen flagged only the pair described above. The [second review](additional/overlap-review.json) had no flags. The combined roster and counts were checked against both sets of audit hashes.
