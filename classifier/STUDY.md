@@ -52,3 +52,9 @@ python -m ragalab.tune
 ```
 
 The export goes to .raga/listener.npz. The CLI reads the committed checkpoint under classifier/. Replacing it creates a new model version. A scored test is a regression suite for subsequent versions. It cannot confirm further changes as an untouched holdout.
+
+## Cloud checks of the exported checkpoint
+
+- [Same-recording replay](saraga-replay.json) and [hosted run](https://github.com/OmkarKovvali/carnatic-music-generation/actions/runs/49197638218). On the old 37 Saraga test recordings, the 30-second result rose from 24 to 26 correct, and within-three from 29 to 33. Macro recall fell from 65.3% to 61.1%. At 90 seconds, first choice rose from 31 to 34 (91.9%), within-three from 33 to 35 and macro recall from 87.5% to 89.6%. This test had been scored previously. Five alternative tracking or pooling settings and removal of the tonic penalty were compared on validation exclusively.
+- [Solo singing](varnam-results.json) and [hosted run](https://github.com/OmkarKovvali/carnatic-music-generation/actions/runs/49197750011). The 40-way classifier got 18/23, 23/23 and 22/23 at 30, 90 and 180 seconds. Six in-vocabulary compositions are represented. Four of five out-of-vocabulary Abhogi clips received at least 90% confidence in a wrong class at 90 seconds. Treat confidence as conditional on the candidate set. A high value does not establish membership.
+- The [new independent study](BLIND.md) excludes all of these recordings and artists.
