@@ -1,0 +1,19 @@
+# Independent raw concert benchmark
+
+The target is 25 distinct, previously unused performances in each of the 40 CMD classes. The first-choice minimum is above 85%, with 95% as an aspiration. This is a new evaluation. Never top up its counts from prior studies.
+
+## Frozen input and decision
+
+Use the listener, model code and inference dependencies at commit `05b70d92e155faaf71d6d47d9af022446c9f12bc`. The checkpoint Git blob is `3f04210bd5625d41770be07f181acf7769ea5d88`. The evaluator must load inference from that revision. Pass exactly the first 90 seconds of each original track, decoded as 22,050 Hz mono, to `listener.listen`. Include introductions and unpitched frames. No supplied Sa, contour, performer, title, composition, transcript, alternate cut, score filter or reduced candidate list. Make one prediction per recording across all 40 labels. A failure on an admitted item counts as a miss. Do not score during curation. Freeze the exact roster and its content hashes in Git before classification.
+
+## Provenance and exclusions
+
+- CMD training has 323 recordings. The network and quadratic model see normalized pitch windows and augmented corruptions from that partition. Harmonic Sa scoring uses two excerpts per recording from the 36 Saraga 1.5 training tracks. The 75 CMD validation recordings influenced model choice and fitted the nonnegative fusion coefficients, with weight one per clean duration per recording and 0.25 on synthetic stress examples. No full-length examples enter that calibration. The 17 Saraga validation recordings were used to compare tonic and tracking strategies. These are development data.
+- Embargo every performer and recording in cmd.csv, saraga.csv and av.csv across every split, including the quiz, listening pilot and 107 AV concert mixes. Exclude the entire solo varnam corpus and all artist aliases of its six singer tags. Also embargo the synthesis references in audit/sources.json, including the Alathur Brothers, Ganesh and Kumaresh, Voleti, Semmangudi and the named violinists. Exclude prior study and lecture recordings and any uncertain attributions. Include only positively identified unfamiliar leads. Confirm archive credits separately from the label. A repeated composition by different artists is allowed.
+- Reject full-concert files without labeled track boundaries, mixed ragas, uncredited items, spoken examples, ambiguous spelling, labels inferred from the model, and recordings with less than 90 seconds of decodable audio. Require a standalone raga tag in the track metadata. Exclude restricted items. Source recording rights remain with their owners. No redistribution of audio.
+- Use unique original-file hashes and waveform checks for alternate encodes. Screen time-shifted audio matches with Chromaprint. Reject repeat takes from the same concert and raga, including separated improvisation and composition. Keep at most one per artist and composition in a raga. Flag aliases conservatively. Prior corpora without public audio can only be screened using recording identity, artist and provenance. Report that limitation explicitly.
+- Select deterministically within each raga, cycling through lead performers before taking more from a single artist. Cap at 25 per raga. Preserve gaps. Reject and document unavailable or unverifiable material before prediction. Do not replace incorrect predictions.
+
+## Reporting
+
+Report exact counts and omissions per class, overall forced top one and top three, macro recall over represented classes, reliability, and 95% intervals from 10,000 bootstrap draws of whole leads, seed 953. Show the identities and provenance used to score. If coverage falls short, label it a partial evaluation. Do not extrapolate a complete balanced result or conflate it with the 92.3% development score. Subsequent revisions require a fresh confirmation set.
