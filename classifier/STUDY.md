@@ -58,3 +58,20 @@ The export goes to .raga/listener.npz. The CLI reads the committed checkpoint un
 - [Same-recording replay](saraga-replay.json) and [hosted run](https://github.com/OmkarKovvali/carnatic-music-generation/actions/runs/49197638218). On the old 37 Saraga test recordings, the 30-second result rose from 24 to 26 correct, and within-three from 29 to 33. Macro recall fell from 65.3% to 61.1%. At 90 seconds, first choice rose from 31 to 34 (91.9%), within-three from 33 to 35 and macro recall from 87.5% to 89.6%. This test had been scored previously. Five alternative tracking or pooling settings and removal of the tonic penalty were compared on validation exclusively.
 - [Solo singing](varnam-results.json) and [hosted run](https://github.com/OmkarKovvali/carnatic-music-generation/actions/runs/49197750011). The 40-way classifier got 18/23, 23/23 and 22/23 at 30, 90 and 180 seconds. Six in-vocabulary compositions are represented. Four of five out-of-vocabulary Abhogi clips received at least 90% confidence in a wrong class at 90 seconds. Treat confidence as conditional on the candidate set. A high value does not establish membership.
 - The [new independent study](BLIND.md) excludes all of these recordings and artists.
+
+## Independent Saraga Audiovisual test
+
+[Protocol](PLAN.md) · [frozen run](https://github.com/OmkarKovvali/carnatic-music-generation/actions/runs/49197516396) · [metrics](av-results.json) · [predictions](av-predictions.json)
+
+The primary first-90-second result was **97/107 (90.65%)**, with 102/107 within three. The previous model got 83/107 on these mixes. The new classifier corrected 15 misses and lost one previously correct item. The paired increase was 13.1 percentage points, with a 95% lead-artist bootstrap interval of +5.4 to +22.2 points. For accuracy itself the interval was 85.3–95.7%. The sample covers 35 credited leads and 35 of the 40 candidate ragas. Every item was decoded, including any opening material. No reference Sa or source separation was supplied. We independently recounted the saved ranked outputs and compared the checkpoint and roster hashes.
+
+| Policy | Top one | Top three | Macro recall | Five-bin calibration error |
+|---|---:|---:|---:|---:|
+| First 30 s | 84 | 98 | 70.9% | 0.057 |
+| First 90 s | 97 | 102 | 83.4% | 0.042 |
+| First 180 s | 98 | 100 | 84.6% | 0.045 |
+| Adaptive | 99 | 101 | 85.1% | 0.029 |
+
+The adaptive policy used a mean 76.38 seconds. All 79 high-confidence first-90-second answers were correct in this sample. The Abhogi check above shows why this is unsafe to generalize outside the candidate vocabulary. All three Bēgaḍa recordings were classified correctly at 90 seconds. This sample cannot establish reliability for every class. The artist interval assumes leads are independent and does not cover distribution shift or uncertain metadata.
+
+[Cloud replay](../.github/workflows/recognition.yml) is manual, read-only and outputs only report files. The original one-off workflows are preserved at their run revisions.
