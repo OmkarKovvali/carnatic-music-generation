@@ -1,0 +1,1007 @@
+{
+  "in_vocabulary": 23,
+  "outside": 5,
+  "30": {
+    "top1": 18,
+    "top3": 23,
+    "known_high": 12,
+    "outside_high": 1,
+    "failures": 0
+  },
+  "90": {
+    "top1": 23,
+    "top3": 23,
+    "known_high": 14,
+    "outside_high": 4,
+    "failures": 0
+  },
+  "180": {
+    "top1": 22,
+    "top3": 23,
+    "known_high": 18,
+    "outside_high": 4,
+    "failures": 0
+  },
+  "recordings": [
+    {
+      "id": "223578",
+      "artist": "dharini",
+      "label": "abhogi",
+      "30": {
+        "top3": [
+          "Śrīranjani",
+          "Kānaḍa",
+          "Bhairavi"
+        ],
+        "confidence": 0.7952571932951471,
+        "estimated_sa": 201.16,
+        "voiced": 0.795
+      },
+      "90": {
+        "top3": [
+          "Śrīranjani",
+          "Rītigauḷa",
+          "Harikāmbhōji"
+        ],
+        "confidence": 0.9247294707963085,
+        "estimated_sa": 200.58,
+        "voiced": 0.853
+      },
+      "180": {
+        "top3": [
+          "Śrīranjani",
+          "Harikāmbhōji",
+          "Kamās"
+        ],
+        "confidence": 0.9669268306200819,
+        "estimated_sa": 201.16,
+        "voiced": 0.881
+      }
+    },
+    {
+      "id": "223579",
+      "artist": "prasanna",
+      "label": "abhogi",
+      "30": {
+        "top3": [
+          "Kānaḍa",
+          "Śrīranjani",
+          "Bhairavi"
+        ],
+        "confidence": 0.38884871771469703,
+        "estimated_sa": 146.83,
+        "voiced": 0.702
+      },
+      "90": {
+        "top3": [
+          "Śrīranjani",
+          "Harikāmbhōji",
+          "Kāṁbhōji"
+        ],
+        "confidence": 0.8003444971519384,
+        "estimated_sa": 147.26,
+        "voiced": 0.834
+      },
+      "180": {
+        "top3": [
+          "Śrīranjani",
+          "Harikāmbhōji",
+          "Kāṁbhōji"
+        ],
+        "confidence": 0.759603785523434,
+        "estimated_sa": 147.26,
+        "voiced": 0.814
+      }
+    },
+    {
+      "id": "223580",
+      "artist": "ramakrishnamurthy",
+      "label": "abhogi",
+      "30": {
+        "top3": [
+          "Śrīranjani",
+          "Mukhāri",
+          "Karaharapriya"
+        ],
+        "confidence": 0.9896571341806147,
+        "estimated_sa": 148.97,
+        "voiced": 0.768
+      },
+      "90": {
+        "top3": [
+          "Śrīranjani",
+          "Rītigauḷa",
+          "Kānaḍa"
+        ],
+        "confidence": 0.998559605709351,
+        "estimated_sa": 148.97,
+        "voiced": 0.758
+      },
+      "180": {
+        "top3": [
+          "Śrīranjani",
+          "Bhairavi",
+          "Kāṁbhōji"
+        ],
+        "confidence": 0.9991572320281542,
+        "estimated_sa": 148.97,
+        "voiced": 0.747
+      }
+    },
+    {
+      "id": "223581",
+      "artist": "sreevidya",
+      "label": "abhogi",
+      "30": {
+        "top3": [
+          "Śrīranjani",
+          "Bhairavi",
+          "Kānaḍa"
+        ],
+        "confidence": 0.8716604017787526,
+        "estimated_sa": 210.07,
+        "voiced": 0.897
+      },
+      "90": {
+        "top3": [
+          "Śrīranjani",
+          "Mukhāri",
+          "Bhairavi"
+        ],
+        "confidence": 0.9273871156290807,
+        "estimated_sa": 210.07,
+        "voiced": 0.882
+      },
+      "180": {
+        "top3": [
+          "Śrīranjani",
+          "Mukhāri",
+          "Bhairavi"
+        ],
+        "confidence": 0.977405028748952,
+        "estimated_sa": 210.07,
+        "voiced": 0.836
+      }
+    },
+    {
+      "id": "223582",
+      "artist": "vignesh",
+      "label": "abhogi",
+      "30": {
+        "top3": [
+          "Śrīranjani",
+          "Bhairavi",
+          "Kānaḍa"
+        ],
+        "confidence": 0.5253954650817348,
+        "estimated_sa": 138.99,
+        "voiced": 0.849
+      },
+      "90": {
+        "top3": [
+          "Śrīranjani",
+          "Rītigauḷa",
+          "Pūrvīkaḷyāṇi"
+        ],
+        "confidence": 0.9772154959971576,
+        "estimated_sa": 138.99,
+        "voiced": 0.848
+      },
+      "180": {
+        "top3": [
+          "Śrīranjani",
+          "Rītigauḷa",
+          "Pūrvīkaḷyāṇi"
+        ],
+        "confidence": 0.9676945226354333,
+        "estimated_sa": 138.59,
+        "voiced": 0.831
+      }
+    },
+    {
+      "id": "223583",
+      "artist": "prasanna",
+      "label": "begada",
+      "30": {
+        "top3": [
+          "Bēgaḍa",
+          "Mōhanaṁ",
+          "Śankarābharaṇaṁ"
+        ],
+        "confidence": 0.6618792605223324,
+        "estimated_sa": 146.83,
+        "voiced": 0.646
+      },
+      "90": {
+        "top3": [
+          "Bēgaḍa",
+          "Mōhanaṁ",
+          "Bilahari"
+        ],
+        "confidence": 0.6922722135793817,
+        "estimated_sa": 146.83,
+        "voiced": 0.726
+      },
+      "180": {
+        "top3": [
+          "Mōhanaṁ",
+          "Bēgaḍa",
+          "Kāṁbhōji"
+        ],
+        "confidence": 0.6188881597626494,
+        "estimated_sa": 146.83,
+        "voiced": 0.755
+      }
+    },
+    {
+      "id": "223584",
+      "artist": "sreevidya",
+      "label": "begada",
+      "30": {
+        "top3": [
+          "Bēgaḍa",
+          "Mōhanaṁ",
+          "Kāṁbhōji"
+        ],
+        "confidence": 0.9922635971479551,
+        "estimated_sa": 210.07,
+        "voiced": 0.832
+      },
+      "90": {
+        "top3": [
+          "Bēgaḍa",
+          "Mōhanaṁ",
+          "Śankarābharaṇaṁ"
+        ],
+        "confidence": 0.9911110958033238,
+        "estimated_sa": 210.07,
+        "voiced": 0.829
+      },
+      "180": {
+        "top3": [
+          "Bēgaḍa",
+          "Mōhanaṁ",
+          "Bilahari"
+        ],
+        "confidence": 0.9069007070446752,
+        "estimated_sa": 210.07,
+        "voiced": 0.819
+      }
+    },
+    {
+      "id": "223585",
+      "artist": "vignesh",
+      "label": "begada",
+      "30": {
+        "top3": [
+          "Bēgaḍa",
+          "Śankarābharaṇaṁ",
+          "Harikāmbhōji"
+        ],
+        "confidence": 0.9540155126163519,
+        "estimated_sa": 138.59,
+        "voiced": 0.712
+      },
+      "90": {
+        "top3": [
+          "Bēgaḍa",
+          "Śankarābharaṇaṁ",
+          "Mōhanaṁ"
+        ],
+        "confidence": 0.9728137835164476,
+        "estimated_sa": 138.59,
+        "voiced": 0.822
+      },
+      "180": {
+        "top3": [
+          "Bēgaḍa",
+          "Śankarābharaṇaṁ",
+          "Yadukula kāṁbōji"
+        ],
+        "confidence": 0.9484987934028576,
+        "estimated_sa": 138.59,
+        "voiced": 0.845
+      }
+    },
+    {
+      "id": "223586",
+      "artist": "badrinarayanan",
+      "label": "kalyani",
+      "30": {
+        "top3": [
+          "Kalyāṇi",
+          "Behāg",
+          "Dēvagāndhāri"
+        ],
+        "confidence": 0.9558288861294661,
+        "estimated_sa": 138.19,
+        "voiced": 0.729
+      },
+      "90": {
+        "top3": [
+          "Kalyāṇi",
+          "Pūrvīkaḷyāṇi",
+          "Behāg"
+        ],
+        "confidence": 0.9815793789963123,
+        "estimated_sa": 138.19,
+        "voiced": 0.815
+      },
+      "180": {
+        "top3": [
+          "Kalyāṇi",
+          "Pūrvīkaḷyāṇi",
+          "Behāg"
+        ],
+        "confidence": 0.8989720473519099,
+        "estimated_sa": 138.59,
+        "voiced": 0.831
+      }
+    },
+    {
+      "id": "223587",
+      "artist": "prasanna",
+      "label": "kalyani",
+      "30": {
+        "top3": [
+          "Śankarābharaṇaṁ",
+          "Kalyāṇi",
+          "Mōhanaṁ"
+        ],
+        "confidence": 0.7527212387312855,
+        "estimated_sa": 147.26,
+        "voiced": 0.811
+      },
+      "90": {
+        "top3": [
+          "Kalyāṇi",
+          "Mōhanaṁ",
+          "Śankarābharaṇaṁ"
+        ],
+        "confidence": 0.6867696374831042,
+        "estimated_sa": 146.83,
+        "voiced": 0.855
+      },
+      "180": {
+        "top3": [
+          "Kalyāṇi",
+          "Mōhanaṁ",
+          "Pūrvīkaḷyāṇi"
+        ],
+        "confidence": 0.7465803226298473,
+        "estimated_sa": 146.83,
+        "voiced": 0.817
+      }
+    },
+    {
+      "id": "223588",
+      "artist": "ramakrishnamurthy",
+      "label": "kalyani",
+      "30": {
+        "top3": [
+          "Mōhanaṁ",
+          "Kalyāṇi",
+          "Pūrvīkaḷyāṇi"
+        ],
+        "confidence": 0.493142998991066,
+        "estimated_sa": 148.97,
+        "voiced": 0.739
+      },
+      "90": {
+        "top3": [
+          "Kalyāṇi",
+          "Śankarābharaṇaṁ",
+          "Pūrvīkaḷyāṇi"
+        ],
+        "confidence": 0.8455563230053635,
+        "estimated_sa": 148.97,
+        "voiced": 0.737
+      },
+      "180": {
+        "top3": [
+          "Kalyāṇi",
+          "Śankarābharaṇaṁ",
+          "Pūrvīkaḷyāṇi"
+        ],
+        "confidence": 0.9733966889631334,
+        "estimated_sa": 148.97,
+        "voiced": 0.757
+      }
+    },
+    {
+      "id": "223589",
+      "artist": "vignesh",
+      "label": "kalyani",
+      "30": {
+        "top3": [
+          "Śankarābharaṇaṁ",
+          "Kalyāṇi",
+          "Mōhanaṁ"
+        ],
+        "confidence": 0.5669021800968675,
+        "estimated_sa": 138.19,
+        "voiced": 0.834
+      },
+      "90": {
+        "top3": [
+          "Kalyāṇi",
+          "Śankarābharaṇaṁ",
+          "Mōhanaṁ"
+        ],
+        "confidence": 0.8007140904508109,
+        "estimated_sa": 138.59,
+        "voiced": 0.865
+      },
+      "180": {
+        "top3": [
+          "Kalyāṇi",
+          "Śankarābharaṇaṁ",
+          "Mōhanaṁ"
+        ],
+        "confidence": 0.9502915010555264,
+        "estimated_sa": 138.59,
+        "voiced": 0.871
+      }
+    },
+    {
+      "id": "223590",
+      "artist": "badrinarayanan",
+      "label": "mohanam",
+      "30": {
+        "top3": [
+          "Mōhanaṁ",
+          "Yadukula kāṁbōji",
+          "Kalyāṇi"
+        ],
+        "confidence": 0.4399165848172132,
+        "estimated_sa": 138.59,
+        "voiced": 0.847
+      },
+      "90": {
+        "top3": [
+          "Mōhanaṁ",
+          "Bilahari",
+          "Yadukula kāṁbōji"
+        ],
+        "confidence": 0.8045661012267608,
+        "estimated_sa": 138.59,
+        "voiced": 0.872
+      },
+      "180": {
+        "top3": [
+          "Mōhanaṁ",
+          "Bilahari",
+          "Yadukula kāṁbōji"
+        ],
+        "confidence": 0.6102341545317612,
+        "estimated_sa": 138.59,
+        "voiced": 0.911
+      }
+    },
+    {
+      "id": "223591",
+      "artist": "dharini",
+      "label": "mohanam",
+      "30": {
+        "top3": [
+          "Śankarābharaṇaṁ",
+          "Mōhanaṁ",
+          "Kāṁbhōji"
+        ],
+        "confidence": 0.9041364987108783,
+        "estimated_sa": 201.16,
+        "voiced": 0.879
+      },
+      "90": {
+        "top3": [
+          "Mōhanaṁ",
+          "Śankarābharaṇaṁ",
+          "Yadukula kāṁbōji"
+        ],
+        "confidence": 0.8629781226122225,
+        "estimated_sa": 201.16,
+        "voiced": 0.929
+      },
+      "180": {
+        "top3": [
+          "Mōhanaṁ",
+          "Yadukula kāṁbōji",
+          "Bilahari"
+        ],
+        "confidence": 0.9687250990834602,
+        "estimated_sa": 201.16,
+        "voiced": 0.956
+      }
+    },
+    {
+      "id": "223592",
+      "artist": "prasanna",
+      "label": "mohanam",
+      "30": {
+        "top3": [
+          "Mōhanaṁ",
+          "Bēgaḍa",
+          "Harikāmbhōji"
+        ],
+        "confidence": 0.9714938836521697,
+        "estimated_sa": 146.83,
+        "voiced": 0.765
+      },
+      "90": {
+        "top3": [
+          "Mōhanaṁ",
+          "Bēgaḍa",
+          "Śankarābharaṇaṁ"
+        ],
+        "confidence": 0.9995334984095676,
+        "estimated_sa": 146.83,
+        "voiced": 0.779
+      },
+      "180": {
+        "top3": [
+          "Mōhanaṁ",
+          "Bēgaḍa",
+          "Bilahari"
+        ],
+        "confidence": 0.999920179315268,
+        "estimated_sa": 146.83,
+        "voiced": 0.759
+      }
+    },
+    {
+      "id": "223593",
+      "artist": "ramakrishnamurthy",
+      "label": "mohanam",
+      "30": {
+        "top3": [
+          "Śankarābharaṇaṁ",
+          "Mōhanaṁ",
+          "Harikāmbhōji"
+        ],
+        "confidence": 0.5161569351559365,
+        "estimated_sa": 149.4,
+        "voiced": 0.695
+      },
+      "90": {
+        "top3": [
+          "Mōhanaṁ",
+          "Bēgaḍa",
+          "Śankarābharaṇaṁ"
+        ],
+        "confidence": 0.9834979526096048,
+        "estimated_sa": 149.4,
+        "voiced": 0.761
+      },
+      "180": {
+        "top3": [
+          "Mōhanaṁ",
+          "Bilahari",
+          "Bēgaḍa"
+        ],
+        "confidence": 0.9989540591654019,
+        "estimated_sa": 149.4,
+        "voiced": 0.754
+      }
+    },
+    {
+      "id": "223594",
+      "artist": "dharini",
+      "label": "sahana",
+      "30": {
+        "top3": [
+          "Sahānā",
+          "Māyāmāḷavagauḷa",
+          "Nāṭakurinji"
+        ],
+        "confidence": 0.9980535192851183,
+        "estimated_sa": 201.16,
+        "voiced": 0.807
+      },
+      "90": {
+        "top3": [
+          "Sahānā",
+          "Nāṭakurinji",
+          "Māyāmāḷavagauḷa"
+        ],
+        "confidence": 0.9979958649675106,
+        "estimated_sa": 200.58,
+        "voiced": 0.821
+      },
+      "180": {
+        "top3": [
+          "Sahānā",
+          "Nāṭakurinji",
+          "Nāṭa"
+        ],
+        "confidence": 0.9982458543830949,
+        "estimated_sa": 200.58,
+        "voiced": 0.813
+      }
+    },
+    {
+      "id": "223595",
+      "artist": "ramakrishnamurthy",
+      "label": "sahana",
+      "30": {
+        "top3": [
+          "Sahānā",
+          "Sāma",
+          "Dēvagāndhāri"
+        ],
+        "confidence": 0.9975697746162429,
+        "estimated_sa": 148.97,
+        "voiced": 0.829
+      },
+      "90": {
+        "top3": [
+          "Sahānā",
+          "Kānaḍa",
+          "Harikāmbhōji"
+        ],
+        "confidence": 0.9999848416019684,
+        "estimated_sa": 148.97,
+        "voiced": 0.751
+      },
+      "180": {
+        "top3": [
+          "Sahānā",
+          "Harikāmbhōji",
+          "Sāma"
+        ],
+        "confidence": 0.9999751660821522,
+        "estimated_sa": 148.97,
+        "voiced": 0.764
+      }
+    },
+    {
+      "id": "223596",
+      "artist": "sreevidya",
+      "label": "sahana",
+      "30": {
+        "top3": [
+          "Sahānā",
+          "Māyāmāḷavagauḷa",
+          "Śankarābharaṇaṁ"
+        ],
+        "confidence": 0.9856580080297737,
+        "estimated_sa": 210.07,
+        "voiced": 0.808
+      },
+      "90": {
+        "top3": [
+          "Sahānā",
+          "Kāṁbhōji",
+          "Śankarābharaṇaṁ"
+        ],
+        "confidence": 0.9705265194503532,
+        "estimated_sa": 210.07,
+        "voiced": 0.839
+      },
+      "180": {
+        "top3": [
+          "Sahānā",
+          "Śankarābharaṇaṁ",
+          "Kāṁbhōji"
+        ],
+        "confidence": 0.9912214783698258,
+        "estimated_sa": 210.07,
+        "voiced": 0.825
+      }
+    },
+    {
+      "id": "223597",
+      "artist": "vignesh",
+      "label": "sahana",
+      "30": {
+        "top3": [
+          "Sahānā",
+          "Nāṭakurinji",
+          "Dēvagāndhāri"
+        ],
+        "confidence": 0.9940941917472628,
+        "estimated_sa": 138.59,
+        "voiced": 0.8
+      },
+      "90": {
+        "top3": [
+          "Sahānā",
+          "Nāṭakurinji",
+          "Bhairavi"
+        ],
+        "confidence": 0.9988006455911609,
+        "estimated_sa": 138.59,
+        "voiced": 0.856
+      },
+      "180": {
+        "top3": [
+          "Sahānā",
+          "Nāṭakurinji",
+          "Bhairavi"
+        ],
+        "confidence": 0.9995619274267744,
+        "estimated_sa": 138.59,
+        "voiced": 0.836
+      }
+    },
+    {
+      "id": "223598",
+      "artist": "badrinarayanan",
+      "label": "saveri",
+      "30": {
+        "top3": [
+          "Sāvēri",
+          "Gauḷa",
+          "Kāmavardani"
+        ],
+        "confidence": 0.291756782668397,
+        "estimated_sa": 138.59,
+        "voiced": 0.786
+      },
+      "90": {
+        "top3": [
+          "Sāvēri",
+          "Kāmavardani",
+          "Gauḷa"
+        ],
+        "confidence": 0.8575635296072011,
+        "estimated_sa": 138.59,
+        "voiced": 0.83
+      },
+      "180": {
+        "top3": [
+          "Sāvēri",
+          "Kāmavardani",
+          "Gauḷa"
+        ],
+        "confidence": 0.9183626910235657,
+        "estimated_sa": 138.59,
+        "voiced": 0.829
+      }
+    },
+    {
+      "id": "223599",
+      "artist": "dharini",
+      "label": "saveri",
+      "30": {
+        "top3": [
+          "Sāvēri",
+          "Mōhanaṁ",
+          "Kāṁbhōji"
+        ],
+        "confidence": 0.9960432893121383,
+        "estimated_sa": 201.16,
+        "voiced": 0.803
+      },
+      "90": {
+        "top3": [
+          "Sāvēri",
+          "Kāmavardani",
+          "Mōhanaṁ"
+        ],
+        "confidence": 0.9999491783209937,
+        "estimated_sa": 201.16,
+        "voiced": 0.863
+      },
+      "180": {
+        "top3": [
+          "Sāvēri",
+          "Kāmavardani",
+          "Mōhanaṁ"
+        ],
+        "confidence": 0.9995859537354235,
+        "estimated_sa": 201.16,
+        "voiced": 0.855
+      }
+    },
+    {
+      "id": "223600",
+      "artist": "prasanna",
+      "label": "saveri",
+      "30": {
+        "top3": [
+          "Sāvēri",
+          "Tōḍi",
+          "Kāmavardani"
+        ],
+        "confidence": 0.9998593566145728,
+        "estimated_sa": 147.26,
+        "voiced": 0.796
+      },
+      "90": {
+        "top3": [
+          "Sāvēri",
+          "Gauḷa",
+          "Tōḍi"
+        ],
+        "confidence": 0.999911214112318,
+        "estimated_sa": 146.83,
+        "voiced": 0.826
+      },
+      "180": {
+        "top3": [
+          "Sāvēri",
+          "Tōḍi",
+          "Mukhāri"
+        ],
+        "confidence": 0.9990068325581116,
+        "estimated_sa": 146.83,
+        "voiced": 0.777
+      }
+    },
+    {
+      "id": "223601",
+      "artist": "ramakrishnamurthy",
+      "label": "saveri",
+      "30": {
+        "top3": [
+          "Sāvēri",
+          "Gauḷa",
+          "Kāmavardani"
+        ],
+        "confidence": 0.997052201124897,
+        "estimated_sa": 148.97,
+        "voiced": 0.808
+      },
+      "90": {
+        "top3": [
+          "Sāvēri",
+          "Kāmavardani",
+          "Gauḷa"
+        ],
+        "confidence": 0.9999536500386742,
+        "estimated_sa": 148.97,
+        "voiced": 0.839
+      },
+      "180": {
+        "top3": [
+          "Sāvēri",
+          "Kāmavardani",
+          "Māyāmāḷavagauḷa"
+        ],
+        "confidence": 0.9999952752448918,
+        "estimated_sa": 149.4,
+        "voiced": 0.83
+      }
+    },
+    {
+      "id": "223602",
+      "artist": "sreevidya",
+      "label": "saveri",
+      "30": {
+        "top3": [
+          "Sāvēri",
+          "Gauḷa",
+          "Māyāmāḷavagauḷa"
+        ],
+        "confidence": 0.7700970751533536,
+        "estimated_sa": 210.07,
+        "voiced": 0.833
+      },
+      "90": {
+        "top3": [
+          "Sāvēri",
+          "Māyāmāḷavagauḷa",
+          "Kāmavardani"
+        ],
+        "confidence": 0.9991926214418176,
+        "estimated_sa": 210.07,
+        "voiced": 0.872
+      },
+      "180": {
+        "top3": [
+          "Sāvēri",
+          "Māyāmāḷavagauḷa",
+          "Gauḷa"
+        ],
+        "confidence": 0.9989618054411524,
+        "estimated_sa": 210.07,
+        "voiced": 0.852
+      }
+    },
+    {
+      "id": "223603",
+      "artist": "badrinarayanan",
+      "label": "sri",
+      "30": {
+        "top3": [
+          "Śrī",
+          "Ānandabhairavi",
+          "Bhairavi"
+        ],
+        "confidence": 0.20169394328023668,
+        "estimated_sa": 138.59,
+        "voiced": 0.715
+      },
+      "90": {
+        "top3": [
+          "Śrī",
+          "Bhairavi",
+          "Tōḍi"
+        ],
+        "confidence": 0.8639937960612912,
+        "estimated_sa": 138.59,
+        "voiced": 0.801
+      },
+      "180": {
+        "top3": [
+          "Śrī",
+          "Madhyamāvati",
+          "Tōḍi"
+        ],
+        "confidence": 0.9463329476659841,
+        "estimated_sa": 138.59,
+        "voiced": 0.783
+      }
+    },
+    {
+      "id": "223604",
+      "artist": "ramakrishnamurthy",
+      "label": "sri",
+      "30": {
+        "top3": [
+          "Śrī",
+          "Madhyamāvati",
+          "Hussēnī"
+        ],
+        "confidence": 0.870468549319427,
+        "estimated_sa": 148.97,
+        "voiced": 0.73
+      },
+      "90": {
+        "top3": [
+          "Śrī",
+          "Madhyamāvati",
+          "Ānandabhairavi"
+        ],
+        "confidence": 0.9623011821703475,
+        "estimated_sa": 148.97,
+        "voiced": 0.798
+      },
+      "180": {
+        "top3": [
+          "Śrī",
+          "Madhyamāvati",
+          "Kāpi"
+        ],
+        "confidence": 0.9707002814091378,
+        "estimated_sa": 148.97,
+        "voiced": 0.804
+      }
+    },
+    {
+      "id": "223605",
+      "artist": "vignesh",
+      "label": "sri",
+      "30": {
+        "top3": [
+          "Śrī",
+          "Mukhāri",
+          "Ānandabhairavi"
+        ],
+        "confidence": 0.6630040006656004,
+        "estimated_sa": 138.59,
+        "voiced": 0.876
+      },
+      "90": {
+        "top3": [
+          "Śrī",
+          "Ānandabhairavi",
+          "Mukhāri"
+        ],
+        "confidence": 0.8565305604134419,
+        "estimated_sa": 138.59,
+        "voiced": 0.856
+      },
+      "180": {
+        "top3": [
+          "Śrī",
+          "Ānandabhairavi",
+          "Mukhāri"
+        ],
+        "confidence": 0.8790420331623232,
+        "estimated_sa": 138.59,
+        "voiced": 0.874
+      }
+    }
+  ]
+}
