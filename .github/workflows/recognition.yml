@@ -69,6 +69,8 @@ jobs:
               python -m ragalab.recount before
               python -m ragalab.blind
               python -m ragalab.recount after
+              python -m ragalab.report
+              cp classifier/RESULTS.md report/
               cp classifier/blind-{predictions,results}.json classifier/blind-coverage.csv report/
               ;;
             *) exit 2 ;;
@@ -76,7 +78,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: report
-          path: report/*.json
+          path: report/
           if-no-files-found: error
           retention-days: 1
 
